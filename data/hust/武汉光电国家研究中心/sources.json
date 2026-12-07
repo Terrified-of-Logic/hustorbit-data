@@ -1,0 +1,38 @@
+{
+  "school": "武汉光电国家研究中心",
+  "homepage": null,
+  "sources": [
+    {
+      "school": "武汉光电国家研究中心",
+      "kind": "receive",
+      "title": "武汉光电国家研究中心（187）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "武汉光电国家研究中心（187）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "武汉光电国家研究中心",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "武汉光电国家研究中心（187）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "武汉光电国家研究中心/院级资料/推免接收/武汉光电国家研究中心（187）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 203629,
+      "sha256": "e4c0210a969725019245aa6a0d6d5646ebc20dc55103d208b969270635c120ee",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "187"
+    }
+  ],
+  "plan_major_records": [],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "武汉光电国家研究中心/院级资料/推免接收/武汉光电国家研究中心（187）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

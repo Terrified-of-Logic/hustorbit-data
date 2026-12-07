@@ -1,0 +1,29 @@
+{
+  "school": "未来技术学院",
+  "homepage": "https://sft.hust.edu.cn/",
+  "sources": [],
+  "files": [
+    {
+      "school": "未来技术学院",
+      "major": "交叉工程",
+      "program_title": "交叉工程（未来技术实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 584,
+      "source_pdf_page_end": 617,
+      "printed_page_start": 580,
+      "format_status": "official_volume_excerpt",
+      "local_path": "未来技术学院/交叉工程/培养方案/未来技术学院_交叉工程（未来技术实验班）_2026级本科培养方案.pdf",
+      "bytes": 1370234,
+      "sha256": "8a845f2a3e2cc4c29bab124f2a5f10ee413375e339a123518f92b9316eaf3aec",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [],
+  "recommendation_files": [],
+  "receiving_policy_files": []
+}

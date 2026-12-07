@@ -1,0 +1,90 @@
+{
+  "school": "护理学院",
+  "homepage": "https://huli.tjmu.edu.cn/",
+  "sources": [
+    {
+      "school": "护理学院",
+      "kind": "receive",
+      "title": "护理学院（517）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "护理学院（517）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "护理学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "护理学院（517）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "护理学院/院级资料/推免接收/护理学院（517）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 176308,
+      "sha256": "eed4b632d3914bef9ca0cbb8e13883a0caaba9dd04310644493eb9a5c36917c6",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "517"
+    },
+    {
+      "school": "护理学院",
+      "major": "护理学",
+      "program_title": "护理学（英语班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 339,
+      "source_pdf_page_end": 354,
+      "printed_page_start": 335,
+      "format_status": "official_volume_excerpt",
+      "local_path": "护理学院/护理学/培养方案/护理学院_护理学（英语班）_2026级本科培养方案.pdf",
+      "bytes": 1159052,
+      "sha256": "3f89e182b312e8bd4a479382262433e72968911c8ee7a2c1fe82aa315fc69bb2",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "护理学院",
+      "major": "护理学",
+      "program_title": "护理学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 355,
+      "source_pdf_page_end": 370,
+      "printed_page_start": 351,
+      "format_status": "official_volume_excerpt",
+      "local_path": "护理学院/护理学/培养方案/护理学院_护理学_2026级本科培养方案.pdf",
+      "bytes": 1115851,
+      "sha256": "65adcc32d4350c8b6d2107f40a65a9ba29643d9db0ebe3eacee15f45e2851f98",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "护理学院",
+      "code": "101101K",
+      "major": "护理学",
+      "duration": "四年或五年",
+      "degree": "理学",
+      "folder": "护理学院/护理学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "护理学院/护理学/培养方案/护理学院_护理学_2026级本科培养方案.pdf",
+        "护理学院/护理学/培养方案/护理学院_护理学（英语班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "护理学院/院级资料/推免接收/护理学院（517）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

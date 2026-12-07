@@ -1,0 +1,82 @@
+{
+  "school": "法学院",
+  "homepage": "https://law.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "法学院",
+      "kind": "receive",
+      "title": "法学院（403）2027年接收推荐免试研究生工作细则",
+      "url": "https://law.hust.edu.cn/info/1031/6158.htm",
+      "attachments": [
+        "复试报告（推荐免试学术型）.pdf",
+        "复试报告（推荐免试专业型）.pdf"
+      ],
+      "status": "official_attachments_pending",
+      "publication_year": 2026
+    },
+    {
+      "school": "法学院",
+      "kind": "receive",
+      "title": "法学院（403）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "法学院（403）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "法学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "法学院（403）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "法学院/院级资料/推免接收/法学院（403）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 249714,
+      "sha256": "5b8bc8ef69c1729d21d10bdf3564685d39ca52d15495c0b4fef4428804980ab5",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "403"
+    },
+    {
+      "school": "法学院",
+      "major": "法学",
+      "program_title": "法学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 107,
+      "source_pdf_page_end": 120,
+      "printed_page_start": 103,
+      "format_status": "official_volume_excerpt",
+      "local_path": "法学院/法学/培养方案/法学院_法学_2026级本科培养方案.pdf",
+      "bytes": 1040199,
+      "sha256": "d4d207d12b43d94cd9d7c18ec694acd61b29674a585a02cc38d9b3614004bfe9",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "法学院",
+      "code": "030101K",
+      "major": "法学",
+      "duration": "四年",
+      "degree": "法学",
+      "folder": "法学院/法学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "法学院/法学/培养方案/法学院_法学_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "法学院/院级资料/推免接收/法学院（403）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

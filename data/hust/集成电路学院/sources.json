@@ -1,0 +1,179 @@
+{
+  "school": "集成电路学院",
+  "homepage": "https://ic.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "集成电路学院",
+      "kind": "receive",
+      "title": "集成电路学院（190）2027年 接收推荐免试研究生工作细则",
+      "url": "https://ic.hust.edu.cn/info/1242/5911.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "集成电路学院",
+      "kind": "receive",
+      "title": "集成电路学院（190）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "集成电路学院（190）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "集成电路学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "集成电路学院（190）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "集成电路学院/院级资料/推免接收/集成电路学院（190）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 226479,
+      "sha256": "f050f711a5f710348afa24e97b9626e0898a4a66195bffd5f8aa68441911ce73",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "190"
+    },
+    {
+      "school": "集成电路学院",
+      "major": "电子科学与技术",
+      "program_title": "电子科学与技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 207,
+      "source_pdf_page_end": 221,
+      "printed_page_start": 203,
+      "format_status": "official_volume_excerpt",
+      "local_path": "集成电路学院/电子科学与技术/培养方案/集成电路学院_电子科学与技术_2026级本科培养方案.pdf",
+      "bytes": 845414,
+      "sha256": "13652b3993c7253ef0c97aa77f58edeb5770baab1e90eaa1e313eaa2cdaaaa1a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "集成电路学院",
+      "major": "集成电路设计与集成系统",
+      "program_title": "集成电路设计与集成系统",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 222,
+      "source_pdf_page_end": 236,
+      "printed_page_start": 218,
+      "format_status": "official_volume_excerpt",
+      "local_path": "集成电路学院/集成电路设计与集成系统/培养方案/集成电路学院_集成电路设计与集成系统_2026级本科培养方案.pdf",
+      "bytes": 791890,
+      "sha256": "7192875b05fe5c3d9f2f187e0bc79839ea2732a0c2a2deae70de4250e2f75ce1",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "集成电路学院",
+      "major": "电子信息类",
+      "program_title": "电子信息类（集成电路启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 237,
+      "source_pdf_page_end": 256,
+      "printed_page_start": 233,
+      "format_status": "official_volume_excerpt",
+      "local_path": "集成电路学院/电子信息类/培养方案/集成电路学院_电子信息类（集成电路启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 792434,
+      "sha256": "126362436e5e6724c7aac45dfc860a820e74e8a8bdd1b61fb3be838aad9c0a27",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "集成电路学院",
+      "major": "微电子科学与工程",
+      "program_title": "微电子科学与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 257,
+      "source_pdf_page_end": 270,
+      "printed_page_start": 253,
+      "format_status": "official_volume_excerpt",
+      "local_path": "集成电路学院/微电子科学与工程/培养方案/集成电路学院_微电子科学与工程_2026级本科培养方案.pdf",
+      "bytes": 778226,
+      "sha256": "7654ad5d264741d548a4009ba05ada0c5c7275b06e110a79bb6d6ea969426747",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "集成电路学院",
+      "major": "物理学",
+      "program_title": "物理学（强基计划实验班，电子科学）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 271,
+      "source_pdf_page_end": 293,
+      "printed_page_start": 267,
+      "format_status": "official_volume_excerpt",
+      "local_path": "集成电路学院/物理学/培养方案/集成电路学院_物理学（强基计划实验班，电子科学）_2026级本科培养方案.pdf",
+      "bytes": 751555,
+      "sha256": "b239e947198cf4684f67f1ba1f41fbcee3ff104ccd654068961a9683f867c3ba",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "集成电路学院",
+      "code": "080702",
+      "major": "电子科学与技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "集成电路学院/电子科学与技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "集成电路学院/电子科学与技术/培养方案/集成电路学院_电子科学与技术_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "集成电路学院",
+      "code": "080710T",
+      "major": "集成电路设计与集成系统",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "集成电路学院/集成电路设计与集成系统",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "集成电路学院/集成电路设计与集成系统/培养方案/集成电路学院_集成电路设计与集成系统_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "集成电路学院",
+      "code": "080704",
+      "major": "微电子科学与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "集成电路学院/微电子科学与工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "集成电路学院/微电子科学与工程/培养方案/集成电路学院_微电子科学与工程_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "集成电路学院/院级资料/推免接收/集成电路学院（190）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "school": "光学与电子信息学院",
+  "homepage": "https://oei.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "光学与电子信息学院",
+      "kind": "receive",
+      "title": "光学与电子信息学院（182）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "光学与电子信息学院（182）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "光学与电子信息学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "光学与电子信息学院（182）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "光学与电子信息学院/院级资料/推免接收/光学与电子信息学院（182）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 175276,
+      "sha256": "b2b39ec21c75a2477f651330ab83544144a9fa243a4f84ab06a08ee3323b0ac5",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "182"
+    },
+    {
+      "school": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "program_title": "光电信息科学与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 143,
+      "source_pdf_page_end": 161,
+      "printed_page_start": 139,
+      "format_status": "official_volume_excerpt",
+      "local_path": "光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程_2026级本科培养方案.pdf",
+      "bytes": 944196,
+      "sha256": "c8079380f2260ee6a56346c7c31e0962d76caa10200151982a0868a43ccca638",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "program_title": "光电信息科学与工程（光电融合芯片启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 162,
+      "source_pdf_page_end": 186,
+      "printed_page_start": 158,
+      "format_status": "official_volume_excerpt",
+      "local_path": "光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（光电融合芯片启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 913256,
+      "sha256": "7536f4fc18f463c132aff882626563dcf5f0f1509c0e24d07e7b8d9c984cf641",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "program_title": "光电信息科学与工程（中法班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 187,
+      "source_pdf_page_end": 206,
+      "printed_page_start": 183,
+      "format_status": "official_volume_excerpt",
+      "local_path": "光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（中法班）_2026级本科培养方案.pdf",
+      "bytes": 952404,
+      "sha256": "f0bbcd7e3701704447b7288e48b0fa33522c997041891b109ffcc9a94f14df8f",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "光学与电子信息学院",
+      "code": "080705",
+      "major": "光电信息科学与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "光学与电子信息学院/光电信息科学与工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程_2026级本科培养方案.pdf",
+        "光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（中法班）_2026级本科培养方案.pdf",
+        "光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（光电融合芯片启明实验班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "光学与电子信息学院/院级资料/推免接收/光学与电子信息学院（182）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "school": "航空航天学院",
+  "homepage": "https://ae.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "航空航天学院",
+      "kind": "recommend",
+      "title": "航空航天学院2027届本科毕业生推荐免试研究生推荐实施办法",
+      "url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "attachments": [
+        "附件2 航空航天学院2027届研究生推荐免试申请审批表.docx",
+        "附件3 华中科技大学推免生招生思想政治品德表现考核表.doc",
+        "附件1 航空航天学院2027届本科毕业生推免研究生加分标准（0901定稿） (1).pdf",
+        "附件4：放弃推免资格说明.docx"
+      ],
+      "status": "official_attachments_pending",
+      "publication_year": 2026
+    },
+    {
+      "school": "航空航天学院",
+      "kind": "receive",
+      "title": "航空航天学院（123）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "航空航天学院（123）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "航空航天学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "航空航天学院（123）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "航空航天学院/院级资料/推免接收/航空航天学院（123）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 174397,
+      "sha256": "1951f56c594751630c0be2bd9e99857aeb3dc2edc5f7e91909b36f6b8d9272c6",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "123"
+    },
+    {
+      "school": "航空航天学院",
+      "major": "飞行器设计与工程",
+      "program_title": "飞行器设计与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 347,
+      "source_pdf_page_end": 360,
+      "printed_page_start": 343,
+      "format_status": "official_volume_excerpt",
+      "local_path": "航空航天学院/飞行器设计与工程/培养方案/航空航天学院_飞行器设计与工程_2026级本科培养方案.pdf",
+      "bytes": 823514,
+      "sha256": "e918dbcb3bab3d39255e6da5f769bf190cacba3b342902cc88dece6c03f842b6",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "航空航天学院",
+      "major": "工程力学",
+      "program_title": "工程力学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 361,
+      "source_pdf_page_end": 375,
+      "printed_page_start": 357,
+      "format_status": "official_volume_excerpt",
+      "local_path": "航空航天学院/工程力学/培养方案/航空航天学院_工程力学_2026级本科培养方案.pdf",
+      "bytes": 1248278,
+      "sha256": "34f62b98f9ab61b98d7ed24d37df3c9992952c61197962dc56fe975c614d8b4a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "航空航天学院",
+      "major": "工程力学",
+      "program_title": "工程力学（数智力学启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 376,
+      "source_pdf_page_end": 393,
+      "printed_page_start": 372,
+      "format_status": "official_volume_excerpt",
+      "local_path": "航空航天学院/工程力学/培养方案/航空航天学院_工程力学（数智力学启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 1324325,
+      "sha256": "1619fde8af74a9d70ab1c5e4a77ea629007c1268fe98c69417213e955bdd4cd3",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "航空航天学院",
+      "code": "082002",
+      "major": "飞行器设计与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "航空航天学院/飞行器设计与工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "航空航天学院/飞行器设计与工程/培养方案/航空航天学院_飞行器设计与工程_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "航空航天学院",
+      "code": "080102",
+      "major": "工程力学",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "航空航天学院/工程力学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "航空航天学院/工程力学/培养方案/航空航天学院_工程力学_2026级本科培养方案.pdf",
+        "航空航天学院/工程力学/培养方案/航空航天学院_工程力学（数智力学启明实验班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "航空航天学院/院级资料/推免接收/航空航天学院（123）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "school": "哲学学院",
+  "homepage": "https://phil.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "哲学学院",
+      "kind": "receive",
+      "title": "哲学学院（406）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "哲学学院（406）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "哲学学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "哲学学院（406）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "哲学学院/院级资料/推免接收/哲学学院（406）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 179850,
+      "sha256": "24d07582f1f23ecf1617e32c81f26286ed4c2fe4f960d5c46eddd42ad38c04c1",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "406"
+    },
+    {
+      "school": "哲学学院",
+      "major": "哲学",
+      "program_title": "哲学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 31,
+      "source_pdf_page_end": 44,
+      "printed_page_start": 27,
+      "format_status": "official_volume_excerpt",
+      "local_path": "哲学学院/哲学/培养方案/哲学学院_哲学_2026级本科培养方案.pdf",
+      "bytes": 740998,
+      "sha256": "157b438dd6824334a23e5bd7a0c13b8d026e631e703c4cbe0178f30d0c376f5e",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "哲学学院",
+      "major": "哲学",
+      "program_title": "哲学（强基计划实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 45,
+      "source_pdf_page_end": 59,
+      "printed_page_start": 41,
+      "format_status": "official_volume_excerpt",
+      "local_path": "哲学学院/哲学/培养方案/哲学学院_哲学（强基计划实验班）_2026级本科培养方案.pdf",
+      "bytes": 739410,
+      "sha256": "d90f8626a5c9f94b3c4527793a66704aa5e2ea45933195677ef4660cfc4f1f33",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "哲学学院",
+      "code": "010101",
+      "major": "哲学",
+      "duration": "四年",
+      "degree": "哲学",
+      "folder": "哲学学院/哲学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "哲学学院/哲学/培养方案/哲学学院_哲学_2026级本科培养方案.pdf",
+        "哲学学院/哲学/培养方案/哲学学院_哲学（强基计划实验班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "哲学学院/院级资料/推免接收/哲学学院（406）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

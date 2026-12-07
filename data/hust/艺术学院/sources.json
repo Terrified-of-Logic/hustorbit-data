@@ -1,0 +1,73 @@
+{
+  "school": "艺术学院",
+  "homepage": "https://art.hust.edu.cn/",
+  "sources": [],
+  "files": [
+    {
+      "school": "艺术学院",
+      "major": "音乐表演",
+      "program_title": "音乐表演",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 488,
+      "source_pdf_page_end": 505,
+      "printed_page_start": 484,
+      "format_status": "official_volume_excerpt",
+      "local_path": "艺术学院/音乐表演/培养方案/艺术学院_音乐表演_2026级本科培养方案.pdf",
+      "bytes": 1165217,
+      "sha256": "3dcebb56920d190e77e6871be548abbda13eb85aee77e7b12de3a25f5ff6e95d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "艺术学院",
+      "major": "舞蹈表演",
+      "program_title": "舞蹈表演",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 506,
+      "source_pdf_page_end": 518,
+      "printed_page_start": 502,
+      "format_status": "official_volume_excerpt",
+      "local_path": "艺术学院/舞蹈表演/培养方案/艺术学院_舞蹈表演_2026级本科培养方案.pdf",
+      "bytes": 841859,
+      "sha256": "3638c84165e8b95fb4e5f8065730b8760f98791757d6202ef5d9bee4d788050d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "艺术学院",
+      "code": "130201",
+      "major": "音乐表演",
+      "duration": "四年",
+      "degree": "艺术学",
+      "folder": "艺术学院/音乐表演",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "艺术学院/音乐表演/培养方案/艺术学院_音乐表演_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "艺术学院",
+      "code": "130204",
+      "major": "舞蹈表演",
+      "duration": "四年",
+      "degree": "艺术学",
+      "folder": "艺术学院/舞蹈表演",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "艺术学院/舞蹈表演/培养方案/艺术学院_舞蹈表演_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": []
+}

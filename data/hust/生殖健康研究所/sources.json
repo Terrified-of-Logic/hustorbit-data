@@ -1,0 +1,47 @@
+{
+  "school": "生殖健康研究所",
+  "homepage": "https://irh.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "生殖健康研究所",
+      "kind": "receive",
+      "title": "生殖健康研究所（519）2027年接收推荐免试研究生工作细则",
+      "url": "https://irh.hust.edu.cn/info/1119/2322.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "生殖健康研究所",
+      "kind": "receive",
+      "title": "生殖健康研究所（519）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "生殖健康研究所（519）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "生殖健康研究所",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "生殖健康研究所（519）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "生殖健康研究所/院级资料/推免接收/生殖健康研究所（519）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 145830,
+      "sha256": "54e7c44245e4973bd15f6c78374b72a645b616880fc13779fcf3a48c792990eb",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "519"
+    }
+  ],
+  "plan_major_records": [],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "生殖健康研究所/院级资料/推免接收/生殖健康研究所（519）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "school": "口腔医学院",
+  "homepage": "https://stomatology.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "口腔医学院",
+      "kind": "recommend",
+      "title": "口腔医学院2027届本科生推荐免试研究生方案",
+      "url": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "口腔医学院",
+      "kind": "receive",
+      "title": "口腔医学院（520）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "口腔医学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "口腔医学院/院级资料/推免接收/口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 176542,
+      "sha256": "7b9f9a4de46a94c6603ed971f209772bd57078fb6feef42deb2d5746901cb1a4",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "520"
+    },
+    {
+      "school": "口腔医学院",
+      "major": "口腔医学",
+      "program_title": "口腔医学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 208,
+      "source_pdf_page_end": 223,
+      "printed_page_start": 204,
+      "format_status": "official_volume_excerpt",
+      "local_path": "口腔医学院/口腔医学/培养方案/口腔医学院_口腔医学_2026级本科培养方案.pdf",
+      "bytes": 1268778,
+      "sha256": "683f50446b7cab023eae6004c54dc774ce8636fddc3393be62cfac044572cf3d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "口腔医学院",
+      "code": "100301K",
+      "major": "口腔医学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "口腔医学院/口腔医学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "口腔医学院/口腔医学/培养方案/口腔医学院_口腔医学_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "口腔医学院/院级资料/推免接收/口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

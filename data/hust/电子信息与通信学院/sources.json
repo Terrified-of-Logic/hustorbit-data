@@ -1,0 +1,172 @@
+{
+  "school": "电子信息与通信学院",
+  "homepage": "https://ei.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "电子信息与通信学院",
+      "kind": "receive",
+      "title": "电子信息与通信学院（181）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "电子信息与通信学院（181）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "电子信息与通信学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "电子信息与通信学院（181）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "电子信息与通信学院/院级资料/推免接收/电子信息与通信学院（181）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 174523,
+      "sha256": "8cda1d2b852905e1a6975ef54629d6c531f2de20dcd2022297652a09859d85a7",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "181"
+    },
+    {
+      "school": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "program_title": "电子信息工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 381,
+      "source_pdf_page_end": 395,
+      "printed_page_start": 377,
+      "format_status": "official_volume_excerpt",
+      "local_path": "电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程_2026级本科培养方案.pdf",
+      "bytes": 766432,
+      "sha256": "bf435525b9473aacec1e711a6a53933bf5b843fbd4a0f688357aef0a7e23c67c",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "program_title": "电子信息工程（智能通信启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 396,
+      "source_pdf_page_end": 411,
+      "printed_page_start": 392,
+      "format_status": "official_volume_excerpt",
+      "local_path": "电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（智能通信启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 797405,
+      "sha256": "675313487ffff320c41069a09191789ea75f3623f0d8aae173959c3340d7fbb8",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "program_title": "电子信息工程（2+2 种子班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 412,
+      "source_pdf_page_end": 423,
+      "printed_page_start": 408,
+      "format_status": "official_volume_excerpt",
+      "local_path": "电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（2+2 种子班）_2026级本科培养方案.pdf",
+      "bytes": 732503,
+      "sha256": "04a7c418b65d35b8b76cea772863fa367dfb96097c219673687188894ea6aea7",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "电子信息与通信学院",
+      "major": "通信工程",
+      "program_title": "通信工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 424,
+      "source_pdf_page_end": 438,
+      "printed_page_start": 420,
+      "format_status": "official_volume_excerpt",
+      "local_path": "电子信息与通信学院/通信工程/培养方案/电子信息与通信学院_通信工程_2026级本科培养方案.pdf",
+      "bytes": 839878,
+      "sha256": "e320a996efc9d00c667592c537759b03d153ee96587a7937df43d8d496139dde",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "电子信息与通信学院",
+      "major": "电磁场与无线技术",
+      "program_title": "电磁场与无线技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 439,
+      "source_pdf_page_end": 453,
+      "printed_page_start": 435,
+      "format_status": "official_volume_excerpt",
+      "local_path": "电子信息与通信学院/电磁场与无线技术/培养方案/电子信息与通信学院_电磁场与无线技术_2026级本科培养方案.pdf",
+      "bytes": 666655,
+      "sha256": "1e5a97629837dc27936191f1b013b00cc35f861ca98e7b2ecaffa618ac652bbf",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "电子信息与通信学院",
+      "code": "080701",
+      "major": "电子信息工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "电子信息与通信学院/电子信息工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程_2026级本科培养方案.pdf",
+        "电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（2+2 种子班）_2026级本科培养方案.pdf",
+        "电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（智能通信启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "电子信息与通信学院",
+      "code": "080703",
+      "major": "通信工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "电子信息与通信学院/通信工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "电子信息与通信学院/通信工程/培养方案/电子信息与通信学院_通信工程_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "电子信息与通信学院",
+      "code": "080712T",
+      "major": "电磁场与无线技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "电子信息与通信学院/电磁场与无线技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "电子信息与通信学院/电磁场与无线技术/培养方案/电子信息与通信学院_电磁场与无线技术_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "电子信息与通信学院/院级资料/推免接收/电子信息与通信学院（181）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "school": "人工智能与自动化学院",
+  "homepage": "https://aia.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "人工智能与自动化学院",
+      "kind": "receive",
+      "title": "人工智能与自动化学院（184）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "人工智能与自动化学院（184）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "人工智能与自动化学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "人工智能与自动化学院（184）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "人工智能与自动化学院/院级资料/推免接收/人工智能与自动化学院（184）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 173307,
+      "sha256": "0deb71552de73b568ec657330a3bb83ead6296617c723d916a3debb9265e27ae",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "184"
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "major": "人工智能",
+      "program_title": "人工智能",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 294,
+      "source_pdf_page_end": 309,
+      "printed_page_start": 290,
+      "format_status": "official_volume_excerpt",
+      "local_path": "人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能_2026级本科培养方案.pdf",
+      "bytes": 808883,
+      "sha256": "0a2cad685e4d7cca5987487c91dcb9b1693cccc724d231279a3cdeb69980b972",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "major": "人工智能",
+      "program_title": "人工智能（具身交互智能启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 310,
+      "source_pdf_page_end": 330,
+      "printed_page_start": 306,
+      "format_status": "official_volume_excerpt",
+      "local_path": "人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能（具身交互智能启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 808215,
+      "sha256": "f4407551fe945212114f1b806f770f6cad919f29d2cc462b13248b7bad6e76e0",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "major": "自动化",
+      "program_title": "自动化",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 331,
+      "source_pdf_page_end": 345,
+      "printed_page_start": 327,
+      "format_status": "official_volume_excerpt",
+      "local_path": "人工智能与自动化学院/自动化/培养方案/人工智能与自动化学院_自动化_2026级本科培养方案.pdf",
+      "bytes": 767198,
+      "sha256": "3a7f3fddd7fc2d8bb3efbd11e5a9b7cf9a6392759f8fb7da1f002e194d503e2a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "major": "自动化",
+      "program_title": "自动化（无人系统启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 346,
+      "source_pdf_page_end": 365,
+      "printed_page_start": 342,
+      "format_status": "official_volume_excerpt",
+      "local_path": "人工智能与自动化学院/自动化/培养方案/人工智能与自动化学院_自动化（无人系统启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 784635,
+      "sha256": "f671245ae80a29290b6be2a6626886cc8741af0b841a81ebee7b447c0f97bfa1",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "major": "智能医学工程",
+      "program_title": "智能医学工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 366,
+      "source_pdf_page_end": 380,
+      "printed_page_start": 362,
+      "format_status": "official_volume_excerpt",
+      "local_path": "人工智能与自动化学院/智能医学工程/培养方案/人工智能与自动化学院_智能医学工程_2026级本科培养方案.pdf",
+      "bytes": 771617,
+      "sha256": "49b6adf45bd39c2f10a13410fc435e1b03f70b066d5d09e538e4831cd5d15dd7",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "人工智能与自动化学院",
+      "code": "101011T",
+      "major": "智能医学工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "人工智能与自动化学院/智能医学工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "人工智能与自动化学院/智能医学工程/培养方案/人工智能与自动化学院_智能医学工程_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "code": "080717T",
+      "major": "人工智能",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "人工智能与自动化学院/人工智能",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能_2026级本科培养方案.pdf",
+        "人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能（具身交互智能启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "code": "080801",
+      "major": "自动化",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "人工智能与自动化学院/自动化",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "人工智能与自动化学院/自动化/培养方案/人工智能与自动化学院_自动化_2026级本科培养方案.pdf",
+        "人工智能与自动化学院/自动化/培养方案/人工智能与自动化学院_自动化（无人系统启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "code": "080301",
+      "major": "测控技术与仪器",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "人工智能与自动化学院/测控技术与仪器",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "人工智能与自动化学院",
+      "code": "120601",
+      "major": "物流管理",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "人工智能与自动化学院/物流管理",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "人工智能与自动化学院/院级资料/推免接收/人工智能与自动化学院（184）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

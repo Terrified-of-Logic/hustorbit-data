@@ -1,0 +1,262 @@
+{
+  "school": "机械科学与工程学院",
+  "homepage": "https://mse.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "机械科学与工程学院",
+      "kind": "receive",
+      "title": "机械科学与工程学院（100）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "机械科学与工程学院（100）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "机械科学与工程学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "机械科学与工程学院（100）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "机械科学与工程学院/院级资料/推免接收/机械科学与工程学院（100）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 174118,
+      "sha256": "21d1c31706c3f64da0170dfc3f6d30e6059eaff49cb23773211e709f8dfc91cc",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "100"
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "智能制造工程",
+      "program_title": "智能制造工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 5,
+      "source_pdf_page_end": 22,
+      "printed_page_start": 1,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/智能制造工程/培养方案/机械科学与工程学院_智能制造工程_2026级本科培养方案.pdf",
+      "bytes": 1068214,
+      "sha256": "51cab2bef9a9e535502f836e8dff1c2750fce918bbcb39814b7679fdae433d06",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "机械设计制造及其自动化",
+      "program_title": "机械设计制造及其自动化",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 23,
+      "source_pdf_page_end": 39,
+      "printed_page_start": 19,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化_2026级本科培养方案.pdf",
+      "bytes": 1010398,
+      "sha256": "c252c88f5413dc9053af10ff2d926ece6d746d34dae943f3103adf6b95d8740e",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "机械设计制造及其自动化",
+      "program_title": "机械设计制造及其自动化（先进电子制造启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 40,
+      "source_pdf_page_end": 58,
+      "printed_page_start": 36,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化（先进电子制造启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 742244,
+      "sha256": "d4425659573141d573248c2146ccdb7e99cdadd3025d27097344085e8b660a40",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "机器人工程",
+      "program_title": "机器人工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 59,
+      "source_pdf_page_end": 73,
+      "printed_page_start": 55,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程_2026级本科培养方案.pdf",
+      "bytes": 739923,
+      "sha256": "578995f9ddb8a4f51c47e44e93dd0fced0986fcf211b2f97919788fb0a89c9d1",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "机器人工程",
+      "program_title": "机器人工程（科创实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 74,
+      "source_pdf_page_end": 89,
+      "printed_page_start": 70,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（科创实验班）_2026级本科培养方案.pdf",
+      "bytes": 1025101,
+      "sha256": "6578556ea03f2bcf712110f99f4abf2730c4105b90351082c0b4299ee114e5a8",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "机器人工程",
+      "program_title": "机器人工程（智能机器人启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 90,
+      "source_pdf_page_end": 109,
+      "printed_page_start": 86,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（智能机器人启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 980869,
+      "sha256": "ed09f3072dd7a19ce73f8e2b2cd02dd3bcd5188f35892af7101199624222df1b",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "工业工程",
+      "program_title": "工业工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 110,
+      "source_pdf_page_end": 125,
+      "printed_page_start": 106,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/工业工程/培养方案/机械科学与工程学院_工业工程_2026级本科培养方案.pdf",
+      "bytes": 1140358,
+      "sha256": "dac7d3f6fb2143b671124478053e39a3d061a63b88015067fb53966213d06687",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "测控技术与仪器",
+      "program_title": "测控技术与仪器",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 126,
+      "source_pdf_page_end": 139,
+      "printed_page_start": 122,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/测控技术与仪器/培养方案/机械科学与工程学院_测控技术与仪器_2026级本科培养方案.pdf",
+      "bytes": 1039110,
+      "sha256": "71986ee41ec20fc36beeba01ffe87edf3e22f3fc95a4e595d98b876d57876602",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "机械科学与工程学院",
+      "major": "机械设计制造及其自动化",
+      "program_title": "机械设计制造及其自动化（国际学生）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 140,
+      "source_pdf_page_end": 155,
+      "printed_page_start": 136,
+      "format_status": "official_volume_excerpt",
+      "local_path": "机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化（国际学生）_2026级本科培养方案.pdf",
+      "bytes": 627350,
+      "sha256": "7545526ee985b3a26c7d1ecdcabc9b092504c927aa20da2e8753730a0cf3277a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "机械科学与工程学院",
+      "code": "080202",
+      "major": "机械设计制造及其自动化",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "机械科学与工程学院/机械设计制造及其自动化",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化_2026级本科培养方案.pdf",
+        "机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化（先进电子制造启明实验班）_2026级本科培养方案.pdf",
+        "机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化（国际学生）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "机械科学与工程学院",
+      "code": "080301",
+      "major": "测控技术与仪器",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "机械科学与工程学院/测控技术与仪器",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "机械科学与工程学院/测控技术与仪器/培养方案/机械科学与工程学院_测控技术与仪器_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "机械科学与工程学院",
+      "code": "080803T",
+      "major": "机器人工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "机械科学与工程学院/机器人工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程_2026级本科培养方案.pdf",
+        "机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（智能机器人启明实验班）_2026级本科培养方案.pdf",
+        "机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（科创实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "机械科学与工程学院",
+      "code": "120701",
+      "major": "工业工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "机械科学与工程学院/工业工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "机械科学与工程学院/工业工程/培养方案/机械科学与工程学院_工业工程_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "机械科学与工程学院/院级资料/推免接收/机械科学与工程学院（100）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

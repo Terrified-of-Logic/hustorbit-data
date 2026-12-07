@@ -1,0 +1,295 @@
+{
+  "school": "管理学院",
+  "homepage": "https://cm.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "管理学院",
+      "kind": "receive",
+      "title": "管理学院2027年接收推荐免试研究生工作细则",
+      "url": "https://cm.hust.edu.cn/info/2137/38414.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "kind": "receive",
+      "title": "管理学院（300）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "管理学院（300）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "管理学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "管理学院（300）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "管理学院/院级资料/推免接收/管理学院（300）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 245601,
+      "sha256": "822467385688271c2a5605dc731e06670469a851ecd4a591203071d196873349",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "300"
+    },
+    {
+      "school": "管理学院",
+      "major": "工商管理",
+      "program_title": "工商管理",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 294,
+      "source_pdf_page_end": 307,
+      "printed_page_start": 290,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/工商管理/培养方案/管理学院_工商管理_2026级本科培养方案.pdf",
+      "bytes": 872179,
+      "sha256": "799bfb7d8abe8a6d068cfae94254b86df5ed327b4cc98e43b0cab63d9f10e514",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": "市场营销",
+      "program_title": "市场营销",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 308,
+      "source_pdf_page_end": 320,
+      "printed_page_start": 304,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/市场营销/培养方案/管理学院_市场营销_2026级本科培养方案.pdf",
+      "bytes": 831676,
+      "sha256": "ff41e01af7110dbffd8a822c5a9b7aa08f9bd34c07f5767f9ce6673ae124c515",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": "会计学",
+      "program_title": "会计学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 321,
+      "source_pdf_page_end": 334,
+      "printed_page_start": 317,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/会计学/培养方案/管理学院_会计学_2026级本科培养方案.pdf",
+      "bytes": 846953,
+      "sha256": "87c3d83a79792b7c9233ddfe8fa7ed061dcf3b738bd5788e0d9d4504ee8f1282",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": "信息管理与信息系统",
+      "program_title": "信息管理与信息系统",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 335,
+      "source_pdf_page_end": 349,
+      "printed_page_start": 331,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/信息管理与信息系统/培养方案/管理学院_信息管理与信息系统_2026级本科培养方案.pdf",
+      "bytes": 755318,
+      "sha256": "eaffbe3e54cf256545c1d84de46871e576eea78dc47fc3bc75a1d8ceecd6b652",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": "计算金融",
+      "program_title": "计算金融",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 350,
+      "source_pdf_page_end": 363,
+      "printed_page_start": 346,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/计算金融/培养方案/管理学院_计算金融_2026级本科培养方案.pdf",
+      "bytes": 917775,
+      "sha256": "9af1e34ac8308fbac4a54de8dad7ad4976ca41f2a828cdb3a4293fb4b1ffdae9",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": "供应链管理",
+      "program_title": "供应链管理（工业工程双学位）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 364,
+      "source_pdf_page_end": 379,
+      "printed_page_start": 360,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/供应链管理/培养方案/管理学院_供应链管理（工业工程双学位）_2026级本科培养方案.pdf",
+      "bytes": 756752,
+      "sha256": "b8237855d99cf03ee76dc20ac33d08a10114f346ee01bb2b72720956d92b0f3d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": "大数据管理与应用",
+      "program_title": "大数据管理与应用（数智管理优化启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 380,
+      "source_pdf_page_end": 397,
+      "printed_page_start": 376,
+      "format_status": "official_volume_excerpt",
+      "local_path": "管理学院/大数据管理与应用/培养方案/管理学院_大数据管理与应用（数智管理优化启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 853916,
+      "sha256": "d9c358e62b5980b8ce75255d55ff68b602c1a75e9d7405ecd59af6bcc2892aa5",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "管理学院",
+      "code": "020201K",
+      "major": "财政学",
+      "duration": "四年",
+      "degree": "经济学",
+      "folder": "管理学院/财政学",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "管理学院",
+      "code": "120102",
+      "major": "信息管理与信息系统",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/信息管理与信息系统",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/信息管理与信息系统/培养方案/管理学院_信息管理与信息系统_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "管理学院",
+      "code": "120108T",
+      "major": "大数据管理与应用",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/大数据管理与应用",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/大数据管理与应用/培养方案/管理学院_大数据管理与应用（数智管理优化启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "管理学院",
+      "code": "120110T",
+      "major": "计算金融",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/计算金融",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/计算金融/培养方案/管理学院_计算金融_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "管理学院",
+      "code": "120201K",
+      "major": "工商管理",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/工商管理",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/工商管理/培养方案/管理学院_工商管理_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "管理学院",
+      "code": "120202",
+      "major": "市场营销",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/市场营销",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/市场营销/培养方案/管理学院_市场营销_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "管理学院",
+      "code": "120203K",
+      "major": "会计学",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/会计学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/会计学/培养方案/管理学院_会计学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "管理学院",
+      "code": "120204",
+      "major": "财务管理",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/财务管理",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "管理学院",
+      "code": "120601",
+      "major": "物流管理",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/物流管理",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "管理学院",
+      "code": "120604T",
+      "major": "供应链管理",
+      "duration": "四年",
+      "degree": "管理学",
+      "folder": "管理学院/供应链管理",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "管理学院/供应链管理/培养方案/管理学院_供应链管理（工业工程双学位）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "管理学院/院级资料/推免接收/管理学院（300）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "school": "能源与动力工程学院",
+  "homepage": "https://energy.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "能源与动力工程学院",
+      "kind": "receive",
+      "title": "能源与动力工程学院（121）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "能源与动力工程学院（121）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "能源与动力工程学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "能源与动力工程学院（121）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "能源与动力工程学院/院级资料/推免接收/能源与动力工程学院（121）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 175899,
+      "sha256": "f3167c3a59e1feec46c714b1bdc3c2a4cca470fbd466c65c054409ece6e84e7c",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "121"
+    },
+    {
+      "school": "能源与动力工程学院",
+      "major": "能源与动力工程",
+      "program_title": "能源与动力工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 217,
+      "source_pdf_page_end": 233,
+      "printed_page_start": 213,
+      "format_status": "official_volume_excerpt",
+      "local_path": "能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程_2026级本科培养方案.pdf",
+      "bytes": 851458,
+      "sha256": "d5b332da3e7d51c742e85c606e49977caaba96e783a708ac7b68824c684ea8ff",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "能源与动力工程学院",
+      "major": "能源与动力工程",
+      "program_title": "能源与动力工程（碳中和启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 234,
+      "source_pdf_page_end": 253,
+      "printed_page_start": 230,
+      "format_status": "official_volume_excerpt",
+      "local_path": "能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程（碳中和启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 871231,
+      "sha256": "502432c55af118d266879dec8f79c75c01a62b790e691163372db4af3fd52c37",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "能源与动力工程学院",
+      "major": "新能源科学与工程",
+      "program_title": "新能源科学与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 254,
+      "source_pdf_page_end": 268,
+      "printed_page_start": 250,
+      "format_status": "official_volume_excerpt",
+      "local_path": "能源与动力工程学院/新能源科学与工程/培养方案/能源与动力工程学院_新能源科学与工程_2026级本科培养方案.pdf",
+      "bytes": 1104350,
+      "sha256": "6160d0927a455819654cdee980c0f8926cba5d0f9a22c507c68fb15fb54be6e4",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "能源与动力工程学院",
+      "major": "核工程与核技术",
+      "program_title": "核工程与核技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 269,
+      "source_pdf_page_end": 281,
+      "printed_page_start": 265,
+      "format_status": "official_volume_excerpt",
+      "local_path": "能源与动力工程学院/核工程与核技术/培养方案/能源与动力工程学院_核工程与核技术_2026级本科培养方案.pdf",
+      "bytes": 839239,
+      "sha256": "c3d38236684c746b676663f070fb1b9c5a635527222c5a346dcf62b597300d1e",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "能源与动力工程学院",
+      "major": "储能科学与工程",
+      "program_title": "储能科学与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+      "source_pdf_page_start": 282,
+      "source_pdf_page_end": 297,
+      "printed_page_start": 278,
+      "format_status": "official_volume_excerpt",
+      "local_path": "能源与动力工程学院/储能科学与工程/培养方案/能源与动力工程学院_储能科学与工程_2026级本科培养方案.pdf",
+      "bytes": 1113423,
+      "sha256": "127c7179698ca4fe49771cfc18c00bc77281af438086d98f8bb94827f18150ae",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "能源与动力工程学院",
+      "code": "080504T",
+      "major": "储能科学与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "能源与动力工程学院/储能科学与工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "能源与动力工程学院/储能科学与工程/培养方案/能源与动力工程学院_储能科学与工程_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "能源与动力工程学院",
+      "code": "080501",
+      "major": "能源与动力工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "能源与动力工程学院/能源与动力工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程_2026级本科培养方案.pdf",
+        "能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程（碳中和启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "能源与动力工程学院",
+      "code": "080503T",
+      "major": "新能源科学与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "能源与动力工程学院/新能源科学与工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "能源与动力工程学院/新能源科学与工程/培养方案/能源与动力工程学院_新能源科学与工程_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "能源与动力工程学院",
+      "code": "082201",
+      "major": "核工程与核技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "能源与动力工程学院/核工程与核技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "能源与动力工程学院/核工程与核技术/培养方案/能源与动力工程学院_核工程与核技术_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "能源与动力工程学院/院级资料/推免接收/能源与动力工程学院（121）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "school": "计算机科学与技术学院",
+  "homepage": "https://www.cs.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "计算机科学与技术学院",
+      "kind": "plan",
+      "title": "计算机科学与技术学院2026级本科生培养方案",
+      "url": "https://cs.hust.edu.cn/info/1076/6346.htm",
+      "attachments": [
+        "2026级培养方案-计算机.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "kind": "recommend",
+      "title": "计算机科学与技术学院2027年推荐免试攻读硕士研究生工作方案及加分细则",
+      "url": "https://cs.hust.edu.cn/info/1438/6139.htm",
+      "attachments": [
+        "计算机学院2023级推荐免试攻读研究生奖励加分细则2026-9-13.xlsx",
+        "计算机学院推荐免试攻读2027年硕士研究生工作流程2026-9-13.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "kind": "receive",
+      "title": "计算机科学与技术学院（210）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "计算机科学与技术学院（210）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "计算机科学与技术学院",
+      "major": null,
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-计算机.pdf",
+      "source_url": "https://cs.hust.edu.cn/info/1076/6346.htm",
+      "local_path": "计算机科学与技术学院/院级资料/培养方案/计算机科学与技术学院_2026级本科培养方案.pdf",
+      "bytes": 2165521,
+      "sha256": "152d0a9de4ea550603caba8bf8bae18db024d1d54c353a9946ff213c3141766c",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "original_filename": "计算机学院推荐免试攻读2027年硕士研究生工作流程2026-9-13.pdf",
+      "source_url": "https://cs.hust.edu.cn/info/1438/6139.htm",
+      "local_path": "计算机科学与技术学院/院级资料/推免推荐/计算机科学与技术学院_2027届推免推荐工作流程.pdf",
+      "bytes": 256946,
+      "sha256": "9af1b0782ac02735f3012438fe495c526be877f901502841401542769a30d67f",
+      "publication_year": 2026,
+      "graduation_year": 2027
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "original_filename": "计算机学院2023级推荐免试攻读研究生奖励加分细则2026-9-13.xlsx",
+      "source_url": "https://cs.hust.edu.cn/info/1438/6139.htm",
+      "local_path": "计算机科学与技术学院/院级资料/推免推荐/计算机科学与技术学院_2027届推免推荐奖励加分细则.xlsx",
+      "bytes": 14953,
+      "sha256": "2647f43e77fd56e077d8543c4cf995ee0227818c1dc3d196080aac0ecbb8ccaf",
+      "publication_year": 2026,
+      "graduation_year": 2027
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "计算机科学与技术学院（210）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "计算机科学与技术学院/院级资料/推免接收/计算机科学与技术学院（210）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 176137,
+      "sha256": "e71e0d5c701c23e0fd327cece70df2a7f65e26643eeba38defb1cd498074f392",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "210"
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": "计算机科学与技术",
+      "program_title": "计算机科学与技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 63,
+      "source_pdf_page_end": 78,
+      "printed_page_start": 59,
+      "format_status": "official_volume_excerpt",
+      "local_path": "计算机科学与技术学院/计算机科学与技术/培养方案/计算机科学与技术学院_计算机科学与技术_2026级本科培养方案.pdf",
+      "bytes": 749222,
+      "sha256": "f4cac89477c80b5665eee0d8729b259dcc9e35bf2244a3f211920860de4767dc",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": "计算机科学与技术",
+      "program_title": "计算机科学与技术（图灵启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 79,
+      "source_pdf_page_end": 94,
+      "printed_page_start": 75,
+      "format_status": "official_volume_excerpt",
+      "local_path": "计算机科学与技术学院/计算机科学与技术/培养方案/计算机科学与技术学院_计算机科学与技术（图灵启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 755558,
+      "sha256": "b2b64dbf1fad1e2bdadc5a8bb85fc05b30fb941b53664b608057b9b607582b17",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": "数据科学与大数据技术",
+      "program_title": "数据科学与大数据技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 95,
+      "source_pdf_page_end": 109,
+      "printed_page_start": 91,
+      "format_status": "official_volume_excerpt",
+      "local_path": "计算机科学与技术学院/数据科学与大数据技术/培养方案/计算机科学与技术学院_数据科学与大数据技术_2026级本科培养方案.pdf",
+      "bytes": 753789,
+      "sha256": "acaf2db828840dbc0834a6021b31ce31e2e9848aa91fd69196e7060d26cfe261",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": "智能科学与技术",
+      "program_title": "智能科学与技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 110,
+      "source_pdf_page_end": 125,
+      "printed_page_start": 106,
+      "format_status": "official_volume_excerpt",
+      "local_path": "计算机科学与技术学院/智能科学与技术/培养方案/计算机科学与技术学院_智能科学与技术_2026级本科培养方案.pdf",
+      "bytes": 757176,
+      "sha256": "14471f28eadc757fe8286481541aec93be6193acc35b1c5f7d32f88e8d8f9663",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "major": "数学与应用数学",
+      "program_title": "数学与应用数学（强基计划实验班，智能科学）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 126,
+      "source_pdf_page_end": 142,
+      "printed_page_start": 122,
+      "format_status": "official_volume_excerpt",
+      "local_path": "计算机科学与技术学院/数学与应用数学/培养方案/计算机科学与技术学院_数学与应用数学（强基计划实验班，智能科学）_2026级本科培养方案.pdf",
+      "bytes": 762350,
+      "sha256": "0eae91665a6e2d0c72807795d243fcdc7385ce79dc9376242cbf2ec327c4c050",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "计算机科学与技术学院",
+      "code": "080910T",
+      "major": "数据科学与大数据技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "计算机科学与技术学院/数据科学与大数据技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "计算机科学与技术学院/数据科学与大数据技术/培养方案/计算机科学与技术学院_数据科学与大数据技术_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "code": "080901",
+      "major": "计算机科学与技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "计算机科学与技术学院/计算机科学与技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "计算机科学与技术学院/计算机科学与技术/培养方案/计算机科学与技术学院_计算机科学与技术_2026级本科培养方案.pdf",
+        "计算机科学与技术学院/计算机科学与技术/培养方案/计算机科学与技术学院_计算机科学与技术（图灵启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "code": "080905",
+      "major": "物联网工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "计算机科学与技术学院/物联网工程",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "计算机科学与技术学院",
+      "code": "080907T",
+      "major": "智能科学与技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "计算机科学与技术学院/智能科学与技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "计算机科学与技术学院/智能科学与技术/培养方案/计算机科学与技术学院_智能科学与技术_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [
+    "计算机科学与技术学院/院级资料/推免推荐/计算机科学与技术学院_2027届推免推荐工作流程.pdf",
+    "计算机科学与技术学院/院级资料/推免推荐/计算机科学与技术学院_2027届推免推荐奖励加分细则.xlsx"
+  ],
+  "receiving_policy_files": [
+    "计算机科学与技术学院/院级资料/推免接收/计算机科学与技术学院（210）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "school": "软件学院",
+  "homepage": "https://sse.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "软件学院",
+      "kind": "receive",
+      "title": "软件学院（921）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "软件学院（921）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "软件学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "软件学院（921）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "软件学院/院级资料/推免接收/软件学院（921）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 169711,
+      "sha256": "38ef68c9dd159a997513ab6fd4b5ddbfd9ee0b8d24afac7d4a7d860e20a766dd",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "921"
+    },
+    {
+      "school": "软件学院",
+      "major": "软件工程",
+      "program_title": "软件工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 524,
+      "source_pdf_page_end": 538,
+      "printed_page_start": 520,
+      "format_status": "official_volume_excerpt",
+      "local_path": "软件学院/软件工程/培养方案/软件学院_软件工程_2026级本科培养方案.pdf",
+      "bytes": 942364,
+      "sha256": "31c0adfc9a7cbe93430ff170f6b3c9bc0d336083c44cd99e458d3a57abd96a9a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "软件学院",
+      "major": "软件工程",
+      "program_title": "软件工程（AI 大模型试验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 539,
+      "source_pdf_page_end": 553,
+      "printed_page_start": 535,
+      "format_status": "official_volume_excerpt",
+      "local_path": "软件学院/软件工程/培养方案/软件学院_软件工程（AI 大模型试验班）_2026级本科培养方案.pdf",
+      "bytes": 930619,
+      "sha256": "2361f3ece2943f52dd4b18527ce71c7df474dc144ed95d62bd6bc3d266098365",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "软件学院",
+      "major": "软件工程",
+      "program_title": "软件工程（国际学生）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 554,
+      "source_pdf_page_end": 566,
+      "printed_page_start": 550,
+      "format_status": "official_volume_excerpt",
+      "local_path": "软件学院/软件工程/培养方案/软件学院_软件工程（国际学生）_2026级本科培养方案.pdf",
+      "bytes": 915515,
+      "sha256": "f00e389937eba1438a821d9531566d480c9e289d60b35cbbdbf385438fbcddea",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "软件学院",
+      "major": "软件工程",
+      "program_title": "软件工程（人工智能方向-国际学生英文班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 567,
+      "source_pdf_page_end": 583,
+      "printed_page_start": 563,
+      "format_status": "official_volume_excerpt",
+      "local_path": "软件学院/软件工程/培养方案/软件学院_软件工程（人工智能方向-国际学生英文班）_2026级本科培养方案.pdf",
+      "bytes": 942882,
+      "sha256": "ba40ef8c98a2338ceda5c83ceab06214353b010de45248fd1cf7db026ead5b4b",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "软件学院",
+      "code": "080902",
+      "major": "软件工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "软件学院/软件工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "软件学院/软件工程/培养方案/软件学院_软件工程_2026级本科培养方案.pdf",
+        "软件学院/软件工程/培养方案/软件学院_软件工程（AI 大模型试验班）_2026级本科培养方案.pdf",
+        "软件学院/软件工程/培养方案/软件学院_软件工程（人工智能方向-国际学生英文班）_2026级本科培养方案.pdf",
+        "软件学院/软件工程/培养方案/软件学院_软件工程（国际学生）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "软件学院",
+      "code": "080906",
+      "major": "数字媒体技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "软件学院/数字媒体技术",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "软件学院/院级资料/推免接收/软件学院（921）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

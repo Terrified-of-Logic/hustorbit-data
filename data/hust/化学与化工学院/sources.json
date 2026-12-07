@@ -1,0 +1,161 @@
+{
+  "school": "化学与化工学院",
+  "homepage": "https://chem.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "化学与化工学院",
+      "kind": "receive",
+      "title": "化学与化工学院（013）2027年接收推免研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "化学与化工学院（013）2027年接收推免研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "化学与化工学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "化学与化工学院（013）2027年接收推免研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "化学与化工学院/院级资料/推免接收/化学与化工学院（013）2027年接收推免研究生工作细则.pdf",
+      "bytes": 170885,
+      "sha256": "1ee31c5acfae3d91940d714c40b6cc53dce9b188ecd5894bef2e7e687b2a942f",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "013"
+    },
+    {
+      "school": "化学与化工学院",
+      "major": "应用化学",
+      "program_title": "应用化学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 166,
+      "source_pdf_page_end": 179,
+      "printed_page_start": 162,
+      "format_status": "official_volume_excerpt",
+      "local_path": "化学与化工学院/应用化学/培养方案/化学与化工学院_应用化学_2026级本科培养方案.pdf",
+      "bytes": 771760,
+      "sha256": "9e987b86d506c00ac70cd71230747e5629e1d09989f96ae6e8ccad996497d8d2",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "化学与化工学院",
+      "major": "化学",
+      "program_title": "化学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 180,
+      "source_pdf_page_end": 192,
+      "printed_page_start": 176,
+      "format_status": "official_volume_excerpt",
+      "local_path": "化学与化工学院/化学/培养方案/化学与化工学院_化学_2026级本科培养方案.pdf",
+      "bytes": 774749,
+      "sha256": "547776fb79e32c9feea52cddb017cdf02140dd338f2ab297b25d68afdc12e44f",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "化学与化工学院",
+      "major": "化学",
+      "program_title": "化学（拔尖基地启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 193,
+      "source_pdf_page_end": 214,
+      "printed_page_start": 189,
+      "format_status": "official_volume_excerpt",
+      "local_path": "化学与化工学院/化学/培养方案/化学与化工学院_化学（拔尖基地启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 833113,
+      "sha256": "f2997bbddc90a9d7570ad5322a83335d1673f3e2b6d35bab62c2548482c34029",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "化学与化工学院",
+      "major": "化学",
+      "program_title": "化学（强基计划实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 215,
+      "source_pdf_page_end": 236,
+      "printed_page_start": 211,
+      "format_status": "official_volume_excerpt",
+      "local_path": "化学与化工学院/化学/培养方案/化学与化工学院_化学（强基计划实验班）_2026级本科培养方案.pdf",
+      "bytes": 817994,
+      "sha256": "db27c1bd28ca78e2964c9c0f94f09cd02541ec284da9c77487da5d3caab000be",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "化学与化工学院",
+      "code": "070302",
+      "major": "应用化学",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "化学与化工学院/应用化学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "化学与化工学院/应用化学/培养方案/化学与化工学院_应用化学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "化学与化工学院",
+      "code": "080705",
+      "major": "光电信息科学与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "化学与化工学院/光电信息科学与工程",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "化学与化工学院",
+      "code": "081301",
+      "major": "化学工程与工艺",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "化学与化工学院/化学工程与工艺",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "化学与化工学院",
+      "code": "070301",
+      "major": "化学",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "化学与化工学院/化学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "化学与化工学院/化学/培养方案/化学与化工学院_化学_2026级本科培养方案.pdf",
+        "化学与化工学院/化学/培养方案/化学与化工学院_化学（强基计划实验班）_2026级本科培养方案.pdf",
+        "化学与化工学院/化学/培养方案/化学与化工学院_化学（拔尖基地启明实验班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "化学与化工学院/院级资料/推免接收/化学与化工学院（013）2027年接收推免研究生工作细则.pdf"
+  ]
+}

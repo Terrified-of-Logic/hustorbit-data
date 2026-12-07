@@ -1,0 +1,223 @@
+{
+  "school": "新闻与信息传播学院",
+  "homepage": "https://sjic.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "新闻与信息传播学院",
+      "kind": "receive",
+      "title": "新闻与信息传播学院（450）2027年接收推荐免试研究生工作细则",
+      "url": "https://sjic.hust.edu.cn/info/1238/14322.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "kind": "receive",
+      "title": "新闻与信息传播学院（450）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "新闻与信息传播学院（450）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "新闻与信息传播学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "新闻与信息传播学院（450）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "新闻与信息传播学院/院级资料/推免接收/新闻与信息传播学院（450）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 172505,
+      "sha256": "aadf0237c37b47518a909a4e001280d93a9948f5ab9bdc70e334cd6cb5bd7265",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "450"
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "major": "新闻学",
+      "program_title": "新闻学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 146,
+      "source_pdf_page_end": 156,
+      "printed_page_start": 142,
+      "format_status": "official_volume_excerpt",
+      "local_path": "新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学_2026级本科培养方案.pdf",
+      "bytes": 918685,
+      "sha256": "39f47b1181f09dbb0f43f5f22261c955a7de2f83e1e34760d70be4a7dc301bd8",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "major": "新闻学",
+      "program_title": "新闻学（新闻评论）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 157,
+      "source_pdf_page_end": 168,
+      "printed_page_start": 153,
+      "format_status": "official_volume_excerpt",
+      "local_path": "新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学（新闻评论）_2026级本科培养方案.pdf",
+      "bytes": 913486,
+      "sha256": "85b519012f385e3cb4d2051b4391a1cd74f37e675441824898d880d87b65647e",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "major": "广播电视学",
+      "program_title": "广播电视学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 169,
+      "source_pdf_page_end": 179,
+      "printed_page_start": 165,
+      "format_status": "official_volume_excerpt",
+      "local_path": "新闻与信息传播学院/广播电视学/培养方案/新闻与信息传播学院_广播电视学_2026级本科培养方案.pdf",
+      "bytes": 1055119,
+      "sha256": "226c567900313a66b0fdbcc7282f84e132a0c0f7907dc46f2d71a0748b585d2a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "major": "广告学",
+      "program_title": "广告学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 180,
+      "source_pdf_page_end": 190,
+      "printed_page_start": 176,
+      "format_status": "official_volume_excerpt",
+      "local_path": "新闻与信息传播学院/广告学/培养方案/新闻与信息传播学院_广告学_2026级本科培养方案.pdf",
+      "bytes": 785925,
+      "sha256": "443a17c1692b2b2b0c6bb6e462aae261fd331ebb2d5c34f39c3a5a8f7672132d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "major": "传播学",
+      "program_title": "传播学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 191,
+      "source_pdf_page_end": 201,
+      "printed_page_start": 187,
+      "format_status": "official_volume_excerpt",
+      "local_path": "新闻与信息传播学院/传播学/培养方案/新闻与信息传播学院_传播学_2026级本科培养方案.pdf",
+      "bytes": 720669,
+      "sha256": "a0641f4d5071c7d5256ca1e6aa88cb442e20dd6806fdc7c26ab8ae4e625bf3a3",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "major": "播音与主持艺术",
+      "program_title": "播音与主持艺术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 202,
+      "source_pdf_page_end": 212,
+      "printed_page_start": 198,
+      "format_status": "official_volume_excerpt",
+      "local_path": "新闻与信息传播学院/播音与主持艺术/培养方案/新闻与信息传播学院_播音与主持艺术_2026级本科培养方案.pdf",
+      "bytes": 912979,
+      "sha256": "f33ea63691d98ad16e399b826a746842c9b0fd9ac04fa145f8d4fd160c238077",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "新闻与信息传播学院",
+      "code": "050301",
+      "major": "新闻学",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "新闻与信息传播学院/新闻学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学_2026级本科培养方案.pdf",
+        "新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学（新闻评论）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "code": "050302",
+      "major": "广播电视学",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "新闻与信息传播学院/广播电视学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "新闻与信息传播学院/广播电视学/培养方案/新闻与信息传播学院_广播电视学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "code": "050303",
+      "major": "广告学",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "新闻与信息传播学院/广告学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "新闻与信息传播学院/广告学/培养方案/新闻与信息传播学院_广告学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "code": "050304",
+      "major": "传播学",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "新闻与信息传播学院/传播学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "新闻与信息传播学院/传播学/培养方案/新闻与信息传播学院_传播学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "新闻与信息传播学院",
+      "code": "130309",
+      "major": "播音与主持艺术",
+      "duration": "四年",
+      "degree": "艺术学",
+      "folder": "新闻与信息传播学院/播音与主持艺术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "新闻与信息传播学院/播音与主持艺术/培养方案/新闻与信息传播学院_播音与主持艺术_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "新闻与信息传播学院/院级资料/推免接收/新闻与信息传播学院（450）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "school": "社会学院",
+  "homepage": "https://soci.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "社会学院",
+      "kind": "receive",
+      "title": "社会学院（404）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "社会学院（404）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "社会学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "社会学院（404）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "社会学院/院级资料/推免接收/社会学院（404）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 169319,
+      "sha256": "2d48e913feb9a76f86ce448a3a43f4ddb0c90ad4e2cb49f20b58dfcfd4745024",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "404"
+    },
+    {
+      "school": "社会学院",
+      "major": "社会学",
+      "program_title": "社会学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 5,
+      "source_pdf_page_end": 18,
+      "printed_page_start": 1,
+      "format_status": "official_volume_excerpt",
+      "local_path": "社会学院/社会学/培养方案/社会学院_社会学_2026级本科培养方案.pdf",
+      "bytes": 978519,
+      "sha256": "0d7ab258f16aaacb2eeb54a0399a49c131b4af0d6ca81529dac20ad2dd4a1be8",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "社会学院",
+      "major": "社会工作",
+      "program_title": "社会工作",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 19,
+      "source_pdf_page_end": 30,
+      "printed_page_start": 15,
+      "format_status": "official_volume_excerpt",
+      "local_path": "社会学院/社会工作/培养方案/社会学院_社会工作_2026级本科培养方案.pdf",
+      "bytes": 993146,
+      "sha256": "29ad9210fe528bc369d41f8c64a0bf7c2e30907e6ea9a953d5fc6f7935534940",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "社会学院",
+      "code": "030301",
+      "major": "社会学",
+      "duration": "四年",
+      "degree": "法学",
+      "folder": "社会学院/社会学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "社会学院/社会学/培养方案/社会学院_社会学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "社会学院",
+      "code": "030302",
+      "major": "社会工作",
+      "duration": "四年",
+      "degree": "法学",
+      "folder": "社会学院/社会工作",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "社会学院/社会工作/培养方案/社会学院_社会工作_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "社会学院/院级资料/推免接收/社会学院（404）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

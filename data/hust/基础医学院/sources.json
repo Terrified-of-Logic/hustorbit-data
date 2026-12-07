@@ -1,0 +1,109 @@
+{
+  "school": "基础医学院",
+  "homepage": "https://jcyxy.tjmu.edu.cn/",
+  "sources": [
+    {
+      "school": "基础医学院",
+      "kind": "receive",
+      "title": "基础医学院2027年接收推荐免试研究生工作细则",
+      "url": "https://jcyxy.tjmu.edu.cn/info/1571/9977.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "基础医学院",
+      "kind": "receive",
+      "title": "基础医学院（510）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "基础医学院（510）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "基础医学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "基础医学院（510）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "基础医学院/院级资料/推免接收/基础医学院（510）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 243231,
+      "sha256": "b4c1d35a3588308c44e17562e758b582791bc1fb787248b9e950fc82c1d847ca",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "510"
+    },
+    {
+      "school": "基础医学院",
+      "major": "基础医学",
+      "program_title": "基础医学（强基计划实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 240,
+      "source_pdf_page_end": 264,
+      "printed_page_start": 236,
+      "format_status": "official_volume_excerpt",
+      "local_path": "基础医学院/基础医学/培养方案/基础医学院_基础医学（强基计划实验班）_2026级本科培养方案.pdf",
+      "bytes": 1056282,
+      "sha256": "0fd5fa54cdf406e5ae84912f55fb6a0aded1e816ed3bdb056c1139013fa10bc7",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "基础医学院",
+      "major": "基础医学",
+      "program_title": "基础医学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 265,
+      "source_pdf_page_end": 283,
+      "printed_page_start": 261,
+      "format_status": "official_volume_excerpt",
+      "local_path": "基础医学院/基础医学/培养方案/基础医学院_基础医学_2026级本科培养方案.pdf",
+      "bytes": 1086777,
+      "sha256": "89af09d729346b073699e1543ce9a9ee30d0b227e494f453ffc6cd60ede85324",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "基础医学院",
+      "code": "101002",
+      "major": "医学实验技术",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "基础医学院/医学实验技术",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "基础医学院",
+      "code": "100101K",
+      "major": "基础医学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "基础医学院/基础医学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "基础医学院/基础医学/培养方案/基础医学院_基础医学_2026级本科培养方案.pdf",
+        "基础医学院/基础医学/培养方案/基础医学院_基础医学（强基计划实验班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "基础医学院/院级资料/推免接收/基础医学院（510）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

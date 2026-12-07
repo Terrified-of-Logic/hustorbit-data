@@ -1,0 +1,309 @@
+{
+  "school": "临床学院",
+  "homepage": null,
+  "sources": [],
+  "files": [
+    {
+      "school": "临床学院",
+      "major": "临床医学",
+      "program_title": "临床医学（八年制）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 5,
+      "source_pdf_page_end": 35,
+      "printed_page_start": 1,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/临床医学/培养方案/临床学院_临床医学（八年制）_2026级本科培养方案.pdf",
+      "bytes": 986820,
+      "sha256": "3eb6cab7218d13c3bd796865086b6a87a18efecbf6abafcf467379e55a943366",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "临床医学",
+      "program_title": "临床医学（卓越医师启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 36,
+      "source_pdf_page_end": 58,
+      "printed_page_start": 32,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/临床医学/培养方案/临床学院_临床医学（卓越医师启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 962704,
+      "sha256": "33922ae3c3a4bf790586a056c21c7dd4699c7257798000ffd034f25c291b8727",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "临床医学",
+      "program_title": "临床医学（五年制中德实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 59,
+      "source_pdf_page_end": 81,
+      "printed_page_start": 55,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/临床医学/培养方案/临床学院_临床医学（五年制中德实验班）_2026级本科培养方案.pdf",
+      "bytes": 1285204,
+      "sha256": "c273dbf267d74ebc88dba8c7414c6417edca44abc3d28bd6960cc52302d4131d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "临床医学",
+      "program_title": "临床医学（五年制）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 82,
+      "source_pdf_page_end": 101,
+      "printed_page_start": 78,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/临床医学/培养方案/临床学院_临床医学（五年制）_2026级本科培养方案.pdf",
+      "bytes": 910887,
+      "sha256": "a5fb8abc920b20a120530926740c66d28b6f88c26137049bc9911581299c1fd8",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "临床医学",
+      "program_title": "临床医学（MBBS）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 102,
+      "source_pdf_page_end": 118,
+      "printed_page_start": 98,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/临床医学/培养方案/临床学院_临床医学（MBBS）_2026级本科培养方案.pdf",
+      "bytes": 1116844,
+      "sha256": "41c3b68af1c48675c03bcee0ce963cb9850cfb22a0160814fe7dfdb1b74590ea",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "儿科学",
+      "program_title": "儿科学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 119,
+      "source_pdf_page_end": 140,
+      "printed_page_start": 115,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/儿科学/培养方案/临床学院_儿科学_2026级本科培养方案.pdf",
+      "bytes": 1116412,
+      "sha256": "faa437ca6387e566ba6ec9c2ba5d4e78f8e6ac186c3f0e6ec5058a51219eed49",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "医学影像学",
+      "program_title": "医学影像学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 141,
+      "source_pdf_page_end": 160,
+      "printed_page_start": 137,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/医学影像学/培养方案/临床学院_医学影像学_2026级本科培养方案.pdf",
+      "bytes": 945708,
+      "sha256": "0e89e4744a7b991cd31b224d4e497ddce89caa7b19d0cc4b614658edeab24320",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "麻醉学",
+      "program_title": "麻醉学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 161,
+      "source_pdf_page_end": 184,
+      "printed_page_start": 157,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/麻醉学/培养方案/临床学院_麻醉学_2026级本科培养方案.pdf",
+      "bytes": 1017232,
+      "sha256": "707bc13bfa312b5026c36020b651140bec01ccb34649beb8a1ad21c1e44a6a9c",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "中西医临床医学",
+      "program_title": "中西医临床医学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 185,
+      "source_pdf_page_end": 207,
+      "printed_page_start": 181,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/中西医临床医学/培养方案/临床学院_中西医临床医学_2026级本科培养方案.pdf",
+      "bytes": 947542,
+      "sha256": "d260d4c222ec44221361e86a7efc3947d3b3746d08e790941344bf44893d155b",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "临床学院",
+      "major": "医学检验技术",
+      "program_title": "医学检验技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 224,
+      "source_pdf_page_end": 239,
+      "printed_page_start": 220,
+      "format_status": "official_volume_excerpt",
+      "local_path": "临床学院/医学检验技术/培养方案/临床学院_医学检验技术_2026级本科培养方案.pdf",
+      "bytes": 942278,
+      "sha256": "cd2c8859e0207b1a94b7516a6ca66ba4df847854da12371d38159304c0f76cb5",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "临床学院",
+      "code": "100201K",
+      "major": "临床医学",
+      "duration": "八年",
+      "degree": "医学",
+      "folder": "临床学院/临床医学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/临床医学/培养方案/临床学院_临床医学（八年制）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "100201K",
+      "major": "临床医学",
+      "duration": "七年",
+      "degree": "医学",
+      "folder": "临床学院/临床医学",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    },
+    {
+      "school": "临床学院",
+      "code": "100201K",
+      "major": "临床医学",
+      "duration": "六年",
+      "degree": "医学",
+      "folder": "临床学院/临床医学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/临床医学/培养方案/临床学院_临床医学（MBBS）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "100201K",
+      "major": "临床医学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "临床学院/临床医学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/临床医学/培养方案/临床学院_临床医学（五年制中德实验班）_2026级本科培养方案.pdf",
+        "临床学院/临床医学/培养方案/临床学院_临床医学（五年制）_2026级本科培养方案.pdf",
+        "临床学院/临床医学/培养方案/临床学院_临床医学（卓越医师启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "100202TK",
+      "major": "麻醉学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "临床学院/麻醉学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/麻醉学/培养方案/临床学院_麻醉学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "100203TK",
+      "major": "医学影像学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "临床学院/医学影像学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/医学影像学/培养方案/临床学院_医学影像学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "100207TK",
+      "major": "儿科学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "临床学院/儿科学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/儿科学/培养方案/临床学院_儿科学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "100601K",
+      "major": "中西医临床医学",
+      "duration": "五年",
+      "degree": "医学",
+      "folder": "临床学院/中西医临床医学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/中西医临床医学/培养方案/临床学院_中西医临床医学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "临床学院",
+      "code": "101001",
+      "major": "医学检验技术",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "临床学院/医学检验技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "临床学院/医学检验技术/培养方案/临床学院_医学检验技术_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": []
+}

@@ -1,0 +1,220 @@
+{
+  "school": "环境科学与工程学院",
+  "homepage": "https://ese.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "环境科学与工程学院",
+      "kind": "plan",
+      "title": "环境学院2026级本科专业人才培养方案",
+      "url": "https://ese.hust.edu.cn/info/1032/5970.htm",
+      "attachments": [
+        "2026级环境工程专业本科人才培养方案（发布版）.pdf",
+        "2026级给排水科学与工程专业本科人才培养方案（发布版）.pdf",
+        "2026级建筑环境与能源应用工程专业本科人才培养方案（发布版）.pdf",
+        "2026级环境科学与工程类（智慧环境启明实验班）专业本科人才培养方案（发布版）.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "kind": "receive",
+      "title": "环境科学与工程学院（261）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "环境科学与工程学院（261）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "环境科学与工程学院",
+      "major": "建筑环境与能源应用工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级建筑环境与能源应用工程专业本科人才培养方案（发布版）.pdf",
+      "source_url": "https://ese.hust.edu.cn/info/1032/5970.htm",
+      "local_path": "环境科学与工程学院/建筑环境与能源应用工程/培养方案/环境科学与工程学院_建筑环境与能源应用工程_2026级本科培养方案_学院发布版.pdf",
+      "bytes": 452293,
+      "sha256": "780f8f7d3f9ba13957df9bb53d4ed2f5897f8066fc94a9b56c18819ad7d29e4b",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "环境工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级环境工程专业本科人才培养方案（发布版）.pdf",
+      "source_url": "https://ese.hust.edu.cn/info/1032/5970.htm",
+      "local_path": "环境科学与工程学院/环境工程/培养方案/环境科学与工程学院_环境工程_2026级本科培养方案_学院发布版.pdf",
+      "bytes": 458854,
+      "sha256": "b99f2ea56847924070622cc284b3bb447497ea5e241c2adb5c5bb079cb11fc0a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "给排水科学与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级给排水科学与工程专业本科人才培养方案（发布版）.pdf",
+      "source_url": "https://ese.hust.edu.cn/info/1032/5970.htm",
+      "local_path": "环境科学与工程学院/给排水科学与工程/培养方案/环境科学与工程学院_给排水科学与工程_2026级本科培养方案_学院发布版.pdf",
+      "bytes": 496341,
+      "sha256": "86178ce131788e1280c2a264cf4add87e2a08dfe1ecc5f7ca11748025471ef09",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "环境科学与工程类（智慧环境启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级环境科学与工程类（智慧环境启明实验班）专业本科人才培养方案（发布版）.pdf",
+      "source_url": "https://ese.hust.edu.cn/info/1032/5970.htm",
+      "local_path": "环境科学与工程学院/环境科学与工程类（智慧环境启明实验班）/培养方案/环境科学与工程学院_智慧环境启明实验班_2026级本科培养方案.pdf",
+      "bytes": 581910,
+      "sha256": "e1923708a0e32c905bf9ab126ed51255c585451e7c2928b12f5bc47e66d78e67",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "环境科学与工程学院（261）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "环境科学与工程学院/院级资料/推免接收/环境科学与工程学院（261）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 174696,
+      "sha256": "63aa267958a22b405f41440a4dd1c5a2d6782e3f2e264b6c7a958b9843f71b8d",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "261"
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "环境工程",
+      "program_title": "环境工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-土建环分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-土建环分册（定稿）.pdf",
+      "source_pdf_page_start": 163,
+      "source_pdf_page_end": 178,
+      "printed_page_start": 159,
+      "format_status": "official_volume_excerpt",
+      "local_path": "环境科学与工程学院/环境工程/培养方案/环境科学与工程学院_环境工程_2026级本科培养方案.pdf",
+      "bytes": 1179718,
+      "sha256": "312027443886255b5c90325853aae62628282d432c2985ba66b66e8ca6f8f510",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "给排水科学与工程",
+      "program_title": "给排水科学与工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-土建环分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-土建环分册（定稿）.pdf",
+      "source_pdf_page_start": 179,
+      "source_pdf_page_end": 193,
+      "printed_page_start": 175,
+      "format_status": "official_volume_excerpt",
+      "local_path": "环境科学与工程学院/给排水科学与工程/培养方案/环境科学与工程学院_给排水科学与工程_2026级本科培养方案.pdf",
+      "bytes": 640308,
+      "sha256": "2109f0bd9d59c0f27c85e2e2220d040703edddfd26765bd629d6649f87b90f51",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "建筑环境与能源应用工程",
+      "program_title": "建筑环境与能源应用工程",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-土建环分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-土建环分册（定稿）.pdf",
+      "source_pdf_page_start": 194,
+      "source_pdf_page_end": 208,
+      "printed_page_start": 190,
+      "format_status": "official_volume_excerpt",
+      "local_path": "环境科学与工程学院/建筑环境与能源应用工程/培养方案/环境科学与工程学院_建筑环境与能源应用工程_2026级本科培养方案.pdf",
+      "bytes": 1102124,
+      "sha256": "806f2482d573782017090565e4055d824e8e0198e7f4337fe8552aedbd6c71d2",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": "环境科学与工程类",
+      "program_title": "环境科学与工程类（智慧环境启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-土建环分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-土建环分册（定稿）.pdf",
+      "source_pdf_page_start": 209,
+      "source_pdf_page_end": 238,
+      "printed_page_start": 205,
+      "format_status": "official_volume_excerpt",
+      "local_path": "环境科学与工程学院/环境科学与工程类/培养方案/环境科学与工程学院_环境科学与工程类（智慧环境启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 1222473,
+      "sha256": "8bcd761815c27debe3ef0ae16452ab99ff993ebad4fb6b74b1b60e9d90ad7ba2",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "环境科学与工程学院",
+      "code": "081003",
+      "major": "给排水科学与工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "环境科学与工程学院/给排水科学与工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "环境科学与工程学院/给排水科学与工程/培养方案/环境科学与工程学院_给排水科学与工程_2026级本科培养方案.pdf",
+        "环境科学与工程学院/给排水科学与工程/培养方案/环境科学与工程学院_给排水科学与工程_2026级本科培养方案_学院发布版.pdf"
+      ]
+    },
+    {
+      "school": "环境科学与工程学院",
+      "code": "082502",
+      "major": "环境工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "环境科学与工程学院/环境工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "环境科学与工程学院/环境工程/培养方案/环境科学与工程学院_环境工程_2026级本科培养方案.pdf",
+        "环境科学与工程学院/环境工程/培养方案/环境科学与工程学院_环境工程_2026级本科培养方案_学院发布版.pdf"
+      ]
+    },
+    {
+      "school": "环境科学与工程学院",
+      "code": "081002",
+      "major": "建筑环境与能源应用工程",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "环境科学与工程学院/建筑环境与能源应用工程",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "环境科学与工程学院/建筑环境与能源应用工程/培养方案/环境科学与工程学院_建筑环境与能源应用工程_2026级本科培养方案.pdf",
+        "环境科学与工程学院/建筑环境与能源应用工程/培养方案/环境科学与工程学院_建筑环境与能源应用工程_2026级本科培养方案_学院发布版.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "环境科学与工程学院/院级资料/推免接收/环境科学与工程学院（261）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

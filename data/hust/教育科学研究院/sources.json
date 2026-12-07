@@ -1,0 +1,38 @@
+{
+  "school": "教育科学研究院",
+  "homepage": "https://jky.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "教育科学研究院",
+      "kind": "receive",
+      "title": "教育科学研究院（420）2027年接收推免研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "教育科学研究院（420）2027年接收推免研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "教育科学研究院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "教育科学研究院（420）2027年接收推免研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "教育科学研究院/院级资料/推免接收/教育科学研究院（420）2027年接收推免研究生工作细则.pdf",
+      "bytes": 175266,
+      "sha256": "865eee0cf264dd948b80dc4419f07587686f8bde425887e58125e37e853efcc0",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "420"
+    }
+  ],
+  "plan_major_records": [],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "教育科学研究院/院级资料/推免接收/教育科学研究院（420）2027年接收推免研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "school": "药学院",
+  "homepage": "https://pharm.tjmu.edu.cn/",
+  "sources": [
+    {
+      "school": "药学院",
+      "kind": "receive",
+      "title": "药学院（514）2027年接收推荐免试研究生工作细则",
+      "url": "https://pharm.tjmu.edu.cn/info/1141/5461.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "药学院",
+      "kind": "receive",
+      "title": "药学院（514）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "药学院（514）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "药学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "药学院（514）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "药学院/院级资料/推免接收/药学院（514）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 170632,
+      "sha256": "de96347f8a87ab5860035f7320016a279bb12bbd304c8ba2e49b0ecf760a6eff",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "514"
+    },
+    {
+      "school": "药学院",
+      "major": "临床药学",
+      "program_title": "临床药学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 371,
+      "source_pdf_page_end": 388,
+      "printed_page_start": 367,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/临床药学/培养方案/药学院_临床药学_2026级本科培养方案.pdf",
+      "bytes": 1055648,
+      "sha256": "271e94f1bf213f185dca9e991e9d813d2291778e38f892a1e67de5cae077f7ab",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": "药学",
+      "program_title": "药学（药学科学家启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 389,
+      "source_pdf_page_end": 409,
+      "printed_page_start": 385,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/药学/培养方案/药学院_药学（药学科学家启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 1151482,
+      "sha256": "cc6d72fa6799d2b6a521c3d1d1417d9b3dc1f55e4c0d36e564cb6084d9c8a77f",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": "药学",
+      "program_title": "药学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 410,
+      "source_pdf_page_end": 425,
+      "printed_page_start": 406,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/药学/培养方案/药学院_药学_2026级本科培养方案.pdf",
+      "bytes": 1115208,
+      "sha256": "1ed70eafc76d1c9759d79c638b77076888e80f4ff4a88eb39ee9b5439c8079f9",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": "药学",
+      "program_title": "药学（生物药学基地）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 426,
+      "source_pdf_page_end": 441,
+      "printed_page_start": 422,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/药学/培养方案/药学院_药学（生物药学基地）_2026级本科培养方案.pdf",
+      "bytes": 1087117,
+      "sha256": "5cd9402762d020607acafe6f8568e07ebd05f04d6ebd72cb8a726fd96f929fbc",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": "药学",
+      "program_title": "药学（智慧管理药学方向）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 442,
+      "source_pdf_page_end": 458,
+      "printed_page_start": 438,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/药学/培养方案/药学院_药学（智慧管理药学方向）_2026级本科培养方案.pdf",
+      "bytes": 1113364,
+      "sha256": "a448ed66c869725f8f33c0bae32183427bddfb0903affb2eeee505f9251822fd",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": "药学",
+      "program_title": "药学（中外合作办学）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 459,
+      "source_pdf_page_end": 472,
+      "printed_page_start": 455,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/药学/培养方案/药学院_药学（中外合作办学）_2026级本科培养方案.pdf",
+      "bytes": 968737,
+      "sha256": "e61c76a1611a0e22ecffcb6a7b440acda6ccbc5c8076e03edc4c6b4e1d0c61ee",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": "药学",
+      "program_title": "药学（留学生班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-医科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+      "source_pdf_page_start": 473,
+      "source_pdf_page_end": 482,
+      "printed_page_start": 469,
+      "format_status": "official_volume_excerpt",
+      "local_path": "药学院/药学/培养方案/药学院_药学（留学生班）_2026级本科培养方案.pdf",
+      "bytes": 913478,
+      "sha256": "b0d0a19cb60238be406197d736d76c52724426142b20068ed7db194c39096270",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "药学院",
+      "code": "100703TK",
+      "major": "临床药学",
+      "duration": "五年",
+      "degree": "理学",
+      "folder": "药学院/临床药学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "药学院/临床药学/培养方案/药学院_临床药学_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "药学院",
+      "code": "100701",
+      "major": "药学",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "药学院/药学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "药学院/药学/培养方案/药学院_药学_2026级本科培养方案.pdf",
+        "药学院/药学/培养方案/药学院_药学（中外合作办学）_2026级本科培养方案.pdf",
+        "药学院/药学/培养方案/药学院_药学（智慧管理药学方向）_2026级本科培养方案.pdf",
+        "药学院/药学/培养方案/药学院_药学（生物药学基地）_2026级本科培养方案.pdf",
+        "药学院/药学/培养方案/药学院_药学（留学生班）_2026级本科培养方案.pdf",
+        "药学院/药学/培养方案/药学院_药学（药学科学家启明实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "药学院",
+      "code": "100801",
+      "major": "中药学",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "药学院/中药学",
+      "plan_status": "no_matching_2026_pdf",
+      "plan_files": []
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "药学院/院级资料/推免接收/药学院（514）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

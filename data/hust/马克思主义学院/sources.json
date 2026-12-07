@@ -1,0 +1,47 @@
+{
+  "school": "马克思主义学院",
+  "homepage": "https://politics.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "马克思主义学院",
+      "kind": "receive",
+      "title": "马克思主义学院（408）2027年接收推荐免试研究生工作细则",
+      "url": "https://politics.hust.edu.cn/info/1045/8791.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "马克思主义学院",
+      "kind": "receive",
+      "title": "马克思主义学院（408）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "马克思主义学院（408）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "马克思主义学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "马克思主义学院（408）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "马克思主义学院/院级资料/推免接收/马克思主义学院（408）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 174919,
+      "sha256": "55002bcdc6ed6160a5b6d770a46173ece828478e2db7ec31620ebae8ba9cd420",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "408"
+    }
+  ],
+  "plan_major_records": [],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "马克思主义学院/院级资料/推免接收/马克思主义学院（408）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "school": "设计学院",
+  "homepage": "https://design.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "设计学院",
+      "kind": "receive",
+      "title": "设计学院（413）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "设计学院（413）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "设计学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "设计学院（413）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "设计学院/院级资料/推免接收/设计学院（413）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 166333,
+      "sha256": "07226ebe091cc7a0e9ed2cfdb11f0943ceaccf13f4fb4f2103e337cf06e062d3",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "413"
+    },
+    {
+      "school": "设计学院",
+      "major": "数字媒体艺术",
+      "program_title": "数字媒体艺术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 519,
+      "source_pdf_page_end": 532,
+      "printed_page_start": 515,
+      "format_status": "official_volume_excerpt",
+      "local_path": "设计学院/数字媒体艺术/培养方案/设计学院_数字媒体艺术_2026级本科培养方案.pdf",
+      "bytes": 995782,
+      "sha256": "da0c869c159aee0286a95badc6be399306e30283c1d4fcd9ff3f7eacbdedc72d",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "设计学院",
+      "major": "环境设计",
+      "program_title": "环境设计",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 533,
+      "source_pdf_page_end": 546,
+      "printed_page_start": 529,
+      "format_status": "official_volume_excerpt",
+      "local_path": "设计学院/环境设计/培养方案/设计学院_环境设计_2026级本科培养方案.pdf",
+      "bytes": 1030826,
+      "sha256": "a8199d4e0aef711913510dcf9bad0ec1194ee7030e1aa32272d0ad5b2bd9b97a",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "设计学院",
+      "major": "产品设计",
+      "program_title": "产品设计",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 547,
+      "source_pdf_page_end": 561,
+      "printed_page_start": 543,
+      "format_status": "official_volume_excerpt",
+      "local_path": "设计学院/产品设计/培养方案/设计学院_产品设计_2026级本科培养方案.pdf",
+      "bytes": 940648,
+      "sha256": "6b4aa2e2d0dbf4618567ff0b888d29fa9c0a947c4a544ff4084a2bdd6d1b580f",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "设计学院",
+      "code": "130508",
+      "major": "数字媒体艺术",
+      "duration": "四年",
+      "degree": "艺术学",
+      "folder": "设计学院/数字媒体艺术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "设计学院/数字媒体艺术/培养方案/设计学院_数字媒体艺术_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "设计学院",
+      "code": "130503",
+      "major": "环境设计",
+      "duration": "四年",
+      "degree": "艺术学",
+      "folder": "设计学院/环境设计",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "设计学院/环境设计/培养方案/设计学院_环境设计_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "设计学院",
+      "code": "130504",
+      "major": "产品设计",
+      "duration": "四年",
+      "degree": "艺术学",
+      "folder": "设计学院/产品设计",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "设计学院/产品设计/培养方案/设计学院_产品设计_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "设计学院/院级资料/推免接收/设计学院（413）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

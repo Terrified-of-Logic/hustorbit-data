@@ -1,0 +1,170 @@
+{
+  "school": "物理学院",
+  "homepage": "https://phys.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "物理学院",
+      "kind": "recommend",
+      "title": "物理学院2027年推免生推荐实施细则",
+      "url": "https://phys.hust.edu.cn/info/1069/10025.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026
+    },
+    {
+      "school": "物理学院",
+      "kind": "receive",
+      "title": "物理学院（012）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "物理学院（012）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "物理学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "物理学院（012）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "物理学院/院级资料/推免接收/物理学院（012）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 183352,
+      "sha256": "7bd2bea9e5b7d24de25be154e151e8571774f0931cdfc5707078419cae821815",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "012"
+    },
+    {
+      "school": "物理学院",
+      "major": "物理学",
+      "program_title": "物理学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 83,
+      "source_pdf_page_end": 97,
+      "printed_page_start": 79,
+      "format_status": "official_volume_excerpt",
+      "local_path": "物理学院/物理学/培养方案/物理学院_物理学_2026级本科培养方案.pdf",
+      "bytes": 632526,
+      "sha256": "9a25bce530a071f5b3212af6f262d5294034e3155d44011bed0777021ae5d0bc",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "物理学院",
+      "major": "物理学",
+      "program_title": "物理学（严济慈启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 98,
+      "source_pdf_page_end": 116,
+      "printed_page_start": 94,
+      "format_status": "official_volume_excerpt",
+      "local_path": "物理学院/物理学/培养方案/物理学院_物理学（严济慈启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 650655,
+      "sha256": "393a593712a7c1d96b566f55564815adb5aad05a5fe3ecef330efcc52b09151b",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "物理学院",
+      "major": "物理学",
+      "program_title": "物理学（强基计划实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 117,
+      "source_pdf_page_end": 135,
+      "printed_page_start": 113,
+      "format_status": "official_volume_excerpt",
+      "local_path": "物理学院/物理学/培养方案/物理学院_物理学（强基计划实验班）_2026级本科培养方案.pdf",
+      "bytes": 656838,
+      "sha256": "f50fff894e345613bc359369b1770cd02c98dce669a83b7af4a434bd13368b4f",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "物理学院",
+      "major": "物理学",
+      "program_title": "物理学（天眷英才试验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 136,
+      "source_pdf_page_end": 150,
+      "printed_page_start": 132,
+      "format_status": "official_volume_excerpt",
+      "local_path": "物理学院/物理学/培养方案/物理学院_物理学（天眷英才试验班）_2026级本科培养方案.pdf",
+      "bytes": 633602,
+      "sha256": "d170532ceb96a7534c1ced7eb28217f1cc68ec6c93c6840b51e59b683c7c7271",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "物理学院",
+      "major": "应用物理学",
+      "program_title": "应用物理学",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-理科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+      "source_pdf_page_start": 151,
+      "source_pdf_page_end": 165,
+      "printed_page_start": 147,
+      "format_status": "official_volume_excerpt",
+      "local_path": "物理学院/应用物理学/培养方案/物理学院_应用物理学_2026级本科培养方案.pdf",
+      "bytes": 581539,
+      "sha256": "c22b47830f74c3fd98bf13ad855c8c35ed7398c18f2838f320e512255620e635",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "物理学院",
+      "code": "070201",
+      "major": "物理学",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "物理学院/物理学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "物理学院/物理学/培养方案/物理学院_物理学_2026级本科培养方案.pdf",
+        "物理学院/物理学/培养方案/物理学院_物理学（严济慈启明实验班）_2026级本科培养方案.pdf",
+        "物理学院/物理学/培养方案/物理学院_物理学（天眷英才试验班）_2026级本科培养方案.pdf",
+        "物理学院/物理学/培养方案/物理学院_物理学（强基计划实验班）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "物理学院",
+      "code": "070202",
+      "major": "应用物理学",
+      "duration": "四年",
+      "degree": "理学",
+      "folder": "物理学院/应用物理学",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "物理学院/应用物理学/培养方案/物理学院_应用物理学_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "物理学院/院级资料/推免接收/物理学院（012）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

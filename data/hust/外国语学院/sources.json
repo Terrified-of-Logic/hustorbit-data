@@ -1,0 +1,214 @@
+{
+  "school": "外国语学院",
+  "homepage": "https://sfl.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "外国语学院",
+      "kind": "receive",
+      "title": "外国语学院（411）2027年接收推荐免试研究生工作细则",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "外国语学院（411）2027年接收推荐免试研究生工作细则.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "外国语学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "外国语学院（411）2027年接收推荐免试研究生工作细则.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "外国语学院/院级资料/推免接收/外国语学院（411）2027年接收推荐免试研究生工作细则.pdf",
+      "bytes": 187024,
+      "sha256": "eadf7894bccb6bc7d4bf387b3d1becec9ca135e5cda32773583d9aa30e4b24b8",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "411"
+    },
+    {
+      "school": "外国语学院",
+      "major": "英语",
+      "program_title": "英语",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 398,
+      "source_pdf_page_end": 413,
+      "printed_page_start": 394,
+      "format_status": "official_volume_excerpt",
+      "local_path": "外国语学院/英语/培养方案/外国语学院_英语_2026级本科培养方案.pdf",
+      "bytes": 952310,
+      "sha256": "6b289afba6425cdd2a1f249ae1db91f9c1ebb6ed733179a47fecb22078c296fd",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "外国语学院",
+      "major": "德语",
+      "program_title": "德语",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 414,
+      "source_pdf_page_end": 427,
+      "printed_page_start": 410,
+      "format_status": "official_volume_excerpt",
+      "local_path": "外国语学院/德语/培养方案/外国语学院_德语_2026级本科培养方案.pdf",
+      "bytes": 791657,
+      "sha256": "56022445954ecbdd0d56151dd8674c3540e5baf203dd7ac4bde0fa1b3ebccf85",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "外国语学院",
+      "major": "法语",
+      "program_title": "法语",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 428,
+      "source_pdf_page_end": 441,
+      "printed_page_start": 424,
+      "format_status": "official_volume_excerpt",
+      "local_path": "外国语学院/法语/培养方案/外国语学院_法语_2026级本科培养方案.pdf",
+      "bytes": 805519,
+      "sha256": "126c8b4b26f349a7eb829c8c8bfaa974c8c00de65e864e349b876fb87aa3068e",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "外国语学院",
+      "major": "翻译",
+      "program_title": "翻译",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 442,
+      "source_pdf_page_end": 456,
+      "printed_page_start": 438,
+      "format_status": "official_volume_excerpt",
+      "local_path": "外国语学院/翻译/培养方案/外国语学院_翻译_2026级本科培养方案.pdf",
+      "bytes": 827828,
+      "sha256": "d01b158321bee85210101c3b4b3962bbabe2eb6c3ac49dc69bdba7fb514e436b",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "外国语学院",
+      "major": "日语",
+      "program_title": "日语",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 457,
+      "source_pdf_page_end": 470,
+      "printed_page_start": 453,
+      "format_status": "official_volume_excerpt",
+      "local_path": "外国语学院/日语/培养方案/外国语学院_日语_2026级本科培养方案.pdf",
+      "bytes": 702357,
+      "sha256": "c0fb2e96e35f599844e772861389781cc9d555a49d6bd28804acfa33c3a949d5",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "外国语学院",
+      "major": "英语",
+      "program_title": "英语（国际商务辅修学位）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-文科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+      "source_pdf_page_start": 471,
+      "source_pdf_page_end": 487,
+      "printed_page_start": 467,
+      "format_status": "official_volume_excerpt",
+      "local_path": "外国语学院/英语/培养方案/外国语学院_英语（国际商务辅修学位）_2026级本科培养方案.pdf",
+      "bytes": 942191,
+      "sha256": "a667553b13c616e74b579db56118058cdccee66979ed358ced45bb81cc4cfc79",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "外国语学院",
+      "code": "050201",
+      "major": "英语",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "外国语学院/英语",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "外国语学院/英语/培养方案/外国语学院_英语_2026级本科培养方案.pdf",
+        "外国语学院/英语/培养方案/外国语学院_英语（国际商务辅修学位）_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "外国语学院",
+      "code": "050203",
+      "major": "德语",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "外国语学院/德语",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "外国语学院/德语/培养方案/外国语学院_德语_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "外国语学院",
+      "code": "050204",
+      "major": "法语",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "外国语学院/法语",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "外国语学院/法语/培养方案/外国语学院_法语_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "外国语学院",
+      "code": "050207",
+      "major": "日语",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "外国语学院/日语",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "外国语学院/日语/培养方案/外国语学院_日语_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "外国语学院",
+      "code": "050261",
+      "major": "翻译",
+      "duration": "四年",
+      "degree": "文学",
+      "folder": "外国语学院/翻译",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "外国语学院/翻译/培养方案/外国语学院_翻译_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "外国语学院/院级资料/推免接收/外国语学院（411）2027年接收推荐免试研究生工作细则.pdf"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "school": "网络空间安全学院",
+  "homepage": "https://cse.hust.edu.cn/",
+  "sources": [
+    {
+      "school": "网络空间安全学院",
+      "kind": "receive",
+      "title": "网络空间安全学院（920）2027年接收推荐免试研究生工作细则（更新截止时间）",
+      "url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "attachments": [
+        "网络空间安全学院（920）2027年接收推荐免试研究生工作细则（更新截止时间）.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026
+    }
+  ],
+  "files": [
+    {
+      "school": "网络空间安全学院",
+      "major": null,
+      "kind": "receive",
+      "year": 2027,
+      "original_filename": "网络空间安全学院（920）2027年接收推荐免试研究生工作细则（更新截止时间）.pdf",
+      "source_url": "https://gszs.hust.edu.cn/info/1106/4142.htm",
+      "local_path": "网络空间安全学院/院级资料/推免接收/网络空间安全学院（920）2027年接收推荐免试研究生工作细则（更新截止时间）.pdf",
+      "bytes": 179840,
+      "sha256": "46ad608e3bb7bb15678496563d163b393348bf4914b66c98d183f79faad14b76",
+      "publication_year": 2026,
+      "admission_year": 2027,
+      "institution_code": "920"
+    },
+    {
+      "school": "网络空间安全学院",
+      "major": "网络空间安全",
+      "program_title": "网络空间安全",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 454,
+      "source_pdf_page_end": 470,
+      "printed_page_start": 450,
+      "format_status": "official_volume_excerpt",
+      "local_path": "网络空间安全学院/网络空间安全/培养方案/网络空间安全学院_网络空间安全_2026级本科培养方案.pdf",
+      "bytes": 780087,
+      "sha256": "e9d516feec7297ebbefaa49eb231b11578d95948cef78305a4d46901ba7a4d96",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "网络空间安全学院",
+      "major": "网络空间安全",
+      "program_title": "网络空间安全（网安启明实验班）",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 471,
+      "source_pdf_page_end": 489,
+      "printed_page_start": 467,
+      "format_status": "official_volume_excerpt",
+      "local_path": "网络空间安全学院/网络空间安全/培养方案/网络空间安全学院_网络空间安全（网安启明实验班）_2026级本科培养方案.pdf",
+      "bytes": 814319,
+      "sha256": "a6ff8174ddd87fc88f43d021677fb126b45bc8d1a09a28714c56f03cca862fb9",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "网络空间安全学院",
+      "major": "信息安全",
+      "program_title": "信息安全",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 490,
+      "source_pdf_page_end": 506,
+      "printed_page_start": 486,
+      "format_status": "official_volume_excerpt",
+      "local_path": "网络空间安全学院/信息安全/培养方案/网络空间安全学院_信息安全_2026级本科培养方案.pdf",
+      "bytes": 729403,
+      "sha256": "d5bbce93cde02c248798888c3fbbe11c0ec2ba1b7f04c93bc6e9bf3fd987dbf5",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    },
+    {
+      "school": "网络空间安全学院",
+      "major": "密码科学与技术",
+      "program_title": "密码科学与技术",
+      "kind": "plan",
+      "year": 2026,
+      "original_filename": "2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_url": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "source_local_path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+      "source_pdf_page_start": 507,
+      "source_pdf_page_end": 523,
+      "printed_page_start": 503,
+      "format_status": "official_volume_excerpt",
+      "local_path": "网络空间安全学院/密码科学与技术/培养方案/网络空间安全学院_密码科学与技术_2026级本科培养方案.pdf",
+      "bytes": 801382,
+      "sha256": "e5c1eb76f85708ad18cab232d1bb1ccbf31a18f4c11e2d92cc782ba0844d512f",
+      "publication_year": 2026,
+      "cohort_year": 2026
+    }
+  ],
+  "plan_major_records": [
+    {
+      "school": "网络空间安全学院",
+      "code": "080918TK",
+      "major": "密码科学与技术",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "网络空间安全学院/密码科学与技术",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "网络空间安全学院/密码科学与技术/培养方案/网络空间安全学院_密码科学与技术_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "网络空间安全学院",
+      "code": "080904K",
+      "major": "信息安全",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "网络空间安全学院/信息安全",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "网络空间安全学院/信息安全/培养方案/网络空间安全学院_信息安全_2026级本科培养方案.pdf"
+      ]
+    },
+    {
+      "school": "网络空间安全学院",
+      "code": "080911TK",
+      "major": "网络空间安全",
+      "duration": "四年",
+      "degree": "工学",
+      "folder": "网络空间安全学院/网络空间安全",
+      "plan_status": "local_pdf_2026",
+      "plan_files": [
+        "网络空间安全学院/网络空间安全/培养方案/网络空间安全学院_网络空间安全_2026级本科培养方案.pdf",
+        "网络空间安全学院/网络空间安全/培养方案/网络空间安全学院_网络空间安全（网安启明实验班）_2026级本科培养方案.pdf"
+      ]
+    }
+  ],
+  "recommendation_files": [],
+  "receiving_policy_files": [
+    "网络空间安全学院/院级资料/推免接收/网络空间安全学院（920）2027年接收推荐免试研究生工作细则（更新截止时间）.pdf"
+  ]
+}
