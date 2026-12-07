@@ -24,6 +24,18 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "口腔医学院",
+      "kind": "recommend",
+      "title": "口腔医学院2026届本科生推荐免试研究生方案",
+      "url": "https://stomatology.hust.edu.cn/info/1034/3134.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-15",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "official_web_rules"
     }
   ],
   "files": [
@@ -74,6 +86,22 @@
       "sha256": "1cf5a991052ca94bbdbaacda2704fc500288c959c1acccadf1006651fa25cbbd",
       "document_type": "reward_bonus_notice_source",
       "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "口腔医学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-15",
+      "original_filename": null,
+      "source_url": "https://stomatology.hust.edu.cn/info/1034/3134.htm",
+      "local_path": "口腔医学院/院级资料/推免推荐/口腔医学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 327,
+      "sha256": "6eb790a2aed476bc47bd7f844a65474aa0bdaf8cbfec3eb84533f5ee512226dd",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -91,7 +119,8 @@
     }
   ],
   "recommendation_files": [
-    "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md"
+    "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md",
+    "口腔医学院/院级资料/推免推荐/口腔医学院_2025年发布_2026届推免加分_官网来源.md"
   ],
   "receiving_policy_files": [
     "口腔医学院/院级资料/推免接收/口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf"
@@ -106,5 +135,19 @@
     "date": "2026-09-14",
     "graduation_year": 2027,
     "note": "奖励加分占综合成绩的 10%，按百分制计算。A、B、C 级项目的单项上限依次为 10 分、5 分、2 分，总上限 100 分。同一项目取最高分。具体项目以官网所引校级文件为准。"
-  }
+  },
+  "reward_bonus_history": [
+    {
+      "status": "official_web_rules",
+      "title": "口腔医学院2026届本科生推荐免试研究生方案",
+      "source_url": "https://stomatology.hust.edu.cn/info/1034/3134.htm",
+      "local_paths": [
+        "口腔医学院/院级资料/推免推荐/口腔医学院_2025年发布_2026届推免加分_官网来源.md"
+      ],
+      "date": "2025-09-15",
+      "publication_year": 2025,
+      "graduation_year": 2026,
+      "note": "正文列出加权成绩及奖励加分权重、A/B/C类单项上限、总分上限，以及同项目取最高分的规则。"
+    }
+  ]
 }

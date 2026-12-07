@@ -38,6 +38,18 @@
       "reward_bonus_status": "referenced_details_missing",
       "graduation_year": 2027,
       "publication_date": "2026-09-14"
+    },
+    {
+      "school": "环境科学与工程学院",
+      "kind": "recommend",
+      "title": "环境科学与工程学院2026届本科毕业生免试推荐研究生工作实施办法",
+      "url": "https://ese.hust.edu.cn/info/1030/5377.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-14",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "referenced_details_missing"
     }
   ],
   "files": [
@@ -197,6 +209,22 @@
       "sha256": "4cbd1bac1518e959bad4c86169f1b93b1d0470f00b27fdea6ad408905955d507",
       "document_type": "reward_bonus_notice_source",
       "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-14",
+      "original_filename": null,
+      "source_url": "https://ese.hust.edu.cn/info/1030/5377.htm",
+      "local_path": "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 350,
+      "sha256": "fec395a97c7edce4000e4765a57a31c4e9450b1f6fefd5ade193fa573522451e",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -241,7 +269,8 @@
     }
   ],
   "recommendation_files": [
-    "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2027届推免奖励加分_官网来源.md"
+    "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2027届推免奖励加分_官网来源.md",
+    "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2025年发布_2026届推免加分_官网来源.md"
   ],
   "receiving_policy_files": [
     "环境科学与工程学院/院级资料/推免接收/环境科学与工程学院（261）2027年接收推荐免试研究生工作细则.pdf"
@@ -256,5 +285,19 @@
     "date": "2026-09-14",
     "graduation_year": 2027,
     "note": "官网正文第四节说明推荐考核成绩包含综合素质评分，并引用学院的综合素质考核评分细则。暂未在公开渠道核实该细则原件。"
-  }
+  },
+  "reward_bonus_history": [
+    {
+      "status": "referenced_details_missing",
+      "title": "环境科学与工程学院2026届本科毕业生免试推荐研究生工作实施办法",
+      "source_url": "https://ese.hust.edu.cn/info/1030/5377.htm",
+      "local_paths": [
+        "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2025年发布_2026届推免加分_官网来源.md"
+      ],
+      "date": "2025-09-14",
+      "publication_year": 2025,
+      "graduation_year": 2026,
+      "note": "正文说明综合素质考核及成绩组成，并引用学院评分细则。独立的综合素质计分细则有待补齐。"
+    }
+  ]
 }

@@ -36,6 +36,18 @@
       "reward_bonus_status": "official_web_rules",
       "graduation_year": 2027,
       "publication_date": "2026-09-14"
+    },
+    {
+      "school": "法学院",
+      "kind": "recommend",
+      "title": "华中科技大学法学院2026年本科毕业生免试攻读硕士学位研究生推荐管理办法",
+      "url": "https://law.hust.edu.cn/info/1052/5811.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "official_web_rules"
     }
   ],
   "files": [
@@ -86,6 +98,22 @@
       "sha256": "11b9929a0afbec600ee59ac99de5f132930f11cc238fc15531309f926c6af3da",
       "document_type": "reward_bonus_notice_source",
       "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "法学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "original_filename": null,
+      "source_url": "https://law.hust.edu.cn/info/1052/5811.htm",
+      "local_path": "法学院/院级资料/推免推荐/法学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 332,
+      "sha256": "defd54bf50079297338f732dd6ad6852f7033800f2e1298ab7b6788f37d97c8e",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -103,7 +131,8 @@
     }
   ],
   "recommendation_files": [
-    "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md"
+    "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md",
+    "法学院/院级资料/推免推荐/法学院_2025年发布_2026届推免加分_官网来源.md"
   ],
   "receiving_policy_files": [
     "法学院/院级资料/推免接收/法学院（403）2027年接收推荐免试研究生工作细则.pdf"
@@ -118,5 +147,19 @@
     "date": "2026-09-14",
     "graduation_year": 2027,
     "note": "网页第六节给出的计算方式为加权平均成绩占 90%，奖励分占 10%。奖励分的上限与超限处理见原文第六节第三项。"
-  }
+  },
+  "reward_bonus_history": [
+    {
+      "status": "official_web_rules",
+      "title": "华中科技大学法学院2026年本科毕业生免试攻读硕士学位研究生推荐管理办法",
+      "source_url": "https://law.hust.edu.cn/info/1052/5811.htm",
+      "local_paths": [
+        "法学院/院级资料/推免推荐/法学院_2025年发布_2026届推免加分_官网来源.md"
+      ],
+      "date": "2025-09-13",
+      "publication_year": 2025,
+      "graduation_year": 2026,
+      "note": "正文第六节列出综合成绩构成，各项权重为加权平均成绩90%和奖励分10%。"
+    }
+  ]
 }

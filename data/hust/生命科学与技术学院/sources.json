@@ -25,6 +25,20 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "生命科学与技术学院",
+      "kind": "recommend",
+      "title": "生命科学与技术学院2026年本科毕业生推荐免试攻读研究生工作实施办法",
+      "url": "https://life.hust.edu.cn/info/1849/11826.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "graduation_year": 2026,
+      "attachments": [
+        "附件：生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
+      ],
+      "status": "local_attachment",
+      "reward_bonus_status": "official_attachment"
     }
   ],
   "files": [
@@ -246,6 +260,23 @@
       "sha256": "12dbd20d50255d72e4d4d24296241e19f04a6a20a3244eb7c310f0e1724b74e4",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "生命科学与技术学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "original_filename": "附件：生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf",
+      "source_url": "https://life.hust.edu.cn/info/1849/11826.htm",
+      "local_path": "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院_2025年发布_2026届推免奖励加分细则.pdf",
+      "bytes": 597498,
+      "sha256": "02c2cba6d8cd1be927472ff16e53e67d6b94bc6225f723a5b264fa12fd1fa4f8",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://life.hust.edu.cn/system/_content/download.jsp?owner=2015336653&urltype=news.DownloadAttachUrl&wbfileid=14975800"
     }
   ],
   "plan_major_records": [
@@ -316,7 +347,8 @@
     }
   ],
   "recommendation_files": [
-    "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
+    "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf",
+    "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院_2025年发布_2026届推免奖励加分细则.pdf"
   ],
   "receiving_policy_files": [
     "生命科学与技术学院/院级资料/推免接收/生命科学与技术学院（170）2027年接收推荐免试研究生工作细则.pdf"
@@ -329,5 +361,19 @@
       "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
     ],
     "graduation_year": 2027
-  }
+  },
+  "reward_bonus_history": [
+    {
+      "status": "official_attachment",
+      "title": "生命科学与技术学院2026年本科毕业生推荐免试攻读研究生工作实施办法",
+      "source_url": "https://life.hust.edu.cn/info/1849/11826.htm",
+      "local_paths": [
+        "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院_2025年发布_2026届推免奖励加分细则.pdf"
+      ],
+      "date": "2025-09-13",
+      "publication_year": 2025,
+      "graduation_year": 2026,
+      "note": "原件与同学院2026年发布的资料分别归档。"
+    }
+  ]
 }

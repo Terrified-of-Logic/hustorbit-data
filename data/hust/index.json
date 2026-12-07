@@ -130,7 +130,9 @@
     {
       "name": "化学与化工学院",
       "source_index": "化学与化工学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "化学与化工学院/院级资料/推免推荐/化学与化工学院_2025年发布_2026届推免加分_官网来源.md"
+      ],
       "receiving_policy_files": [
         "化学与化工学院/院级资料/推免接收/化学与化工学院（013）2027年接收推免研究生工作细则.pdf"
       ],
@@ -140,7 +142,21 @@
         "source_url": null,
         "local_paths": [],
         "note": "本轮未核实2026年发布的公开加分细则。"
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "referenced_details_missing",
+          "title": "化学与化工学院关于推荐2026年本科毕业生免试攻读研究生工作实施办法",
+          "source_url": "https://chem.hust.edu.cn/info/1013/11933.htm",
+          "local_paths": [
+            "化学与化工学院/院级资料/推免推荐/化学与化工学院_2025年发布_2026届推免加分_官网来源.md"
+          ],
+          "date": "2025-09-13",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "正文第三节说明综合成绩构成及奖励分上限。正文引用学院加分细则，其完整项目表有待补齐。"
+        }
+      ]
     },
     {
       "name": "医疗装备科学与工程研究院",
@@ -180,7 +196,8 @@
       "name": "口腔医学院",
       "source_index": "口腔医学院/sources.json",
       "recommendation_files": [
-        "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md"
+        "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md",
+        "口腔医学院/院级资料/推免推荐/口腔医学院_2025年发布_2026届推免加分_官网来源.md"
       ],
       "receiving_policy_files": [
         "口腔医学院/院级资料/推免接收/口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf"
@@ -195,7 +212,21 @@
         "date": "2026-09-14",
         "graduation_year": 2027,
         "note": "奖励加分占综合成绩的 10%，按百分制计算。A、B、C 级项目的单项上限依次为 10 分、5 分、2 分，总上限 100 分。同一项目取最高分。具体项目以官网所引校级文件为准。"
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "official_web_rules",
+          "title": "口腔医学院2026届本科生推荐免试研究生方案",
+          "source_url": "https://stomatology.hust.edu.cn/info/1034/3134.htm",
+          "local_paths": [
+            "口腔医学院/院级资料/推免推荐/口腔医学院_2025年发布_2026届推免加分_官网来源.md"
+          ],
+          "date": "2025-09-15",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "正文列出加权成绩及奖励加分权重、A/B/C类单项上限、总分上限，以及同项目取最高分的规则。"
+        }
+      ]
     },
     {
       "name": "哲学学院",
@@ -216,7 +247,8 @@
       "name": "土木与水利工程学院",
       "source_index": "土木与水利工程学院/sources.json",
       "recommendation_files": [
-        "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2027届推免奖励细则.pdf"
+        "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2027届推免奖励细则.pdf",
+        "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2025年发布_2026届推免奖励细则.pdf"
       ],
       "receiving_policy_files": [
         "土木与水利工程学院/院级资料/推免接收/土木与水利工程学院（242）2027年接收推荐免试研究生工作细则.pdf"
@@ -230,7 +262,21 @@
         ],
         "date": "2026-09-13",
         "graduation_year": 2027
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "official_attachment",
+          "title": "土木与水利工程学院2026届推荐优秀本科毕业生免试攻读研究生工作实施办法",
+          "source_url": "https://civil.hust.edu.cn/info/1323/17837.htm",
+          "local_paths": [
+            "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2025年发布_2026届推免奖励细则.pdf"
+          ],
+          "date": "2025-09-14",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "附件正文落款为2025年9月13日。"
+        }
+      ]
     },
     {
       "name": "基础医学院",
@@ -250,7 +296,10 @@
     {
       "name": "外国语学院",
       "source_index": "外国语学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免实施办法.docx",
+        "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免奖励加分项目表.xlsx"
+      ],
       "receiving_policy_files": [
         "外国语学院/院级资料/推免接收/外国语学院（411）2027年接收推荐免试研究生工作细则.pdf"
       ],
@@ -260,7 +309,22 @@
         "source_url": null,
         "local_paths": [],
         "note": "本轮未核实2026年发布的公开加分细则。"
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "official_attachment",
+          "title": "外国语学院2026届本科生推荐免试攻读研究生工作实施办法",
+          "source_url": "https://sfl.hust.edu.cn/info/1028/7928.htm",
+          "local_paths": [
+            "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免实施办法.docx",
+            "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免奖励加分项目表.xlsx"
+          ],
+          "date": "2025-09-03",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "官网注明实施办法及对应附件仅适用于外国语学院2026届本科生。"
+        }
+      ]
     },
     {
       "name": "工程科学学院",
@@ -433,7 +497,8 @@
       "name": "法学院",
       "source_index": "法学院/sources.json",
       "recommendation_files": [
-        "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md"
+        "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md",
+        "法学院/院级资料/推免推荐/法学院_2025年发布_2026届推免加分_官网来源.md"
       ],
       "receiving_policy_files": [
         "法学院/院级资料/推免接收/法学院（403）2027年接收推荐免试研究生工作细则.pdf"
@@ -448,7 +513,21 @@
         "date": "2026-09-14",
         "graduation_year": 2027,
         "note": "网页第六节给出的计算方式为加权平均成绩占 90%，奖励分占 10%。奖励分的上限与超限处理见原文第六节第三项。"
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "official_web_rules",
+          "title": "华中科技大学法学院2026年本科毕业生免试攻读硕士学位研究生推荐管理办法",
+          "source_url": "https://law.hust.edu.cn/info/1052/5811.htm",
+          "local_paths": [
+            "法学院/院级资料/推免推荐/法学院_2025年发布_2026届推免加分_官网来源.md"
+          ],
+          "date": "2025-09-13",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "正文第六节列出综合成绩构成，各项权重为加权平均成绩90%和奖励分10%。"
+        }
+      ]
     },
     {
       "name": "物理学院",
@@ -475,7 +554,8 @@
       "name": "环境科学与工程学院",
       "source_index": "环境科学与工程学院/sources.json",
       "recommendation_files": [
-        "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2027届推免奖励加分_官网来源.md"
+        "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2027届推免奖励加分_官网来源.md",
+        "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2025年发布_2026届推免加分_官网来源.md"
       ],
       "receiving_policy_files": [
         "环境科学与工程学院/院级资料/推免接收/环境科学与工程学院（261）2027年接收推荐免试研究生工作细则.pdf"
@@ -490,13 +570,28 @@
         "date": "2026-09-14",
         "graduation_year": 2027,
         "note": "官网正文第四节说明推荐考核成绩包含综合素质评分，并引用学院的综合素质考核评分细则。暂未在公开渠道核实该细则原件。"
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "referenced_details_missing",
+          "title": "环境科学与工程学院2026届本科毕业生免试推荐研究生工作实施办法",
+          "source_url": "https://ese.hust.edu.cn/info/1030/5377.htm",
+          "local_paths": [
+            "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2025年发布_2026届推免加分_官网来源.md"
+          ],
+          "date": "2025-09-14",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "正文说明综合素质考核及成绩组成，并引用学院评分细则。独立的综合素质计分细则有待补齐。"
+        }
+      ]
     },
     {
       "name": "生命科学与技术学院",
       "source_index": "生命科学与技术学院/sources.json",
       "recommendation_files": [
-        "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
+        "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf",
+        "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院_2025年发布_2026届推免奖励加分细则.pdf"
       ],
       "receiving_policy_files": [
         "生命科学与技术学院/院级资料/推免接收/生命科学与技术学院（170）2027年接收推荐免试研究生工作细则.pdf"
@@ -509,7 +604,21 @@
           "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
         ],
         "graduation_year": 2027
-      }
+      },
+      "reward_bonus_history": [
+        {
+          "status": "official_attachment",
+          "title": "生命科学与技术学院2026年本科毕业生推荐免试攻读研究生工作实施办法",
+          "source_url": "https://life.hust.edu.cn/info/1849/11826.htm",
+          "local_paths": [
+            "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院_2025年发布_2026届推免奖励加分细则.pdf"
+          ],
+          "date": "2025-09-13",
+          "publication_year": 2025,
+          "graduation_year": 2026,
+          "note": "原件与同学院2026年发布的资料分别归档。"
+        }
+      ]
     },
     {
       "name": "生殖健康研究所",
@@ -6475,6 +6584,138 @@
       "sha256": "4c0788d56867cdb176cd31b67c0a00c230b3693267a57a5834af5500f22444db",
       "document_type": "reward_bonus_notice_source",
       "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "外国语学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-03",
+      "original_filename": "《外国语学院2026年推荐优秀应届本科毕业生免试攻读研究生工作实施办法》.docx",
+      "source_url": "https://sfl.hust.edu.cn/info/1028/7928.htm",
+      "local_path": "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免实施办法.docx",
+      "bytes": 24026,
+      "sha256": "ba964e54a093c3fae86a429d8f66860ac962cec451e9988f575d7e43508b9ec9",
+      "document_type": "recommendation_work_plan",
+      "provenance": "official_attachment",
+      "attachment_url": "https://sfl.hust.edu.cn/system/_content/download.jsp?owner=1922438694&urltype=news.DownloadAttachUrl&wbfileid=14972614"
+    },
+    {
+      "school": "外国语学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-03",
+      "original_filename": "附件3：2026届外国语学院推荐免试攻读硕士学位研究生奖励加分项目汇总表.xlsx",
+      "source_url": "https://sfl.hust.edu.cn/info/1028/7928.htm",
+      "local_path": "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免奖励加分项目表.xlsx",
+      "bytes": 22102,
+      "sha256": "678e4aa1b1338668127e019be03621fe32c1ccf775e0679ea85c7b179b333e01",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://sfl.hust.edu.cn/system/_content/download.jsp?owner=1922438694&urltype=news.DownloadAttachUrl&wbfileid=14972617"
+    },
+    {
+      "school": "生命科学与技术学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "original_filename": "附件：生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf",
+      "source_url": "https://life.hust.edu.cn/info/1849/11826.htm",
+      "local_path": "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院_2025年发布_2026届推免奖励加分细则.pdf",
+      "bytes": 597498,
+      "sha256": "02c2cba6d8cd1be927472ff16e53e67d6b94bc6225f723a5b264fa12fd1fa4f8",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://life.hust.edu.cn/system/_content/download.jsp?owner=2015336653&urltype=news.DownloadAttachUrl&wbfileid=14975800"
+    },
+    {
+      "school": "土木与水利工程学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-14",
+      "original_filename": "附件3：土木与水利工程学院推荐免试攻读硕士和直接攻读博士学位研究生奖励细则 (1).pdf",
+      "source_url": "https://civil.hust.edu.cn/info/1323/17837.htm",
+      "local_path": "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2025年发布_2026届推免奖励细则.pdf",
+      "bytes": 217279,
+      "sha256": "3e09470706eda5098885931175360f10f1caff5b61f40297c3a9bd2432b92c4e",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://civil.hust.edu.cn/system/_content/download.jsp?owner=1322301378&urltype=news.DownloadAttachUrl&wbfileid=14975317"
+    },
+    {
+      "school": "化学与化工学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "original_filename": null,
+      "source_url": "https://chem.hust.edu.cn/info/1013/11933.htm",
+      "local_path": "化学与化工学院/院级资料/推免推荐/化学与化工学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 358,
+      "sha256": "14ae5fa5d0a87abded80a43631cc9a602580a80f157e0bf3c50c31521b9138d3",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "环境科学与工程学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-14",
+      "original_filename": null,
+      "source_url": "https://ese.hust.edu.cn/info/1030/5377.htm",
+      "local_path": "环境科学与工程学院/院级资料/推免推荐/环境科学与工程学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 350,
+      "sha256": "fec395a97c7edce4000e4765a57a31c4e9450b1f6fefd5ade193fa573522451e",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "法学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "original_filename": null,
+      "source_url": "https://law.hust.edu.cn/info/1052/5811.htm",
+      "local_path": "法学院/院级资料/推免推荐/法学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 332,
+      "sha256": "defd54bf50079297338f732dd6ad6852f7033800f2e1298ab7b6788f37d97c8e",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "口腔医学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2026,
+      "graduation_year": 2026,
+      "publication_year": 2025,
+      "publication_date": "2025-09-15",
+      "original_filename": null,
+      "source_url": "https://stomatology.hust.edu.cn/info/1034/3134.htm",
+      "local_path": "口腔医学院/院级资料/推免推荐/口腔医学院_2025年发布_2026届推免加分_官网来源.md",
+      "bytes": 327,
+      "sha256": "6eb790a2aed476bc47bd7f844a65474aa0bdaf8cbfec3eb84533f5ee512226dd",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "sources": [
@@ -7263,6 +7504,97 @@
       "reward_bonus_status": "referenced_details_missing",
       "graduation_year": 2027,
       "publication_date": "2026-09-14"
+    },
+    {
+      "school": "外国语学院",
+      "kind": "recommend",
+      "title": "外国语学院2026届本科生推荐免试攻读研究生工作实施办法",
+      "url": "https://sfl.hust.edu.cn/info/1028/7928.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-03",
+      "graduation_year": 2026,
+      "attachments": [
+        "《外国语学院2026年推荐优秀应届本科毕业生免试攻读研究生工作实施办法》.docx",
+        "附件3：2026届外国语学院推荐免试攻读硕士学位研究生奖励加分项目汇总表.xlsx"
+      ],
+      "status": "local_attachment",
+      "reward_bonus_status": "official_attachment"
+    },
+    {
+      "school": "生命科学与技术学院",
+      "kind": "recommend",
+      "title": "生命科学与技术学院2026年本科毕业生推荐免试攻读研究生工作实施办法",
+      "url": "https://life.hust.edu.cn/info/1849/11826.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "graduation_year": 2026,
+      "attachments": [
+        "附件：生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
+      ],
+      "status": "local_attachment",
+      "reward_bonus_status": "official_attachment"
+    },
+    {
+      "school": "土木与水利工程学院",
+      "kind": "recommend",
+      "title": "土木与水利工程学院2026届推荐优秀本科毕业生免试攻读研究生工作实施办法",
+      "url": "https://civil.hust.edu.cn/info/1323/17837.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-14",
+      "graduation_year": 2026,
+      "attachments": [
+        "附件3：土木与水利工程学院推荐免试攻读硕士和直接攻读博士学位研究生奖励细则 (1).pdf"
+      ],
+      "status": "local_attachment",
+      "reward_bonus_status": "official_attachment"
+    },
+    {
+      "school": "化学与化工学院",
+      "kind": "recommend",
+      "title": "化学与化工学院关于推荐2026年本科毕业生免试攻读研究生工作实施办法",
+      "url": "https://chem.hust.edu.cn/info/1013/11933.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "referenced_details_missing"
+    },
+    {
+      "school": "环境科学与工程学院",
+      "kind": "recommend",
+      "title": "环境科学与工程学院2026届本科毕业生免试推荐研究生工作实施办法",
+      "url": "https://ese.hust.edu.cn/info/1030/5377.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-14",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "referenced_details_missing"
+    },
+    {
+      "school": "法学院",
+      "kind": "recommend",
+      "title": "华中科技大学法学院2026年本科毕业生免试攻读硕士学位研究生推荐管理办法",
+      "url": "https://law.hust.edu.cn/info/1052/5811.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-13",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "official_web_rules"
+    },
+    {
+      "school": "口腔医学院",
+      "kind": "recommend",
+      "title": "口腔医学院2026届本科生推荐免试研究生方案",
+      "url": "https://stomatology.hust.edu.cn/info/1034/3134.htm",
+      "publication_year": 2025,
+      "publication_date": "2025-09-15",
+      "graduation_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "official_web_rules"
     }
   ],
   "scope": {
@@ -7276,13 +7608,18 @@
     "major_rows_with_2026_pdf": 110,
     "program_pdfs_extracted": 166,
     "graduate_receiving_policy_pdfs": 45,
-    "local_undergraduate_recommendation_files": 6,
+    "local_undergraduate_recommendation_files": 10,
     "reward_bonus_coverage": {
       "no_verified_2026_public_rules": 40,
       "notice_only": 2,
       "official_web_rules": 3,
       "official_attachment": 5,
       "referenced_details_missing": 1
+    },
+    "historical_reward_bonus_2025": {
+      "official_attachment": 3,
+      "referenced_details_missing": 2,
+      "official_web_rules": 2
     }
   },
   "reward_bonus_coverage": "reward_bonus_coverage.csv"
