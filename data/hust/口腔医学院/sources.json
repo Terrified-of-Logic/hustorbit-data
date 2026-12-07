@@ -9,7 +9,10 @@
       "url": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
       "attachments": [],
       "status": "official_webpage",
-      "publication_year": 2026
+      "publication_year": 2026,
+      "reward_bonus_status": "official_web_rules",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
     },
     {
       "school": "口腔医学院",
@@ -56,6 +59,21 @@
       "sha256": "683f50446b7cab023eae6004c54dc774ce8636fddc3393be62cfac044572cf3d",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "口腔医学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "original_filename": null,
+      "source_url": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+      "local_path": "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 446,
+      "sha256": "1cf5a991052ca94bbdbaacda2704fc500288c959c1acccadf1006651fa25cbbd",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -72,8 +90,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md"
+  ],
   "receiving_policy_files": [
     "口腔医学院/院级资料/推免接收/口腔医学院（520）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_web_rules",
+    "title": "口腔医学院2027届本科生推荐免试研究生方案",
+    "source_url": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+    "local_paths": [
+      "口腔医学院/院级资料/推免推荐/口腔医学院_2027届推免奖励加分_官网来源.md"
+    ],
+    "date": "2026-09-14",
+    "graduation_year": 2027,
+    "note": "奖励加分占综合成绩的 10%，按百分制计算。A、B、C 级项目的单项上限依次为 10 分、5 分、2 分，总上限 100 分。同一项目取最高分。具体项目以官网所引校级文件为准。"
+  }
 }

@@ -9,7 +9,9 @@
       "url": "https://gwxy.tjmu.edu.cn/info/1051/3861.htm",
       "attachments": [],
       "status": "official_webpage",
-      "publication_year": 2026
+      "publication_year": 2026,
+      "reward_bonus_status": "notice_only",
+      "graduation_year": 2027
     },
     {
       "school": "公共卫生学院",
@@ -75,6 +77,21 @@
       "sha256": "fe36c2539f2edd752b595cf0fa777bb931c5c0c1cd2302b9a064c608b6d0c2b9",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "公共卫生学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "original_filename": null,
+      "source_url": "https://gwxy.tjmu.edu.cn/info/1051/3861.htm",
+      "local_path": "公共卫生学院/院级资料/推免推荐/公共卫生学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 346,
+      "sha256": "5855dd8863fb7e907f55bec7662e68979987e6786177898ce5dba20887057adb",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -92,8 +109,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "公共卫生学院/院级资料/推免推荐/公共卫生学院_2027届推免奖励加分_官网来源.md"
+  ],
   "receiving_policy_files": [
     "公共卫生学院/院级资料/推免接收/公共卫生学院（513）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "notice_only",
+    "title": "关于《公共卫生学院2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法》的公示",
+    "source_url": "https://gwxy.tjmu.edu.cn/info/1051/3861.htm",
+    "local_paths": [
+      "公共卫生学院/院级资料/推免推荐/公共卫生学院_2027届推免奖励加分_官网来源.md"
+    ],
+    "date": null,
+    "graduation_year": 2027,
+    "note": "已登记原项目找到的学院公示链接。暂未核实单独的奖励加分细则或项目计分表。"
+  }
 }

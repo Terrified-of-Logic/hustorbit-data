@@ -7,7 +7,7 @@
 | 2026 级培养方案 | 从六份校级分册按目录拆出 166 份 PDF，包含普通班、实验班、强基班等版本。 |
 | 本科专业目录 | 按官网表格逐行登记 127 条，其中 110 条已匹配 2026 级 PDF。同名专业的不同学制分别登记。 |
 | 研究生招生接收推免 | 研招网汇总页所列 45 份 PDF 全部归档到对应学院的院级资料文件夹。 |
-| 本校本科生推免推荐 | 已归档 3 份附件。其他已找到的 2026 年发布页见各学院的来源索引。 |
+| 本校本科生推免推荐 | 已归档 6 份原始文件，奖励加分覆盖情况列在下方。 |
 
 ## 调用入口
 
@@ -17,3 +17,17 @@
 - `校级文件/院级资料/培养方案/` 保留本科生院原版六份 PDF。各学院的 `sources.json` 可以单独调用。
 
 [本科生院 2026 级培养方案](https://ugs.hust.edu.cn/info/1146/7605.htm) · [研招网推免接收细则](https://gszs.hust.edu.cn/info/1106/4142.htm) · [官网本科专业目录](https://www.hust.edu.cn/xkjs/bkzy.htm)
+
+## 推免奖励加分资料
+
+各学院的 `院级资料/推免推荐/` 目录收录 2026 年发布的奖励加分文件和官网来源。通知里的“2027 届”指本科毕业届别，和发布日期分别记录。
+
+| 状态 | 院系数 | 归档内容 |
+| --- | ---: | --- |
+| `official_attachment` | 5 | 已归档官网附件原件，保留 PDF、DOCX 或 XLSX。 |
+| `official_web_rules` | 3 | 官网正文含奖励加分计算规则，目录中提供原文链接和内容范围。 |
+| `referenced_details_missing` | 1 | 已核实推免通知，通知提到的独立评分细则待补。 |
+| `notice_only` | 2 | 已登记学院公示链接，奖励加分项目明细待核实。 |
+| `no_verified_2026_public_rules` | 40 | 本轮未核实到符合年份的公开细则。 |
+
+后端可通过 `index.json` 的 `colleges[].reward_bonus` 读取归档状态和路径。附件原件的 `files[].document_type` 为 `reward_bonus_rules`，网页来源记录为 `reward_bonus_notice_source`。全量核查状态见 [reward_bonus_coverage.csv](reward_bonus_coverage.csv)。

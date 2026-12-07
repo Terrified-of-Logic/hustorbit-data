@@ -12,8 +12,11 @@
         "附件2：土木与水利工程学院2027年本科毕业生各专业推免指标分配及审核入围人数.pdf",
         "附件3：土木与水利工程学院推荐免试攻读硕士和直接攻读博士学位研究生奖励细则.pdf"
       ],
-      "status": "official_attachments_pending",
-      "publication_year": 2026
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-13"
     },
     {
       "school": "土木与水利工程学院",
@@ -173,6 +176,22 @@
       "sha256": "6331ad587d216c4d1801b8479f04e6bfd4ad8f03e5db9039cbc806d95eff4340",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "土木与水利工程学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "publication_year": 2026,
+      "original_filename": "附件3：土木与水利工程学院推荐免试攻读硕士和直接攻读博士学位研究生奖励细则.pdf",
+      "source_url": "https://civil.hust.edu.cn/info/1323/18364.htm",
+      "local_path": "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2027届推免奖励细则.pdf",
+      "bytes": 289334,
+      "sha256": "f784be34d74566f4b44232ac340472542b1fa472f794153a701599e89b680873",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "graduation_year": 2027,
+      "attachment_url": "https://civil.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1322301378&wbfileid=15646252"
     }
   ],
   "plan_major_records": [
@@ -258,8 +277,20 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2027届推免奖励细则.pdf"
+  ],
   "receiving_policy_files": [
     "土木与水利工程学院/院级资料/推免接收/土木与水利工程学院（242）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "土木与水利工程学院推荐免试攻读硕士和直接攻读博士学位研究生奖励细则",
+    "source_url": "https://civil.hust.edu.cn/info/1323/18364.htm",
+    "local_paths": [
+      "土木与水利工程学院/院级资料/推免推荐/土木与水利工程学院_2027届推免奖励细则.pdf"
+    ],
+    "date": "2026-09-13",
+    "graduation_year": 2027
+  }
 }

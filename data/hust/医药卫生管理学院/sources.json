@@ -9,7 +9,9 @@
       "url": "https://mms.tjmu.edu.cn/info/1707/4785.htm",
       "attachments": [],
       "status": "official_webpage",
-      "publication_year": 2026
+      "publication_year": 2026,
+      "reward_bonus_status": "notice_only",
+      "graduation_year": 2027
     },
     {
       "school": "医药卫生管理学院",
@@ -75,6 +77,21 @@
       "sha256": "27d0580d7743a035aa7788a343115d46a531c4910fa7de59f18c46bc8b201baa",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "医药卫生管理学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "original_filename": null,
+      "source_url": "https://mms.tjmu.edu.cn/info/1707/4785.htm",
+      "local_path": "医药卫生管理学院/院级资料/推免推荐/医药卫生管理学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 333,
+      "sha256": "4c0788d56867cdb176cd31b67c0a00c230b3693267a57a5834af5500f22444db",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -103,8 +120,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "医药卫生管理学院/院级资料/推免推荐/医药卫生管理学院_2027届推免奖励加分_官网来源.md"
+  ],
   "receiving_policy_files": [
     "医药卫生管理学院/院级资料/推免接收/医药卫生管理学院（516）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "notice_only",
+    "title": "关于《医药卫生管理学院2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法》的公示",
+    "source_url": "https://mms.tjmu.edu.cn/info/1707/4785.htm",
+    "local_paths": [
+      "医药卫生管理学院/院级资料/推免推荐/医药卫生管理学院_2027届推免奖励加分_官网来源.md"
+    ],
+    "date": null,
+    "graduation_year": 2027,
+    "note": "已登记学院公示链接。暂未核实单独的奖励加分细则或项目计分表。"
+  }
 }

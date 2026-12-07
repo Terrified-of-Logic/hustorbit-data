@@ -13,8 +13,11 @@
         "附件1 航空航天学院2027届本科毕业生推免研究生加分标准（0901定稿） (1).pdf",
         "附件4：放弃推免资格说明.docx"
       ],
-      "status": "official_attachments_pending",
-      "publication_year": 2026
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-07"
     },
     {
       "school": "航空航天学院",
@@ -99,6 +102,22 @@
       "sha256": "1619fde8af74a9d70ab1c5e4a77ea629007c1268fe98c69417213e955bdd4cd3",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "航空航天学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "publication_year": 2026,
+      "original_filename": "附件1+航空航天学院2027届本科毕业生推免研究生加分标准（0901定稿）+(1).pdf",
+      "source_url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "local_path": "航空航天学院/院级资料/推免推荐/航空航天学院_2027届推免奖励项目加分标准.pdf",
+      "bytes": 396220,
+      "sha256": "29aabbb8c6f601e60e7fd6b8b9337f9301dd926b09005a0d265d0d739998cb8d",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "graduation_year": 2027,
+      "attachment_url": "https://ae.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1744986129&wbfileid=15644988"
     }
   ],
   "plan_major_records": [
@@ -128,8 +147,20 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "航空航天学院/院级资料/推免推荐/航空航天学院_2027届推免奖励项目加分标准.pdf"
+  ],
   "receiving_policy_files": [
     "航空航天学院/院级资料/推免接收/航空航天学院（123）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "航空航天学院推荐免试攻读研究生奖励项目加分标准",
+    "source_url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+    "local_paths": [
+      "航空航天学院/院级资料/推免推荐/航空航天学院_2027届推免奖励项目加分标准.pdf"
+    ],
+    "date": "2026-09-07",
+    "graduation_year": 2027
+  }
 }

@@ -23,7 +23,9 @@
         "计算机学院推荐免试攻读2027年硕士研究生工作流程2026-9-13.pdf"
       ],
       "status": "local_attachment",
-      "publication_year": 2026
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027
     },
     {
       "school": "计算机科学与技术学院",
@@ -75,7 +77,9 @@
       "bytes": 14953,
       "sha256": "2647f43e77fd56e077d8543c4cf995ee0227818c1dc3d196080aac0ecbb8ccaf",
       "publication_year": 2026,
-      "graduation_year": 2027
+      "graduation_year": 2027,
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment"
     },
     {
       "school": "计算机科学与技术学院",
@@ -242,5 +246,14 @@
   ],
   "receiving_policy_files": [
     "计算机科学与技术学院/院级资料/推免接收/计算机科学与技术学院（210）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "计算机学院2023级推荐免试攻读研究生奖励加分细则",
+    "source_url": "https://cs.hust.edu.cn/info/1438/6139.htm",
+    "local_paths": [
+      "计算机科学与技术学院/院级资料/推免推荐/计算机科学与技术学院_2027届推免推荐奖励加分细则.xlsx"
+    ],
+    "graduation_year": 2027
+  }
 }

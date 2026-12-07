@@ -9,7 +9,10 @@
       "url": "https://phys.hust.edu.cn/info/1069/10025.htm",
       "attachments": [],
       "status": "official_webpage",
-      "publication_year": 2026
+      "publication_year": 2026,
+      "reward_bonus_status": "official_web_rules",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-13"
     },
     {
       "school": "物理学院",
@@ -132,6 +135,21 @@
       "sha256": "c22b47830f74c3fd98bf13ad855c8c35ed7398c18f2838f320e512255620e635",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "物理学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "original_filename": null,
+      "source_url": "https://phys.hust.edu.cn/info/1069/10025.htm",
+      "local_path": "物理学院/院级资料/推免推荐/物理学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 429,
+      "sha256": "d832d551b75e568df94aa6790be6cd1afa0b52380d7cf0c140d9276c563177ca",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -163,8 +181,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "物理学院/院级资料/推免推荐/物理学院_2027届推免奖励加分_官网来源.md"
+  ],
   "receiving_policy_files": [
     "物理学院/院级资料/推免接收/物理学院（012）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_web_rules",
+    "title": "物理学院2027年推免生推荐实施细则",
+    "source_url": "https://phys.hust.edu.cn/info/1069/10025.htm",
+    "local_paths": [
+      "物理学院/院级资料/推免推荐/物理学院_2027届推免奖励加分_官网来源.md"
+    ],
+    "date": "2026-09-13",
+    "graduation_year": 2027,
+    "note": "综合成绩等于加权平均成绩加上奖励分的 10%。奖励分满分为 30 分。A级项目按满分计，B 级项目最高 5 分，C 级项目最高 2 分。具体条目以官网正文引用的校级细则为准。"
+  }
 }

@@ -11,7 +11,9 @@
         "生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
       ],
       "status": "local_attachment",
-      "publication_year": 2026
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027
     },
     {
       "school": "生命科学与技术学院",
@@ -51,7 +53,9 @@
       "bytes": 633323,
       "sha256": "7c369137c64c1e5b777db9fbd74196214fadfd45ab711eb8e4153005e5dd6244",
       "publication_year": 2026,
-      "graduation_year": 2027
+      "graduation_year": 2027,
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment"
     },
     {
       "school": "生命科学与技术学院",
@@ -316,5 +320,14 @@
   ],
   "receiving_policy_files": [
     "生命科学与技术学院/院级资料/推免接收/生命科学与技术学院（170）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "生命科学与技术学院本科生免试攻读研究生奖励加分细则",
+    "source_url": "https://life.hust.edu.cn/info/1849/12636.htm",
+    "local_paths": [
+      "生命科学与技术学院/院级资料/推免推荐/生命科学与技术学院本科生免试攻读研究生奖励加分细则.pdf"
+    ],
+    "graduation_year": 2027
+  }
 }

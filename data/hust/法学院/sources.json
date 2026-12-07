@@ -24,6 +24,18 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "法学院",
+      "kind": "recommend",
+      "title": "华中科技大学法学院2027年本科毕业生免试攻读硕士学位研究生推荐管理办法",
+      "url": "https://law.hust.edu.cn/info/1052/6122.htm",
+      "publication_year": 2026,
+      "attachments": [],
+      "status": "official_webpage",
+      "reward_bonus_status": "official_web_rules",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
     }
   ],
   "files": [
@@ -59,6 +71,21 @@
       "sha256": "d4d207d12b43d94cd9d7c18ec694acd61b29674a585a02cc38d9b3614004bfe9",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "法学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "original_filename": null,
+      "source_url": "https://law.hust.edu.cn/info/1052/6122.htm",
+      "local_path": "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 407,
+      "sha256": "11b9929a0afbec600ee59ac99de5f132930f11cc238fc15531309f926c6af3da",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -75,8 +102,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md"
+  ],
   "receiving_policy_files": [
     "法学院/院级资料/推免接收/法学院（403）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_web_rules",
+    "title": "华中科技大学法学院2027年本科毕业生免试攻读硕士学位研究生推荐管理办法",
+    "source_url": "https://law.hust.edu.cn/info/1052/6122.htm",
+    "local_paths": [
+      "法学院/院级资料/推免推荐/法学院_2027届推免奖励加分_官网来源.md"
+    ],
+    "date": "2026-09-14",
+    "graduation_year": 2027,
+    "note": "网页第六节给出的计算方式为加权平均成绩占 90%，奖励分占 10%。奖励分的上限与超限处理见原文第六节第三项。"
+  }
 }

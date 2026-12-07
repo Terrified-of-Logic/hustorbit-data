@@ -14,8 +14,11 @@
         "附件5：放弃推免生资格声明.doc",
         "附件1各专业推免名额划分.xlsx"
       ],
-      "status": "official_attachments_pending",
-      "publication_year": 2026
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-08"
     },
     {
       "school": "经济学院",
@@ -157,6 +160,22 @@
       "sha256": "80bccfa2d8d803ede9e4fe3aa954be0c38d26a72ef14d95510f34588bb640d66",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "经济学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "publication_year": 2026,
+      "original_filename": "附件2：华中科技大学经济学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则.docx",
+      "source_url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "local_path": "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx",
+      "bytes": 20575,
+      "sha256": "f772985efbf3eeea9865c3f5148dfc5cfb4f6515871c72baa193f220f3883ec4",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "graduation_year": 2027,
+      "attachment_url": "https://eco.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2105675900&wbfileid=15645221"
     }
   ],
   "plan_major_records": [
@@ -243,8 +262,20 @@
       "plan_files": []
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx"
+  ],
   "receiving_policy_files": [
     "经济学院/院级资料/推免接收/经济学院（310）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "华中科技大学经济学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则",
+    "source_url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+    "local_paths": [
+      "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx"
+    ],
+    "date": "2026-09-08",
+    "graduation_year": 2027
+  }
 }
