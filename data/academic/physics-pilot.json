@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "curricula": [
+    {
+      "id": "cur-physics-2026-standard",
+      "college": "物理学院",
+      "major": "物理学",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级物理学普通班，覆盖课内教学进程与学分要求。课外修读条件见说明及原文。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/物理学院/物理学/培养方案/物理学院_物理学_2026级本科培养方案.pdf",
+        "pages": "摘编 1–15；理科分册 PDF 83–97（印刷页 79–93）",
+        "sha256": "9a25bce530a071f5b3212af6f262d5294034e3155d44011bed0777021ae5d0bc"
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requiredCredits": 28,
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterEnd": 2
+            },
+            {
+              "code": "NCC0001",
+              "name": "计算机及程序设计基础（C++)",
+              "credits": 3.0,
+              "semester": 1
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterEnd": 4
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterEnd": 6
+            }
+          ],
+          "sourcePages": "86–87"
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requiredCredits": 43.5,
+          "courses": [
+            {
+              "code": "PHY0633",
+              "name": "力学",
+              "credits": 4.0,
+              "semester": 1
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1
+            },
+            {
+              "code": "PHY0671",
+              "name": "物理学史",
+              "credits": 1.5,
+              "semester": 1
+            },
+            {
+              "code": "PHY0641",
+              "name": "热学",
+              "credits": 3.0,
+              "semester": 2
+            },
+            {
+              "code": "PHY0662",
+              "name": "数学物理方法基础",
+              "credits": 3.5,
+              "semester": 2
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2
+            },
+            {
+              "code": "PHY0101",
+              "name": "大学生科研训练导论",
+              "credits": 2.0,
+              "semester": 3
+            },
+            {
+              "code": "PHY0583",
+              "name": "电磁学",
+              "credits": 4.0,
+              "semester": 3
+            },
+            {
+              "code": "PHY0711",
+              "name": "复变函数",
+              "credits": 3.0,
+              "semester": 3
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 3
+            },
+            {
+              "code": "PHY0681",
+              "name": "误差分析与数据处理",
+              "credits": 2.0,
+              "semester": 3
+            },
+            {
+              "code": "PHY0593",
+              "name": "光学",
+              "credits": 4.0,
+              "semester": 4
+            },
+            {
+              "code": "PHY0691",
+              "name": "原子物理",
+              "credits": 3.0,
+              "semester": 4
+            }
+          ],
+          "sourcePages": "87"
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requiredCredits": 28.5,
+          "courses": [
+            {
+              "code": "PHY2041",
+              "name": "理论力学",
+              "credits": 4.5,
+              "semester": 3
+            },
+            {
+              "code": "PHY2011",
+              "name": "电动力学",
+              "credits": 4.5,
+              "semester": 4
+            },
+            {
+              "code": "PHY0721",
+              "name": "数学物理方程",
+              "credits": 3.5,
+              "semester": 4
+            },
+            {
+              "code": "PHY5101",
+              "name": "计算物理",
+              "credits": 3.0,
+              "semester": 5
+            },
+            {
+              "code": "PHY2051",
+              "name": "量子力学",
+              "credits": 4.5,
+              "semester": 5
+            },
+            {
+              "code": "PHY2061",
+              "name": "热力学与统计物理",
+              "credits": 4.5,
+              "semester": 5
+            },
+            {
+              "code": "PHY2021",
+              "name": "固体物理（一）",
+              "credits": 4.0,
+              "semester": 6
+            }
+          ],
+          "sourcePages": "88"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requiredCredits": 12,
+          "courses": [
+            {
+              "code": "MESE0891",
+              "name": "工程制图（一）",
+              "credits": 2.5,
+              "semester": 1
+            },
+            {
+              "code": "EIC0681",
+              "name": "模拟电子技术（一）",
+              "credits": 4.0,
+              "semester": 4
+            },
+            {
+              "code": "PHY5131",
+              "name": "天体物理导论",
+              "credits": 3.0,
+              "semester": 4
+            },
+            {
+              "code": "EIC5741",
+              "name": "数字电子技术",
+              "credits": 3.0,
+              "semester": 5
+            },
+            {
+              "code": "PHY5082",
+              "name": "核物理与粒子物理",
+              "credits": 4.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY5091",
+              "name": "激光物理",
+              "credits": 3.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY5111",
+              "name": "精密测量物理前沿导论",
+              "credits": 3.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY5121",
+              "name": "生物物理学导论",
+              "credits": 3.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY5602",
+              "name": "现代数理方法",
+              "credits": 4.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY0021",
+              "name": "相对论天体物理",
+              "credits": 3.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY5401",
+              "name": "材料物理学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5521",
+              "name": "地球动力学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5021",
+              "name": "地球物理导论",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5531",
+              "name": "地震学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5011",
+              "name": "等离子体物理导论",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5491",
+              "name": "非线性光学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5031",
+              "name": "高等电动力学",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5041",
+              "name": "高等量子力学",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5051",
+              "name": "高等统计物理",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5061",
+              "name": "固体物理（二）",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5361",
+              "name": "广义相对论",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5071",
+              "name": "广义相对论与宇宙学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5451",
+              "name": "激光冷却原理",
+              "credits": 2.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5551",
+              "name": "精密测量技术基础",
+              "credits": 2.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5431",
+              "name": "精密光谱学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY0111",
+              "name": "聚变等离子体物理",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5371",
+              "name": "量子场论",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY0091",
+              "name": "量子信息和量子计算",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5381",
+              "name": "群论",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5391",
+              "name": "生物物理学",
+              "credits": 4.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY0051",
+              "name": "天文观测与数据处理",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5501",
+              "name": "微纳光学",
+              "credits": 3.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5471",
+              "name": "微弱信号检测",
+              "credits": 2.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5462",
+              "name": "物理学研究前沿导论",
+              "credits": 2.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5421",
+              "name": "引力实验原理",
+              "credits": 2.0,
+              "semester": 7
+            },
+            {
+              "code": "PHY5561",
+              "name": "超快光学",
+              "credits": 2.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5301",
+              "name": "地球物理学基础",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5311",
+              "name": "等离子体动理学",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY0041",
+              "name": "等离子体天体物理",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5351",
+              "name": "高能天体物理",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5291",
+              "name": "规范场论",
+              "credits": 4.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5322",
+              "name": "量子测量学",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5571",
+              "name": "量子光学",
+              "credits": 4.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5251",
+              "name": "量子频标原理",
+              "credits": 2.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5341",
+              "name": "凝聚态理论",
+              "credits": 4.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY0071",
+              "name": "生物物理计算方法",
+              "credits": 4.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5231",
+              "name": "生物物理实验方法",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY0061",
+              "name": "天体物理辐射过程",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5221",
+              "name": "卫星重力学",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY0031",
+              "name": "引力波物理",
+              "credits": 3.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY5281",
+              "name": "宇宙学",
+              "credits": 2.0,
+              "semester": 8
+            },
+            {
+              "code": "PHY0121",
+              "name": "原子干涉仪及其应用",
+              "credits": 2.0,
+              "semester": 8
+            }
+          ],
+          "sourcePages": "88–90"
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requiredCredits": 34,
+          "courses": [
+            {
+              "code": "PHY0612",
+              "name": "基础物理实验（一）",
+              "credits": 3.0,
+              "semester": 2
+            },
+            {
+              "code": "ENG3541",
+              "name": "工程训练（三）",
+              "credits": 1.0,
+              "semester": 3
+            },
+            {
+              "code": "PHY0602",
+              "name": "基础物理实验（二）",
+              "credits": 4.0,
+              "semester": 3
+            },
+            {
+              "code": "PHY0000",
+              "name": "科学研究训练（Ⅰ）",
+              "credits": 2.0,
+              "semester": 4
+            },
+            {
+              "code": "PHY0572",
+              "name": "综合物理实验",
+              "credits": 4.0,
+              "semester": 4
+            },
+            {
+              "code": "PHY0007",
+              "name": "近代物理实验（一）",
+              "credits": 3.0,
+              "semester": 5
+            },
+            {
+              "code": "PHY0009",
+              "name": "创新物理实验（一）",
+              "credits": 3.0,
+              "semester": 5
+            },
+            {
+              "code": "PHY0008",
+              "name": "近代物理实验（二）",
+              "credits": 3.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY0002",
+              "name": "科学研究训练（Ⅱ）",
+              "credits": 4.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY0010",
+              "name": "创新物理实验（二）",
+              "credits": 3.0,
+              "semester": 6
+            },
+            {
+              "code": "PHY3511",
+              "name": "毕业论文",
+              "credits": 10.0,
+              "semester": 8
+            }
+          ],
+          "sourcePages": "90"
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requiredCredits": 10,
+          "courses": [],
+          "sourcePages": "86–87"
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requiredCredits": 4,
+          "courses": [],
+          "sourcePages": "90"
+        }
+      ],
+      "practice": [
+        {
+          "name": "基础物理实验（一）",
+          "credits": 3.0,
+          "semester": 2
+        },
+        {
+          "name": "工程训练（三）",
+          "credits": 1.0,
+          "semester": 3
+        },
+        {
+          "name": "基础物理实验（二）",
+          "credits": 4.0,
+          "semester": 3
+        },
+        {
+          "name": "科学研究训练（Ⅰ）",
+          "credits": 2.0,
+          "semester": 4
+        },
+        {
+          "name": "综合物理实验",
+          "credits": 4.0,
+          "semester": 4
+        },
+        {
+          "name": "近代物理实验（一）",
+          "credits": 3.0,
+          "semester": 5
+        },
+        {
+          "name": "近代物理实验（二）",
+          "credits": 3.0,
+          "semester": 6
+        },
+        {
+          "name": "科学研究训练（Ⅱ）",
+          "credits": 4.0,
+          "semester": 6
+        },
+        {
+          "name": "毕业论文",
+          "credits": 10.0,
+          "semester": 8
+        }
+      ],
+      "substitutions": [],
+      "verifiedAt": "2026-12-08",
+      "electiveGroups": [
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 12,
+          "options": [
+            "MESE0891",
+            "EIC0681",
+            "PHY5131",
+            "EIC5741",
+            "PHY5082",
+            "PHY5091",
+            "PHY5111",
+            "PHY5121",
+            "PHY5602",
+            "PHY0021",
+            "PHY5401",
+            "PHY5521",
+            "PHY5021",
+            "PHY5531",
+            "PHY5011",
+            "PHY5491",
+            "PHY5031",
+            "PHY5041",
+            "PHY5051",
+            "PHY5061",
+            "PHY5361",
+            "PHY5071",
+            "PHY5451",
+            "PHY5551",
+            "PHY5431",
+            "PHY0111",
+            "PHY5371",
+            "PHY0091",
+            "PHY5381",
+            "PHY5391",
+            "PHY0051",
+            "PHY5501",
+            "PHY5471",
+            "PHY5462",
+            "PHY5421",
+            "PHY5561",
+            "PHY5301",
+            "PHY5311",
+            "PHY0041",
+            "PHY5351",
+            "PHY5291",
+            "PHY5322",
+            "PHY5571",
+            "PHY5251",
+            "PHY5341",
+            "PHY0071",
+            "PHY5231",
+            "PHY0061",
+            "PHY5221",
+            "PHY0031",
+            "PHY5281",
+            "PHY0121"
+          ],
+          "sourcePages": "88–90"
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10,
+          "options": [],
+          "sourcePages": "86–87",
+          "note": "思政选择性必修 2 学分，其余基础选修 8 学分，其中至少 2 学分为美育。原表未列具体课程代码。"
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4,
+          "options": [],
+          "sourcePages": "90",
+          "note": "可通过学院研究生课程、符合要求的创新训练或长期境外交流获得。研究生课程不与专业选修重复计入。原表未列课程代码。"
+        }
+      ],
+      "additionalRequirements": [
+        "课内最低 160 学分；选修组及实践为模块明细，与模块统计不重复相加。",
+        "课外必修另计 10 学分：劳动教育 2、军事训练 2、人工智能应用 1、军事理论 2、国家安全教育 1、大学生心理健康 2。",
+        "另需至少 4 个课外选修学分。可认定活动及审核标准见原 PDF 印刷页 80–81。"
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "id": "pol-physics-2027",
+      "college": "物理学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [
+        "必修",
+        "限选"
+      ],
+      "retake": "使用重修前的首次成绩",
+      "gradeScale": "原文限定百分制，未给出等级成绩的折算细则。",
+      "precision": 2,
+      "firstAcademicYears": 3,
+      "verifiedAt": "2026-12-08",
+      "clauses": [
+        {
+          "sourceId": "physics-recommendation-2027",
+          "section": "第二条第 4 至 6 项",
+          "sourceUrl": "https://phys.hust.edu.cn/info/1069/10025.htm",
+          "summary": "需满足培养方案前三年的学分要求、无不及格记录、加权排名在年级前半并通过大学外语四级。"
+        },
+        {
+          "sourceId": "physics-recommendation-2027",
+          "section": "第三条，综合成绩",
+          "sourceUrl": "https://phys.hust.edu.cn/info/1069/10025.htm",
+          "summary": "学业部分纳入本科前三年的必修及专业选修百分制成绩，以重修前第一次成绩为准。合成成绩另加奖励分的十分之一，由学院审核奖励依据。"
+        },
+        {
+          "sourceId": "physics-recommendation-2027",
+          "section": "第三条，奖励分与审核",
+          "sourceUrl": "https://phys.hust.edu.cn/info/1069/10025.htm",
+          "summary": "奖励分总上限 30。A 级按满分计，B 级和 C 级项目上限分别为 5 和 2。支撑材料由学院专家审核，必要时组织答辩。"
+        }
+      ],
+      "notes": [
+        "“限选”在本条仅表示原文所称的专业选修。两位小数是页面展示精度，学院原文未规定计算舍入。",
+        "此口径仅供 2027 届查询，与 2026 级培养方案分开匹配。"
+      ]
+    }
+  ]
+}
