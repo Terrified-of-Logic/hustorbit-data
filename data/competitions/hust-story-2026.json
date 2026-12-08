@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-08",
+  "competition_id": "hust-story-creative-media",
+  "edition_id": "hust-story-2026",
+  "name": "“讲好华科大故事”创意传播大赛",
+  "edition": "2026 年",
+  "level": "campus",
+  "aliases": [
+    "华科大故事"
+  ],
+  "organizers": [
+    "华中科技大学党委宣传部"
+  ],
+  "topics": [
+    "校园文化",
+    "新媒体",
+    "创作"
+  ],
+  "team_mode": "unknown",
+  "description": "征集围绕学校发展和校园生活的原创音视频、图文作品。",
+  "eligibility": "面向全校师生和校友，学生可以提交原创作品。",
+  "tracks": [
+    {
+      "id": "short-drama",
+      "name": "微短剧"
+    },
+    {
+      "id": "av",
+      "name": "音视频"
+    },
+    {
+      "id": "original-song",
+      "name": "校园原创歌曲"
+    },
+    {
+      "id": "articles",
+      "name": "图文传播作品"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hust-notice",
+      "title": "2026 年“讲好华科大故事”创意传播大赛通知",
+      "publisher": "华中科技大学党委宣传部",
+      "url": "https://xcb.hust.edu.cn/info/1022/3478.htm",
+      "published_on": "2026-09-15"
+    }
+  ],
+  "windows": [
+    {
+      "id": "submission",
+      "stage": "参赛作品报送",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2026-11-15",
+      "registration_url": "https://xcb.hust.edu.cn/info/1022/3478.htm",
+      "registration_note": "报送材料和提交方式见官方通知。",
+      "source_id": "hust-notice"
+    }
+  ]
+}
