@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-08",
+  "competition_id": "trae-ai-student-creativity",
+  "edition_id": "trae-ai-2026",
+  "name": "TRAE AI 全国大学生创造力大赛",
+  "edition": "2026 年",
+  "level": "national",
+  "aliases": [
+    "TRAEAI",
+    "TRAE 创造力大赛"
+  ],
+  "organizers": [],
+  "topics": [
+    "人工智能",
+    "软件开发",
+    "创作"
+  ],
+  "team_mode": "individual",
+  "description": "面向高校学生征集使用 AI 开发的作品。华中科技大学就业信息网公告列出四个赛道。",
+  "eligibility": "面向全国全日制高校在校生，公告说明不限专业和年级，可个人参赛。",
+  "tracks": [
+    {
+      "id": "learning-and-research",
+      "name": "学习科研"
+    },
+    {
+      "id": "campus-life",
+      "name": "校园生活"
+    },
+    {
+      "id": "social-impact",
+      "name": "社会公益"
+    },
+    {
+      "id": "ai-hardware",
+      "name": "AI 硬件"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hust-posting",
+      "title": "TRAEAI 全国大学生创造力大赛报名启动",
+      "publisher": "华中科技大学就业信息网",
+      "url": "https://job.hust.edu.cn/zpinfo1/2470823.htm",
+      "published_on": "2026-11-24"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "报名及作品提交",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "opens_at": "2026-11-24",
+      "closes_at": "2026-12-25",
+      "registration_url": "https://bytedance.larkoffice.com/share/base/form/shrcny9COmzIeSeH5z2arZpVX5V",
+      "source_id": "hust-posting"
+    }
+  ]
+}

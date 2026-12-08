@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-08",
+  "competition_id": "national-collegiate-life-sciences",
+  "edition_id": "culsc-2027",
+  "name": "全国大学生生命科学竞赛",
+  "edition": "第十二届（2027 年）",
+  "level": "national",
+  "aliases": [
+    "生命科学竞赛",
+    "CULSC"
+  ],
+  "organizers": [
+    "全国大学生生命科学竞赛委员会"
+  ],
+  "topics": [
+    "生命科学",
+    "科研"
+  ],
+  "team_mode": "team",
+  "description": "本条样本覆盖科学探究类赛道，参赛团队围绕生命科学问题开展实验或野外调查。",
+  "eligibility": "报名时为全日制在校本、专科生，由所在学校确认资格。每队不超过 5 名学生，配 1 至 2 名指导教师。",
+  "tracks": [
+    {
+      "id": "scientific-inquiry",
+      "name": "科学探究类"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hust-notice",
+      "title": "第十二届生命科学竞赛华科报名通知",
+      "publisher": "华中科技大学生命科学与技术学院实验教学中心",
+      "url": "https://lifelab.hust.edu.cn/info/1060/1812.htm",
+      "published_on": "2026-09-11"
+    }
+  ],
+  "windows": [
+    {
+      "id": "online-registration",
+      "stage": "网络报名",
+      "scope": "national",
+      "entry": true,
+      "track_id": "scientific-inquiry",
+      "verification": "verified",
+      "opens_at": "2026-08-01",
+      "closes_at": "2027-01-16T00:00:00+08:00",
+      "deadline_note": "公告所写的 2027 年 1 月 15 日 24 点，存为次日零点。",
+      "registration_url": "https://culsc.cn/",
+      "source_id": "hust-notice"
+    }
+  ]
+}
