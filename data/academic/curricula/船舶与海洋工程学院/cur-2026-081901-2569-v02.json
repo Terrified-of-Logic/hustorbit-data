@@ -1,0 +1,2360 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-081901-2569-v02",
+      "college": "船舶与海洋工程学院",
+      "major": "船舶与海洋工程",
+      "majorCode": "081901",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "智慧船海工程启明实验班",
+      "programTitle": "船舶与海洋工程（智慧船海工程启明实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/船舶与海洋工程学院/船舶与海洋工程/培养方案/船舶与海洋工程学院_船舶与海洋工程（智慧船海工程启明实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–18；印刷页 310–327；原分册 PDF 314–331",
+        "sha256": "89965a3b9430414252698bc7bb1b01b3acf62c501f357f68cdbc01dd630859e0"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 314,
+          "end": 331
+        },
+        "printedPages": {
+          "start": 310,
+          "end": 327
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 18
+        },
+        "sha256": "89965a3b9430414252698bc7bb1b01b3acf62c501f357f68cdbc01dd630859e0",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "printed": [
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327
+          ],
+          "volume": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 311,
+          "volume": 315
+        },
+        "credits": {
+          "local": 2,
+          "printed": 311,
+          "volume": 315
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 311,
+          "volume": 315
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 314,
+          "volume": 318
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 318,
+          "volume": 322
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 169.25,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 311,
+          "volume": 315
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 169.25,
+            "practiceCredits": 43.375,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 72.5,
+                "hours": 1168.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 21.75,
+                "hours": 348.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 21.0,
+                "hours": 336.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 15.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 169.25,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 314,
+                "volume": 318
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SSE0022",
+              "name": "人工智能概论（B）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SSE0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 314–315；原分册 PDF 318–319",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              314,
+              315
+            ],
+            "volume": [
+              318,
+              319
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 314；原分册 PDF 318",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              314
+            ],
+            "volume": [
+              318
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 72.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 72.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MESE1111",
+              "name": "机械设计理论与方法（一）上",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NCC0001",
+              "name": "计算机及程序设计基础（C++)",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE1122",
+              "name": "机械设计理论与方法（一）下",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO2171",
+              "name": "学科导论",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0741",
+              "name": "电工电子学",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NAO0561",
+              "name": "计算方法（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AE0611",
+              "name": "理论力学（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "NAO0511",
+              "name": "材料力学（二）",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "NAO0531",
+              "name": "船舶结构与计算机绘图",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AE0711",
+              "name": "工程力学实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0711",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MESE0611",
+              "name": "机械原理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 315,
+                "volume": 319
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0571",
+              "name": "流体力学（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0521",
+              "name": "船舶结构力学",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "NAO0541",
+              "name": "船舶静力学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0551",
+              "name": "船舶流体力学",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE0831",
+              "name": "机械设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0581",
+              "name": "有限元基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0022",
+              "name": "学术规范与论文写作",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 315–316；原分册 PDF 319–320",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              315,
+              316
+            ],
+            "volume": [
+              319,
+              320
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 21.75,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 21.75,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "NAO0016",
+              "name": "船舶快速性Ⅰ",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO2161",
+              "name": "现代造船技术",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO2011",
+              "name": "船舶操纵与摇摆",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "NAO0018",
+              "name": "船舶快速性Ⅱ",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO2051",
+              "name": "船舶设计原理",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NAO2071",
+              "name": "船舶与海洋工程实验技术",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "NAO2101",
+              "name": "船体强度与结构设计",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NAO0017",
+              "name": "船体振动",
+              "credits": 2.25,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "36"
+              ]
+            },
+            {
+              "code": "NAO2121",
+              "name": "海洋平台结构与强度",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO2131",
+              "name": "海洋平台设计原理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO2131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 316；原分册 PDF 320",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              316
+            ],
+            "volume": [
+              320
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 21.0,
+          "electiveMinCredits": 21.0,
+          "totalMinCredits": 21.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0532",
+              "name": "工程化学",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5311",
+              "name": "工程材料学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0591",
+              "name": "工程控制基础",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 316,
+                "volume": 320
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0561",
+              "name": "工程控制实验（一）",
+              "credits": 0.25,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "MESE0621",
+              "name": "机械制造技术基础",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE0841",
+              "name": "工程测试技术",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0541",
+              "name": "工程测试技术实验（一）",
+              "credits": 0.25,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "EPE2021",
+              "name": "工程传热学（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO5261",
+              "name": "专业英语",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO5121",
+              "name": "海洋工程环境",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO5121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "NAO5161",
+              "name": "可靠性原理",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "NAO0003",
+              "name": "船联网技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCHE0143",
+              "name": "工程管理",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCHE0143",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "NAO0012",
+              "name": "海洋开发技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5432",
+              "name": "纳米技术导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5432",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE6391",
+              "name": "数字孪生与边缘计算技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "NAO5241",
+              "name": "水声学基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 316–317；原分册 PDF 320–321",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              316,
+              317
+            ],
+            "volume": [
+              320,
+              321
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 15.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 15.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "NAO0001",
+              "name": "“船”承海洋强国梦想的实践教育",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ENG3511",
+              "name": "工程训练（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "ENG3521",
+              "name": "工程训练（五）",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "NAO3651",
+              "name": "专业实习（一）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO3651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "NAO3531",
+              "name": "船舶静水力计算",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO3531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "NAO3571",
+              "name": "大型集中Ⅱ—船舶节能减排设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO3571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "NAO3561",
+              "name": "大型集中-Ⅰ—船舶结构设计与分析",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO3561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "NAO3661",
+              "name": "专业实习（二）",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO3661",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "NAO0023",
+              "name": "毕业设计（论文）",
+              "credits": 7.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 317,
+                "volume": 321
+              },
+              "hours": [
+                "14w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 317；原分册 PDF 321",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              317
+            ],
+            "volume": [
+              321
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "NAO0000",
+              "name": "海洋航行器创新实践",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 318,
+                "volume": 322
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "NAO0034",
+              "name": "机器学习",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 318,
+                "volume": 322
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO5081",
+              "name": "船舶与海洋工程前沿讲座",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO5081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 318,
+                "volume": 322
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 318；原分册 PDF 322",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              318
+            ],
+            "volume": [
+              322
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 21.0,
+          "options": [
+            "CHE0532",
+            "MASE5311",
+            "NAO0591",
+            "MESE0561",
+            "MESE0621",
+            "MESE0841",
+            "MESE0541",
+            "EPE2021",
+            "NAO5261",
+            "NAO5121",
+            "NAO5161",
+            "NAO0003",
+            "SCHE0143",
+            "NAO0012",
+            "MESE5432",
+            "MESE6391",
+            "NAO5241"
+          ],
+          "optionKeys": [
+            "CHE0532",
+            "MASE5311",
+            "NAO0591",
+            "MESE0561",
+            "MESE0621",
+            "MESE0841",
+            "MESE0541",
+            "EPE2021",
+            "NAO5261",
+            "NAO5121",
+            "NAO5161",
+            "NAO0003",
+            "SCHE0143",
+            "NAO0012",
+            "MESE5432",
+            "MESE6391",
+            "NAO5241"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 316–317；原分册 PDF 320–321",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              316,
+              317
+            ],
+            "volume": [
+              320,
+              321
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "NAO0000",
+            "NAO0034",
+            "NAO5081"
+          ],
+          "optionKeys": [
+            "NAO0000",
+            "NAO0034",
+            "NAO5081"
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 318；原分册 PDF 322",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              318
+            ],
+            "volume": [
+              322
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "“船”承海洋强国梦想的实践教育",
+          "credits": 2.0,
+          "semester": 1,
+          "code": "NAO0001",
+          "courseKey": "NAO0001",
+          "moduleId": "practice",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "工程训练（一）",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "ENG3511",
+          "courseKey": "ENG3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "工程训练（五）",
+          "credits": 0.5,
+          "semester": 4,
+          "code": "ENG3521",
+          "courseKey": "ENG3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "专业实习（一）",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "NAO3651",
+          "courseKey": "NAO3651",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "船舶静水力计算",
+          "credits": 0.5,
+          "semester": 5,
+          "code": "NAO3531",
+          "courseKey": "NAO3531",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "大型集中Ⅱ—船舶节能减排设计",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "NAO3571",
+          "courseKey": "NAO3571",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "大型集中-Ⅰ—船舶结构设计与分析",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "NAO3561",
+          "courseKey": "NAO3561",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "专业实习（二）",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "NAO3661",
+          "courseKey": "NAO3661",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 7.0,
+          "semester": 8,
+          "code": "NAO0023",
+          "courseKey": "NAO0023",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 317,
+            "volume": 321
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 314,
+            "volume": 318
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 2.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "英语及计算机考试          全国大学英语六级考试                  获六级证书者                          2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "text": "·311·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 311,
+              "volume": 315
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试                   托福考试                  达 90 分以上者      3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试                   雅思考试                  达 6.5 分以上者     3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试                全国计算机等级考试                获二级以上证书者        2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试                  GRE 考试                 达 310 分以上者      3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试                 获程序员证书者         2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试                获高级程序员证书者        3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试                获系统分析员证书者        4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   校级                    获一等奖者          3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   校级                    获二等奖者          2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   校级                    获三等奖者          1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   省级                    获一等奖者          4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   省级                    获二等奖者          3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   省级                    获三等奖者          2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   全国                    获一等奖者          6",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   全国                    获二等奖者          4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "竞赛                   全国                    获三等奖者          3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "论文               在全国性刊物发表论文                 每篇论文         2-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "专利                 实用新型专利                  每项前两名         1-2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "专利                  发明专利                   每项前三名         2-4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "科研         视参与科研项目时间与科研能力                    每项          1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          },
+          {
+            "text": "创新实践                视创新情况                     每项          1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 312,
+              "volume": 316
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            311,
+            312
+          ],
+          "volume": [
+            315,
+            316
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 2.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 78,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

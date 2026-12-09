@@ -1,0 +1,2508 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-020109T-84a7-v01",
+      "college": "经济学院",
+      "major": "数字经济",
+      "majorCode": "020109T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "人工智能双学位",
+      "programTitle": "数字经济（人工智能双学位）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "经济学学士、工学学士",
+      "degrees": [
+        "经济学学士",
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/经济学院/数字经济/培养方案/经济学院_数字经济（人工智能双学位）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–15；印刷页 209–223；原分册 PDF 213–227",
+        "sha256": "7ed1bc9d029f39b8f999e3cf6101b5bc79aa2ef5b5ce26a57a87200e401d3816"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 213,
+          "end": 227
+        },
+        "printedPages": {
+          "start": 209,
+          "end": 223
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 15
+        },
+        "sha256": "7ed1bc9d029f39b8f999e3cf6101b5bc79aa2ef5b5ce26a57a87200e401d3816",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "printed": [
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223
+          ],
+          "volume": [
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 210,
+          "volume": 214
+        },
+        "credits": {
+          "local": 2,
+          "printed": 210,
+          "volume": 214
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 210,
+          "volume": 214
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 213,
+          "volume": 217
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 216,
+          "volume": 220
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 170.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 210,
+          "volume": 214
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 170.0,
+            "practiceCredits": 45.5,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 27.5,
+                "hours": 520.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 46.5,
+                "hours": 764.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 29.5,
+                "hours": 472.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 32.5,
+                "hours": 520.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 19.0,
+                "hours": null
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "选修",
+                "credits": 1.0,
+                "hours": 1.0
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 170.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 27.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 27.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "PHI0021",
+              "name": "批判性思维",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 213；原分册 PDF 217",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              213
+            ],
+            "volume": [
+              217
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 213；原分册 PDF 217",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              213
+            ],
+            "volume": [
+              217
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 46.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 46.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "AUT0004",
+              "name": "C语言程序设计",
+              "credits": 3.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "76"
+              ]
+            },
+            {
+              "code": "MAT0001",
+              "name": "高等数学（A）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "ECN0571",
+              "name": "经济学原理",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 213,
+                "volume": 217
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0701",
+              "name": "电路理论",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0011",
+              "name": "高等数学（A）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "ECN0901",
+              "name": "习近平经济思想概论",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0901",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN0631",
+              "name": "政治经济学原理",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT0522",
+              "name": "电子技术",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0522",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0553",
+              "name": "离散数学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0553",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT2241",
+              "name": "人工智能导论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT2241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0571",
+              "name": "信号分析",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5381",
+              "name": "计算机网络",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT5381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN5421",
+              "name": "实分析",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN5421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 213–214；原分册 PDF 217–218",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              213,
+              214
+            ],
+            "volume": [
+              217,
+              218
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 29.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 29.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ECN0611",
+              "name": "中级微观经济学",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC0751",
+              "name": "数字电路与逻辑设计",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "ECN0841",
+              "name": "数字经济导论",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN0591",
+              "name": "中级宏观经济学",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "ECN0541",
+              "name": "计量经济学",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT6281",
+              "name": "计算机组成与嵌入式系统",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT6281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT2291",
+              "name": "数据结构与算法分析",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT2291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT2252",
+              "name": "最优化理论与方法",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT2252",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 214,
+                "volume": 218
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 214；原分册 PDF 218",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              214
+            ],
+            "volume": [
+              218
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 32.5,
+          "electiveMinCredits": 32.5,
+          "totalMinCredits": 32.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EIC0551",
+              "name": "电子线路设计、测试及实验（一）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0541",
+              "name": "电子线路设计、测试及实验（二）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0131",
+              "name": "视觉与自然语言处理",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT2271",
+              "name": "传感技术",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT2271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT6062",
+              "name": "机器学习",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0032",
+              "name": "计算机视觉",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT2101",
+              "name": "控制原理",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "AUT0012",
+              "name": "模式识别",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT5643",
+              "name": "数字图像处理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5643",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT5664",
+              "name": "数字信号处理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5664",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT6082",
+              "name": "脑与认知科学导论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6082",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5501",
+              "name": "人机交互技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN0891",
+              "name": "博弈论与信息经济学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN5031",
+              "name": "财政学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN0531",
+              "name": "货币银行学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN2051",
+              "name": "国际金融学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN2051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN5081",
+              "name": "国际贸易学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN5081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN0521",
+              "name": "会计学",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "ECN0008",
+              "name": "网络与平台经济学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN1001",
+              "name": "行为经济学与实验方法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN1001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN0871",
+              "name": "数字产业经济学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN2141",
+              "name": "证券投资学",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN2141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN5241",
+              "name": "中国经济改革与发展",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN5231",
+              "name": "中级金融理论",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN5231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN5131",
+              "name": "经济预测与决策",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN5131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 215；原分册 PDF 219",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              215
+            ],
+            "volume": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 19.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 19.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ECN0009",
+              "name": "新生研讨课",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "ECN3521",
+              "name": "科研训练",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "ECN0010",
+              "name": "科研认知实践",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 215,
+                "volume": 219
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "ECN3551",
+              "name": "社会实践",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "AUT3751",
+              "name": "模式识别与机器学习课程设计",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT3751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "AUT3621",
+              "name": "生产实习",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT3621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "ECN3561",
+              "name": "专业实习",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN3561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "ECN3541",
+              "name": "课程设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "ECN3511",
+              "name": "毕业论文",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ECN3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 215–216；原分册 PDF 219–220",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              215,
+              216
+            ],
+            "volume": [
+              219,
+              220
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "requirementType": "elective",
+          "requiredCredits": 1.0,
+          "electiveMinCredits": 1.0,
+          "totalMinCredits": 1.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ECN0581",
+              "name": "经济学综合实验",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 216；原分册 PDF 220",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              216
+            ],
+            "volume": [
+              220
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ECN0000",
+              "name": "数据挖掘",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN0861",
+              "name": "数据要素市场",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0861",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN0007",
+              "name": "数字贸易",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN0002",
+              "name": "机器学习在金融中的应用",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN5531",
+              "name": "经济大数据分析",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN5531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN1011",
+              "name": "数字经济发展与治理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN1011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN2071",
+              "name": "金融工程学",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN2071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "ECN0881",
+              "name": "区块链与数字货币",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0881",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ECN0004",
+              "name": "人工智能与量化交易",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ECN1021",
+              "name": "智能决策分析",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ECN1021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 216,
+                "volume": 220
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 216；原分册 PDF 220",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              216
+            ],
+            "volume": [
+              220
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 32.5,
+          "options": [
+            "EIC0551",
+            "EIC0541",
+            "AUT0131",
+            "AUT2271",
+            "AUT6062",
+            "AUT0032",
+            "AUT2101",
+            "AUT0012",
+            "AUT5643",
+            "AUT5664",
+            "AUT6082",
+            "AUT5501",
+            "ECN0891",
+            "ECN5031",
+            "ECN0531",
+            "ECN2051",
+            "ECN5081",
+            "ECN0521",
+            "ECN0008",
+            "ECN1001",
+            "ECN0871",
+            "ECN2141",
+            "ECN5241",
+            "ECN5231",
+            "ECN5131"
+          ],
+          "optionKeys": [
+            "EIC0551",
+            "EIC0541",
+            "AUT0131",
+            "AUT2271",
+            "AUT6062",
+            "AUT0032",
+            "AUT2101",
+            "AUT0012",
+            "AUT5643",
+            "AUT5664",
+            "AUT6082",
+            "AUT5501",
+            "ECN0891",
+            "ECN5031",
+            "ECN0531",
+            "ECN2051",
+            "ECN5081",
+            "ECN0521",
+            "ECN0008",
+            "ECN1001",
+            "ECN0871",
+            "ECN2141",
+            "ECN5241",
+            "ECN5231",
+            "ECN5131"
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 215；原分册 PDF 219",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              215
+            ],
+            "volume": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "minCredits": 1.0,
+          "options": [
+            "ECN0581"
+          ],
+          "optionKeys": [
+            "ECN0581"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 216；原分册 PDF 220",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              216
+            ],
+            "volume": [
+              220
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "ECN0000",
+            "ECN0861",
+            "ECN0007",
+            "ECN0002",
+            "ECN5531",
+            "ECN1011",
+            "ECN2071",
+            "ECN0881",
+            "ECN0004",
+            "ECN1021"
+          ],
+          "optionKeys": [
+            "ECN0000",
+            "ECN0861",
+            "ECN0007",
+            "ECN0002",
+            "ECN5531",
+            "ECN1011",
+            "ECN2071",
+            "ECN0881",
+            "ECN0004",
+            "ECN1021"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 216；原分册 PDF 220",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              216
+            ],
+            "volume": [
+              220
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "新生研讨课",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "ECN0009",
+          "courseKey": "ECN0009",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 215,
+            "volume": 219
+          }
+        },
+        {
+          "name": "科研训练",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "ECN3521",
+          "courseKey": "ECN3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 215,
+            "volume": 219
+          }
+        },
+        {
+          "name": "科研认知实践",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "ECN0010",
+          "courseKey": "ECN0010",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 215,
+            "volume": 219
+          }
+        },
+        {
+          "name": "社会实践",
+          "credits": 1.5,
+          "semester": 4,
+          "code": "ECN3551",
+          "courseKey": "ECN3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        },
+        {
+          "name": "模式识别与机器学习课程设计",
+          "credits": 1.5,
+          "semester": 5,
+          "code": "AUT3751",
+          "courseKey": "AUT3751",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "AUT3621",
+          "courseKey": "AUT3621",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        },
+        {
+          "name": "专业实习",
+          "credits": 2.5,
+          "semester": 6,
+          "code": "ECN3561",
+          "courseKey": "ECN3561",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        },
+        {
+          "name": "课程设计",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "ECN3541",
+          "courseKey": "ECN3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        },
+        {
+          "name": "毕业论文",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "ECN3511",
+          "courseKey": "ECN3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        },
+        {
+          "name": "经济学综合实验",
+          "credits": 4.0,
+          "semester": 7,
+          "code": "ECN0581",
+          "courseKey": "ECN0581",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 216,
+            "volume": 220
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "课外活动名称课外活动和社会实践的要求课外学分社会实践活动提交社会调查报告，通过答辩者2.0个人被校团委或团省委评为社会实社会实践活动践活动积极分子者，集体被校团委或2.0团省委评为优秀社会实践队者英语及计算机考试全国大学英语六级考试获六级证书者2.0英语及计算机考试托福、雅思、GRE考试达到相应水平（需认定）2.0",
+          "sourcePageRefs": {
+            "local": 3,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 213,
+            "volume": 217
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 210,
+              "volume": 214
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 210,
+              "volume": 214
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 210,
+              "volume": 214
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 210,
+              "volume": 214
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 210,
+              "volume": 214
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 210,
+              "volume": 214
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动       提交社会调查报告，通过答辩者                               2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "社会实践活动      践活动积极分子者，集体被校团委或                              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "团省委评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "英语及计算机考试               全国大学英语六级考试               获六级证书者         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "英语及计算机考试               托福、雅思、GRE 考试     达到相应水平（需认定）            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "英语及计算机考试               全国计算机等级考试             获二级以上证书者          2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试               获程序员证书者         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试          获高级程序员证书者            3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试          获系统分析员证书者            4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  校级                   获一等奖者          3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  校级                   获二等奖者          2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  校级                   获三等奖者          1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  省级                   获一等奖者          4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  省级                   获二等奖者          3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  省级                   获三等奖者          2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  全国                   获一等奖者          6.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  全国                   获二等奖者          4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "竞赛                  全国                   获三等奖者          3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "论文              在全国性刊物发表论文                每篇论文          2~3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "科研         视参与科研项目时间与科研能力                  每项           1~3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          },
+          {
+            "text": "视创新情况                   每项           1~3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 211,
+              "volume": 215
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            210,
+            211
+          ],
+          "volume": [
+            214,
+            215
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 82,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

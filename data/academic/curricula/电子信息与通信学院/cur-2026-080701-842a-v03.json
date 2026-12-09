@@ -1,0 +1,2373 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080701-842a-v03",
+      "college": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "majorCode": "080701",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "智能通信启明实验班",
+      "programTitle": "电子信息工程（智能通信启明实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（智能通信启明实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 392–407；原分册 PDF 396–411",
+        "sha256": "675313487ffff320c41069a09191789ea75f3623f0d8aae173959c3340d7fbb8"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 396,
+          "end": 411
+        },
+        "printedPages": {
+          "start": 392,
+          "end": 407
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "675313487ffff320c41069a09191789ea75f3623f0d8aae173959c3340d7fbb8",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407
+          ],
+          "volume": [
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 393,
+          "volume": 397
+        },
+        "credits": {
+          "local": 2,
+          "printed": 393,
+          "volume": 397
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 393,
+          "volume": 397
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 395,
+          "volume": 399
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 399,
+          "volume": 403
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 158.5,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 393,
+          "volume": 397
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 158.5,
+            "practiceCredits": 44.125,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 72.5,
+                "hours": 1160.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 19.0,
+                "hours": 304.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 9.0,
+                "hours": 144.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 19.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "必修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 158.5,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 396；原分册 PDF 400",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              396
+            ],
+            "volume": [
+              400
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 395；原分册 PDF 399",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              395
+            ],
+            "volume": [
+              399
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 72.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 72.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MESE0891",
+              "name": "工程制图（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "EIC0013",
+              "name": "计算机与程序设计基础（C）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0552",
+              "name": "微积分（A）（上）",
+              "credits": 6.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "MAT0722",
+              "name": "线性代数（A）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC0009",
+              "name": "信息技术导论与科学研究方法",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0002",
+              "name": "电路理论（三）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0592",
+              "name": "概率论与数理统计（A）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC2081",
+              "name": "数据结构",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0532",
+              "name": "微积分（A）（下）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC0723",
+              "name": "电路测试实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0723",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0542",
+              "name": "电子线路设计、测试及实验（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0542",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "EIC5741",
+              "name": "数字电子技术",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC5741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "EIC0671",
+              "name": "信号与线性系统（二）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC0552",
+              "name": "电子线路设计、测试及实验（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC2073",
+              "name": "基础信息论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0591",
+              "name": "模拟电子技术（二）",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MAT0701",
+              "name": "数理方程与特殊函数",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "EIC2101",
+              "name": "随机过程",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC2171",
+              "name": "微机原理",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC0612",
+              "name": "计算机网络",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0612",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 396–397；原分册 PDF 400–401",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              396,
+              397
+            ],
+            "volume": [
+              400,
+              401
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 19.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 19.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EIC2062",
+              "name": "微机原理实验",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0261",
+              "name": "电磁场与电磁波（二）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "EIC2091",
+              "name": "数字信号处理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC2052",
+              "name": "通信电子线路",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC2052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC0241",
+              "name": "通信原理（一）",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EIC5482",
+              "name": "数字图像处理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC5482",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0281",
+              "name": "微波技术基础（二）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 397；原分册 PDF 401",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              397
+            ],
+            "volume": [
+              401
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 9.0,
+          "electiveMinCredits": 9.0,
+          "totalMinCredits": 9.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EIC5102",
+              "name": "多媒体技术课程设计",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC6062",
+              "name": "机器智能课程设计",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC6062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC5392",
+              "name": "空间通信系统设计和实验",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5392",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC5711",
+              "name": "智能机器人设计",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5711",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC0162",
+              "name": "智能通信系统设计和实验",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0162",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EIC5222",
+              "name": "系列单片机原理及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5222",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5262",
+              "name": "Freescale单片机及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5262",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5271",
+              "name": "Java语言程序设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MSP430",
+              "name": "9",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MSP430",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5282",
+              "name": "MSP430单片机及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5282",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5011",
+              "name": "Python编程技术",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5302",
+              "name": "XilinxFPGA及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5302",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5022",
+              "name": "操作系统",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5031",
+              "name": "传感器技术及应用",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5411",
+              "name": "绿色通信技术导论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5732",
+              "name": "Linux嵌入式软件设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5732",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5421",
+              "name": "软件无线电",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5452",
+              "name": "数据库及应用实践",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5452",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0004",
+              "name": "网络与信息安全",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5161",
+              "name": "微波射频电路",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5173",
+              "name": "卫星通信原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5173",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5581",
+              "name": "无线通信基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5591",
+              "name": "物联网",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5991",
+              "name": "现代网络技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5991",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5641",
+              "name": "虚拟仪器技术及应用",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5252",
+              "name": "DSP处理器及应用",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5252",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5093",
+              "name": "定位与导航技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5093",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC6042",
+              "name": "多媒体检索",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC6042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0142",
+              "name": "高维信号处理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0142",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5811",
+              "name": "卫星通信系统",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5811",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0152",
+              "name": "智能通信",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0152",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC6032",
+              "name": "机器学习",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC6032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC6051",
+              "name": "深度学习与计算机视觉",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC6051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5671",
+              "name": "医学图像处理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5681",
+              "name": "应用密码学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 398,
+                "volume": 402
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 397–398；原分册 PDF 401–402",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              397,
+              398
+            ],
+            "volume": [
+              401,
+              402
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 19.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 19.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EIC0010",
+              "name": "电工电子工程训练",
+              "credits": 0.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "ENG3571",
+              "name": "工程训练（八）",
+              "credits": 0.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "EIC3532",
+              "name": "软件课程设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC3532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "EIC3541",
+              "name": "生产实习",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "EIC3552",
+              "name": "硬件课程设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC3552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "EIC0006",
+              "name": "毕业设计（论文）",
+              "credits": 12.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "12w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 399；原分册 PDF 403",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              399
+            ],
+            "volume": [
+              403
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EIC0008",
+              "name": "智能信息与通信系统",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 399,
+                "volume": 403
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 399；原分册 PDF 403",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              399
+            ],
+            "volume": [
+              403
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 9.0,
+          "options": [
+            "EIC5102",
+            "EIC6062",
+            "EIC5392",
+            "EIC5711",
+            "EIC0162",
+            "EIC5222",
+            "EIC5262",
+            "EIC5271",
+            "MSP430",
+            "EIC5282",
+            "EIC5011",
+            "EIC5302",
+            "EIC5022",
+            "EIC5031",
+            "EIC5411",
+            "EIC5732",
+            "EIC5421",
+            "EIC5452",
+            "EIC0004",
+            "EIC5161",
+            "EIC5173",
+            "EIC5581",
+            "EIC5591",
+            "EIC5991",
+            "EIC5641",
+            "EIC5252",
+            "EIC5093",
+            "EIC6042",
+            "EIC0142",
+            "EIC5811",
+            "EIC0152",
+            "EIC6032",
+            "EIC6051",
+            "EIC5671",
+            "EIC5681"
+          ],
+          "optionKeys": [
+            "EIC5102",
+            "EIC6062",
+            "EIC5392",
+            "EIC5711",
+            "EIC0162",
+            "EIC5222",
+            "EIC5262",
+            "EIC5271",
+            "MSP430",
+            "EIC5282",
+            "EIC5011",
+            "EIC5302",
+            "EIC5022",
+            "EIC5031",
+            "EIC5411",
+            "EIC5732",
+            "EIC5421",
+            "EIC5452",
+            "EIC0004",
+            "EIC5161",
+            "EIC5173",
+            "EIC5581",
+            "EIC5591",
+            "EIC5991",
+            "EIC5641",
+            "EIC5252",
+            "EIC5093",
+            "EIC6042",
+            "EIC0142",
+            "EIC5811",
+            "EIC0152",
+            "EIC6032",
+            "EIC6051",
+            "EIC5671",
+            "EIC5681"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 397–398；原分册 PDF 401–402",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              397,
+              398
+            ],
+            "volume": [
+              401,
+              402
+            ]
+          },
+          "subgroups": [
+            {
+              "id": "subgroup",
+              "name": "专业方向选修课程",
+              "minCredits": 9.0,
+              "options": [
+                "EIC5102",
+                "EIC6062",
+                "EIC5392",
+                "EIC5711",
+                "EIC0162",
+                "EIC5222",
+                "EIC5262",
+                "EIC5271",
+                "MSP430",
+                "EIC5282",
+                "EIC5011",
+                "EIC5302",
+                "EIC5022",
+                "EIC5031",
+                "EIC5411",
+                "EIC5732",
+                "EIC5421",
+                "EIC5452",
+                "EIC0004",
+                "EIC5161",
+                "EIC5173",
+                "EIC5581",
+                "EIC5591",
+                "EIC5991",
+                "EIC5641",
+                "EIC5252",
+                "EIC5093",
+                "EIC6042",
+                "EIC0142",
+                "EIC5811",
+                "EIC0152",
+                "EIC6032",
+                "EIC6051",
+                "EIC5671",
+                "EIC5681"
+              ],
+              "optionKeys": [
+                "EIC5102",
+                "EIC6062",
+                "EIC5392",
+                "EIC5711",
+                "EIC0162",
+                "EIC5222",
+                "EIC5262",
+                "EIC5271",
+                "MSP430",
+                "EIC5282",
+                "EIC5011",
+                "EIC5302",
+                "EIC5022",
+                "EIC5031",
+                "EIC5411",
+                "EIC5732",
+                "EIC5421",
+                "EIC5452",
+                "EIC0004",
+                "EIC5161",
+                "EIC5173",
+                "EIC5581",
+                "EIC5591",
+                "EIC5991",
+                "EIC5641",
+                "EIC5252",
+                "EIC5093",
+                "EIC6042",
+                "EIC0142",
+                "EIC5811",
+                "EIC0152",
+                "EIC6032",
+                "EIC6051",
+                "EIC5671",
+                "EIC5681"
+              ],
+              "sourcePages": "拆分 PDF 6–7；印刷页 397–398；原分册 PDF 401–402"
+            }
+          ]
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "EIC0008"
+          ],
+          "optionKeys": [
+            "EIC0008"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 399；原分册 PDF 403",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              399
+            ],
+            "volume": [
+              403
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "电工电子工程训练",
+          "credits": 0.5,
+          "semester": 2,
+          "code": "EIC0010",
+          "courseKey": "EIC0010",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 399,
+            "volume": 403
+          }
+        },
+        {
+          "name": "工程训练（八）",
+          "credits": 0.5,
+          "semester": 2,
+          "code": "ENG3571",
+          "courseKey": "ENG3571",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 399,
+            "volume": 403
+          }
+        },
+        {
+          "name": "软件课程设计",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "EIC3532",
+          "courseKey": "EIC3532",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 399,
+            "volume": 403
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "EIC3541",
+          "courseKey": "EIC3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 399,
+            "volume": 403
+          }
+        },
+        {
+          "name": "硬件课程设计",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "EIC3552",
+          "courseKey": "EIC3552",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 399,
+            "volume": 403
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 12.0,
+          "semester": 8,
+          "code": "EIC0006",
+          "courseKey": "EIC0006",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 399,
+            "volume": 403
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 395,
+            "volume": 399
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 393,
+              "volume": 397
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 393,
+              "volume": 397
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 394,
+              "volume": 398
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 394,
+              "volume": 398
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 394,
+              "volume": 398
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 394,
+              "volume": 398
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            393,
+            394
+          ],
+          "volume": [
+            397,
+            398
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 86,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

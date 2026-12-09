@@ -1,0 +1,2805 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080717T-5b23-standard",
+      "college": "人工智能与自动化学院",
+      "major": "人工智能",
+      "majorCode": "080717T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "人工智能",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 290–305；原分册 PDF 294–309",
+        "sha256": "0a2cad685e4d7cca5987487c91dcb9b1693cccc724d231279a3cdeb69980b972"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 294,
+          "end": 309
+        },
+        "printedPages": {
+          "start": 290,
+          "end": 305
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "0a2cad685e4d7cca5987487c91dcb9b1693cccc724d231279a3cdeb69980b972",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ],
+          "volume": [
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 291,
+          "volume": 295
+        },
+        "credits": {
+          "local": 2,
+          "printed": 291,
+          "volume": 295
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 291,
+          "volume": 295
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 293,
+          "volume": 297
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 298,
+          "volume": 302
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 160.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 291,
+          "volume": 295
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 160.0,
+            "practiceCredits": 41.375,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.5,
+                "hours": 488.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 47.5,
+                "hours": 780.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 26.5,
+                "hours": 440.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 26.5,
+                "hours": 424.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 23.0,
+                "hours": null
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "选修",
+                "credits": 0.5,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "必修",
+                "credits": 0.5,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 160.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 1
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 293,
+                "volume": 297
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 293,
+                "volume": 297
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 293,
+                "volume": 297
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0002",
+              "name": "人工智能导论",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 293–294；原分册 PDF 297–298",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              293,
+              294
+            ],
+            "volume": [
+              297,
+              298
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 293；原分册 PDF 297",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              293
+            ],
+            "volume": [
+              297
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 47.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 47.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "AUT0004",
+              "name": "C语言程序设计",
+              "credits": 3.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "76"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT6321",
+              "name": "专业概论",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0721",
+              "name": "电路理论（五）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0553",
+              "name": "离散数学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0553",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0591",
+              "name": "模拟电子技术（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EIC0751",
+              "name": "数字电路与逻辑设计",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "AUT0571",
+              "name": "信号分析",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5381",
+              "name": "计算机网络",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT5381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 294,
+                "volume": 298
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 294；原分册 PDF 298",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              294
+            ],
+            "volume": [
+              298
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 26.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 26.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "AUT0005",
+              "name": "人工智能数学基础",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6282",
+              "name": "计算机组成与嵌入式系统",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT6282",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT2101",
+              "name": "控制原理",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "AUT2292",
+              "name": "数据结构与算法分析",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT2292",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT6062",
+              "name": "机器学习",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT6062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0012",
+              "name": "模式识别",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT2252",
+              "name": "最优化理论与方法",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT2252",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT5351",
+              "name": "计算机视觉",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT5351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6231",
+              "name": "智能芯片设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT6231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6252",
+              "name": "自主智能系统",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT6252",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 295；原分册 PDF 299",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              295
+            ],
+            "volume": [
+              299
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 26.5,
+          "electiveMinCredits": 26.5,
+          "totalMinCredits": 26.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "AUT2271",
+              "name": "传感技术",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT2271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT5643",
+              "name": "数字图像处理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5643",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT5664",
+              "name": "数字信号处理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5664",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0017",
+              "name": "多模态大模型",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0016",
+              "name": "脑机接口技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6331",
+              "name": "视觉认知工程",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2281",
+              "name": "生物医学数字信号处理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BIO2291",
+              "name": "生物医学数字信号处理实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 295,
+                "volume": 299
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT0191",
+              "name": "医学图像处理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0015",
+              "name": "医学人工智能理论与技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5631",
+              "name": "医学影像系统原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CLS0643",
+              "name": "诊断学",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CLS0643",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT6301",
+              "name": "电机拖动基础",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT5242",
+              "name": "功率电子技术",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5242",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT5862",
+              "name": "运动控制系统",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5862",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0003",
+              "name": "智能机器人",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5201",
+              "name": "飞行器制导控制基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0014",
+              "name": "集群系统与协同控制",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6161",
+              "name": "文献检索与科技论文写作",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT5211",
+              "name": "复杂性科学基础",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0081",
+              "name": "工程伦理",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT5451",
+              "name": "面向对象的程序设计",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5451",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT0010",
+              "name": "Python语言设计",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5051",
+              "name": "博弈论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5311",
+              "name": "互联网技术及应用",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT0531",
+              "name": "计算方法（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6082",
+              "name": "脑与认知科学导论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6082",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5621",
+              "name": "数据库技术",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5031",
+              "name": "Java程序设计",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT5161",
+              "name": "电子商务",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5251",
+              "name": "管理信息系统",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5771",
+              "name": "Matlab系统仿真与",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5771",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5121",
+              "name": "单片机原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5221",
+              "name": "工程管理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT2061",
+              "name": "工程光学",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT2061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT6311",
+              "name": "工业人工智能技术及应用",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5351",
+              "name": "计算机视觉",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ],
+              "crossListed": true,
+              "primaryModuleId": "core"
+            },
+            {
+              "code": "AUT5501",
+              "name": "人机交互技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5521",
+              "name": "软件工程",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 296,
+                "volume": 300
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "AUT0009",
+              "name": "视觉与自然语言处理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6171",
+              "name": "虚拟现实技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5881",
+              "name": "智能控制",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5881",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5131",
+              "name": "导弹概论",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT5721",
+              "name": "网络安全",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5871",
+              "name": "智能计算（一）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–8；印刷页 295–297；原分册 PDF 299–301",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7,
+              8
+            ],
+            "printed": [
+              295,
+              296,
+              297
+            ],
+            "volume": [
+              299,
+              300,
+              301
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 23.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 23.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ENG3541",
+              "name": "工程训练（三）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "ENG3551",
+              "name": "工程训练（七）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "AUT0006",
+              "name": "嵌入式编程实践",
+              "credits": 0.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT0007",
+              "name": "C嵌入式系统语言课程设计",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EEE0671",
+              "name": "电路测试实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0551",
+              "name": "电子线路设计、测试及实验（一）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "EIC0541",
+              "name": "电子线路设计、测试及实验（二）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT3751",
+              "name": "模式识别与机器学习课程设计",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT3751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "AUT3761",
+              "name": "图像处理与计算机视觉课程设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT3761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "AUT3741",
+              "name": "自主智能系统课程设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT3741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "AUT3521",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 297；原分册 PDF 301",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              297
+            ],
+            "volume": [
+              301
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "requirementType": "elective",
+          "requiredCredits": 0.5,
+          "electiveMinCredits": 0.5,
+          "totalMinCredits": 0.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "AUT0101",
+              "name": "电子技术课程设计",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "AUT3621",
+              "name": "生产实习",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT3621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "AUT0008",
+              "name": "无人系统课程设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "AUT0018",
+              "name": "医学人工智能系统课程设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 297,
+                "volume": 301
+              },
+              "hours": [
+                "3w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 297；原分册 PDF 301",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              297
+            ],
+            "volume": [
+              301
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 0.5,
+          "electiveMinCredits": 0.5,
+          "totalMinCredits": 0.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "AUT0171",
+              "name": "科研认知实践",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 298,
+                "volume": 302
+              },
+              "semesterEnd": 7,
+              "hours": [
+                "18w"
+              ]
+            },
+            {
+              "code": "AUT0111",
+              "name": "人工智能认知实训",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AUT0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 298,
+                "volume": 302
+              },
+              "hours": [
+                "1w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 298；原分册 PDF 302",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              298
+            ],
+            "volume": [
+              302
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 26.5,
+          "options": [
+            "AUT2271",
+            "AUT5643",
+            "AUT5664",
+            "AUT0017",
+            "AUT0016",
+            "AUT6331",
+            "BIO2281",
+            "BIO2291",
+            "AUT0191",
+            "AUT0015",
+            "BIO5631",
+            "CLS0643",
+            "AUT6301",
+            "AUT5242",
+            "AUT5862",
+            "AUT0003",
+            "AUT5201",
+            "AUT0014",
+            "AUT6161",
+            "AUT5211",
+            "AUT0081",
+            "AUT5451",
+            "AUT0010",
+            "AUT5051",
+            "AUT5311",
+            "AUT0531",
+            "AUT6082",
+            "AUT5621",
+            "AUT5031",
+            "AUT5161",
+            "AUT5251",
+            "AUT5771",
+            "AUT5121",
+            "AUT5221",
+            "AUT2061",
+            "AUT6311",
+            "AUT5351",
+            "AUT5501",
+            "AUT5521",
+            "AUT0009",
+            "AUT6171",
+            "AUT5881",
+            "AUT5131",
+            "AUT5721",
+            "AUT5871"
+          ],
+          "optionKeys": [
+            "AUT2271",
+            "AUT5643",
+            "AUT5664",
+            "AUT0017",
+            "AUT0016",
+            "AUT6331",
+            "BIO2281",
+            "BIO2291",
+            "AUT0191",
+            "AUT0015",
+            "BIO5631",
+            "CLS0643",
+            "AUT6301",
+            "AUT5242",
+            "AUT5862",
+            "AUT0003",
+            "AUT5201",
+            "AUT0014",
+            "AUT6161",
+            "AUT5211",
+            "AUT0081",
+            "AUT5451",
+            "AUT0010",
+            "AUT5051",
+            "AUT5311",
+            "AUT0531",
+            "AUT6082",
+            "AUT5621",
+            "AUT5031",
+            "AUT5161",
+            "AUT5251",
+            "AUT5771",
+            "AUT5121",
+            "AUT5221",
+            "AUT2061",
+            "AUT6311",
+            "AUT5351",
+            "AUT5501",
+            "AUT5521",
+            "AUT0009",
+            "AUT6171",
+            "AUT5881",
+            "AUT5131",
+            "AUT5721",
+            "AUT5871"
+          ],
+          "sourcePages": "拆分 PDF 6–8；印刷页 295–297；原分册 PDF 299–301",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7,
+              8
+            ],
+            "printed": [
+              295,
+              296,
+              297
+            ],
+            "volume": [
+              299,
+              300,
+              301
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "minCredits": 0.5,
+          "options": [
+            "AUT0101",
+            "AUT3621",
+            "AUT0008",
+            "AUT0018"
+          ],
+          "optionKeys": [
+            "AUT0101",
+            "AUT3621",
+            "AUT0008",
+            "AUT0018"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 297；原分册 PDF 301",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              297
+            ],
+            "volume": [
+              301
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 0.5,
+          "options": [
+            "AUT0171",
+            "AUT0111"
+          ],
+          "optionKeys": [
+            "AUT0171",
+            "AUT0111"
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 298；原分册 PDF 302",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              298
+            ],
+            "volume": [
+              302
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "工程训练（三）",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "ENG3541",
+          "courseKey": "ENG3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "工程训练（七）",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "ENG3551",
+          "courseKey": "ENG3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "嵌入式编程实践",
+          "credits": 0.5,
+          "semester": 2,
+          "code": "AUT0006",
+          "courseKey": "AUT0006",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "C嵌入式系统语言课程设计",
+          "credits": 1.5,
+          "semester": 2,
+          "code": "AUT0007",
+          "courseKey": "AUT0007",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "物理实验（上）",
+          "credits": 2.0,
+          "semester": 2,
+          "code": "PHY0191",
+          "courseKey": "PHY0191",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "电路测试实验",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "EEE0671",
+          "courseKey": "EEE0671",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "电子线路设计、测试及实验（一）",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "EIC0551",
+          "courseKey": "EIC0551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "物理实验（下）",
+          "credits": 1.5,
+          "semester": 3,
+          "code": "PHY0201",
+          "courseKey": "PHY0201",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "电子线路设计、测试及实验（二）",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "EIC0541",
+          "courseKey": "EIC0541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "模式识别与机器学习课程设计",
+          "credits": 1.5,
+          "semester": 6,
+          "code": "AUT3751",
+          "courseKey": "AUT3751",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "图像处理与计算机视觉课程设计",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "AUT3761",
+          "courseKey": "AUT3761",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "自主智能系统课程设计",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "AUT3741",
+          "courseKey": "AUT3741",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "AUT3521",
+          "courseKey": "AUT3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "电子技术课程设计",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "AUT0101",
+          "courseKey": "AUT0101",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 1.0,
+          "semester": 7,
+          "code": "AUT3621",
+          "courseKey": "AUT3621",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "无人系统课程设计",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "AUT0008",
+          "courseKey": "AUT0008",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        },
+        {
+          "name": "医学人工智能系统课程设计",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "AUT0018",
+          "courseKey": "AUT0018",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 297,
+            "volume": 301
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 293,
+            "volume": 297
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 291,
+              "volume": 295
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 291,
+              "volume": 295
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 291,
+              "volume": 295
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 291,
+              "volume": 295
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 291,
+              "volume": 295
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 291,
+              "volume": 295
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            291,
+            292
+          ],
+          "volume": [
+            295,
+            296
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 100,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

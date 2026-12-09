@@ -1,0 +1,2989 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-X1CDD3-5671-v01",
+      "college": "集成电路学院",
+      "major": "电子信息类",
+      "majorCode": null,
+      "majorCodeStatus": "not_published",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "集成电路启明实验班",
+      "programTitle": "电子信息类（集成电路启明实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士、可计入工学博士、或工学硕士、学期进入学术型博士、学期末进行博士、完成学士、可申请工学学士、相应本科专业的学士、规定的学习年限内因故无法完成博士、中无法通过考核而不能继续作为博士、可申请转为硕士",
+      "degrees": [
+        "工学学士",
+        "可计入工学博士",
+        "或工学硕士",
+        "学期进入学术型博士",
+        "学期末进行博士",
+        "完成学士",
+        "可申请工学学士",
+        "相应本科专业的学士",
+        "规定的学习年限内因故无法完成博士",
+        "中无法通过考核而不能继续作为博士",
+        "可申请转为硕士"
+      ],
+      "degreeLevel": "博士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/集成电路学院/电子信息类/培养方案/集成电路学院_电子信息类（集成电路启明实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–20；印刷页 233–252；原分册 PDF 237–256",
+        "sha256": "126362436e5e6724c7aac45dfc860a820e74e8a8bdd1b61fb3be838aad9c0a27"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 237,
+          "end": 256
+        },
+        "printedPages": {
+          "start": 233,
+          "end": 252
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 20
+        },
+        "sha256": "126362436e5e6724c7aac45dfc860a820e74e8a8bdd1b61fb3be838aad9c0a27",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "printed": [
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252
+          ],
+          "volume": [
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 3,
+          "printed": 235,
+          "volume": 239
+        },
+        "credits": {
+          "local": 3,
+          "printed": 235,
+          "volume": 239
+        },
+        "extracurricular": {
+          "local": 4,
+          "printed": 236,
+          "volume": 240
+        },
+        "planTable": {
+          "local": 6,
+          "printed": 238,
+          "volume": 242
+        },
+        "semesterTable": {
+          "local": 11,
+          "printed": 243,
+          "volume": 247
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 156.5,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 3,
+          "printed": 235,
+          "volume": 239
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 156.5,
+            "practiceCredits": 41.875,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 49.0,
+                "hours": 784.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 21.5,
+                "hours": 344.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 20.0,
+                "hours": 320.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": null
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "选修",
+                "credits": 2.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 156.5,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 238,
+                "volume": 242
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 238；原分册 PDF 242",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              238
+            ],
+            "volume": [
+              242
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 6；印刷页 238；原分册 PDF 242",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              238
+            ],
+            "volume": [
+              242
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 49.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 49.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT0001",
+              "name": "高等数学（A）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "SIC1051",
+              "name": "计算机与程序设计基础",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC1051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0721",
+              "name": "电路理论（五）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0011",
+              "name": "高等数学（A）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0052",
+              "name": "工程数学（一）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0000",
+              "name": "电路测试实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0054",
+              "name": "工程数学（二）",
+              "credits": 5.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "SIC0042",
+              "name": "电子器件与电路实验",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SIC0071",
+              "name": "量子力学（二）",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SIC0029",
+              "name": "集成电路专业基础实验",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 239；原分册 PDF 243",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              239
+            ],
+            "volume": [
+              243
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 21.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 21.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SIC0041",
+              "name": "信号与线性系统",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SIC0050",
+              "name": "固体电子学导论",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SIC0052",
+              "name": "半导体物理与器件",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SIC0911",
+              "name": "电动力学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0911",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SIC0055",
+              "name": "先进集成电路材料与器件",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0057",
+              "name": "超大规模集成电路制造工艺",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0057",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 239,
+                "volume": 243
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0056",
+              "name": "集成电路与系统芯片设计（二）",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0056",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 239–240；原分册 PDF 243–244",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              239,
+              240
+            ],
+            "volume": [
+              243,
+              244
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 20.0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SIC0811",
+              "name": "电磁兼容技术",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0811",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0501",
+              "name": "射频/微波技术基础",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0731",
+              "name": "三维微系统技术基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0025",
+              "name": "芯粒技术与异质集成",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0531",
+              "name": "天线原理与雷达技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0981",
+              "name": "现代材料分析技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0981",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0271",
+              "name": "射频集成电路基础",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0251",
+              "name": "硬件描述语言与数字系统设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0291",
+              "name": "高级模拟集成电路设计",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0211",
+              "name": "嵌入式系统原理与设计",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0321",
+              "name": "数字信号处理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0441",
+              "name": "功率集成电路",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0441",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0461",
+              "name": "量子信息学导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0461",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0261",
+              "name": "类脑计算与器件",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0231",
+              "name": "微电子封装与测试",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0341",
+              "name": "智能计算系统",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0951",
+              "name": "低维材料与器件",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0951",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0431",
+              "name": "化合物半导体器件",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0301",
+              "name": "微纳器件分析技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0891",
+              "name": "工程制图（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0002",
+              "name": "微控制器原理及实践",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SIC0681",
+              "name": "现代化学基础（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 240,
+                "volume": 244
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0059",
+              "name": "人工智能芯片",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0059",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0000",
+              "name": "集成电路可靠性设计与评价",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0381",
+              "name": "通信原理（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0049",
+              "name": "数字逻辑与数字集成电路",
+              "credits": 3.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0049",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SIC0040",
+              "name": "模拟集成电路基础",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SIC0901",
+              "name": "电子材料与器件物理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0901",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SIC0191",
+              "name": "计算机组成原理",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SIC0171",
+              "name": "微电子材料",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "181131038",
+              "name": "高等电磁场与微波技术Ⅰ",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "181131038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "181131039",
+              "name": "II高等电磁场与微波技术",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "181131039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "182131006",
+              "name": "光子学与光电子学",
+              "credits": 3.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "182131006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "182131063",
+              "name": "计算电磁学（光电学院）",
+              "credits": 3.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "182131063",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "190111001",
+              "name": "微波工程（集成学院）",
+              "credits": 2.5,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "190111002",
+              "name": "高等固体物理（集成学院）",
+              "credits": 2.5,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "190111004",
+              "name": "半导体器件物理（二）（集成学院）",
+              "credits": 2.5,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "190111022",
+              "name": "集成电路与系统芯片设计",
+              "credits": 2.5,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "190131001",
+              "name": "计算电磁学（集成学院）",
+              "credits": 3.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "190111005",
+              "name": "先进集成电路材料与器件（集成学院）",
+              "credits": 2.5,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "190131003",
+              "name": "超大规模集成电路制造工艺（集成学院）",
+              "credits": 2.5,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "190231006",
+              "name": "先进半导体存储器技术前沿（校企共建课程）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190231006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190231007",
+              "name": "宽禁带半导体材料与器件（学科交叉课程）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190231007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190231004",
+              "name": "医工交叉研究前沿进展（集成学院）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190231004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190231009",
+              "name": "后摩尔集成电路前沿进展（学科交叉课程）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190231009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190111007",
+              "name": "光电融合芯片与系统（集成学院）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190111010",
+              "name": "集成传感器",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190111011",
+              "name": "纳电子物理与器件",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 241,
+                "volume": 245
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190111017",
+              "name": "自旋电子学基础及其应用",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190111020",
+              "name": "III-V集成电路制造工艺（校企共建课程）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190111020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190131002",
+              "name": "混合信号集成电路设计",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190131004",
+              "name": "CMOS射频集成电路",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190131009",
+              "name": "SOC数字集成系统设计",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190131007",
+              "name": "先进信息存储材料与器件（校企共建课程）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "190131010",
+              "name": "集成电路测试技术与实践（校企共建课程）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "190131010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–10；印刷页 240–242；原分册 PDF 244–246",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9,
+              10
+            ],
+            "printed": [
+              240,
+              241,
+              242
+            ],
+            "volume": [
+              244,
+              245,
+              246
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SIC0552",
+              "name": "专业认知实验",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "SIC0053",
+              "name": "实验室轮转",
+              "credits": 8.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0053",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "semesterEnd": 5,
+              "hours": [
+                "8w"
+              ]
+            },
+            {
+              "code": "SIC0054",
+              "name": "创新实践与企业实践",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "8w"
+              ]
+            },
+            {
+              "code": "SIC0018",
+              "name": "微电子工艺创新实践",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SIC0068",
+              "name": "毕业设计（论文）",
+              "credits": 10.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SIC0068",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "18w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 242；原分册 PDF 246",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              242
+            ],
+            "volume": [
+              246
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "requirementType": "elective",
+          "requiredCredits": 2.0,
+          "electiveMinCredits": 2.0,
+          "totalMinCredits": 2.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SIC0008",
+              "name": "软件课程设计",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SIC0022",
+              "name": "微电子器件建模创新实践",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SIC0023",
+              "name": "集成电路设计创新实践",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SIC0007",
+              "name": "微波器件与微波电路设计课程设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SIC0033",
+              "name": "嵌入式系统创新实践",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "2w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 242；原分册 PDF 246",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              242
+            ],
+            "volume": [
+              246
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SIC0058",
+              "name": "人工智能基础算法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0058",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0241",
+              "name": "处理器体系结构",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SIC0361",
+              "name": "信息存储技术基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0741",
+              "name": "电子封装与表面组装技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SIC0411",
+              "name": "光电子器件导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SIC0411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 242,
+                "volume": 246
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 242；原分册 PDF 246",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              242
+            ],
+            "volume": [
+              246
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 20.0,
+          "options": [
+            "SIC0811",
+            "SIC0501",
+            "SIC0731",
+            "SIC0025",
+            "SIC0531",
+            "SIC0981",
+            "SIC0271",
+            "SIC0251",
+            "SIC0291",
+            "SIC0211",
+            "SIC0321",
+            "SIC0441",
+            "SIC0461",
+            "SIC0261",
+            "SIC0231",
+            "SIC0341",
+            "SIC0951",
+            "SIC0431",
+            "SIC0301",
+            "MESE0891",
+            "SIC0002",
+            "SIC0681",
+            "SIC0059",
+            "SIC0000",
+            "SIC0381",
+            "SIC0049",
+            "SIC0040",
+            "SIC0901",
+            "SIC0191",
+            "SIC0171",
+            "181131038",
+            "181131039",
+            "182131006",
+            "182131063",
+            "190111001",
+            "190111002",
+            "190111004",
+            "190111022",
+            "190131001",
+            "190111005",
+            "190131003",
+            "190231006",
+            "190231007",
+            "190231004",
+            "190231009",
+            "190111007",
+            "190111010",
+            "190111011",
+            "190111017",
+            "190111020",
+            "190131002",
+            "190131004",
+            "190131009",
+            "190131007",
+            "190131010"
+          ],
+          "optionKeys": [
+            "SIC0811",
+            "SIC0501",
+            "SIC0731",
+            "SIC0025",
+            "SIC0531",
+            "SIC0981",
+            "SIC0271",
+            "SIC0251",
+            "SIC0291",
+            "SIC0211",
+            "SIC0321",
+            "SIC0441",
+            "SIC0461",
+            "SIC0261",
+            "SIC0231",
+            "SIC0341",
+            "SIC0951",
+            "SIC0431",
+            "SIC0301",
+            "MESE0891",
+            "SIC0002",
+            "SIC0681",
+            "SIC0059",
+            "SIC0000",
+            "SIC0381",
+            "SIC0049",
+            "SIC0040",
+            "SIC0901",
+            "SIC0191",
+            "SIC0171",
+            "181131038",
+            "181131039",
+            "182131006",
+            "182131063",
+            "190111001",
+            "190111002",
+            "190111004",
+            "190111022",
+            "190131001",
+            "190111005",
+            "190131003",
+            "190231006",
+            "190231007",
+            "190231004",
+            "190231009",
+            "190111007",
+            "190111010",
+            "190111011",
+            "190111017",
+            "190111020",
+            "190131002",
+            "190131004",
+            "190131009",
+            "190131007",
+            "190131010"
+          ],
+          "sourcePages": "拆分 PDF 8–10；印刷页 240–242；原分册 PDF 244–246",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9,
+              10
+            ],
+            "printed": [
+              240,
+              241,
+              242
+            ],
+            "volume": [
+              244,
+              245,
+              246
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "minCredits": 2.0,
+          "options": [
+            "SIC0008",
+            "SIC0022",
+            "SIC0023",
+            "SIC0007",
+            "SIC0033"
+          ],
+          "optionKeys": [
+            "SIC0008",
+            "SIC0022",
+            "SIC0023",
+            "SIC0007",
+            "SIC0033"
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 242；原分册 PDF 246",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              242
+            ],
+            "volume": [
+              246
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "SIC0058",
+            "SIC0241",
+            "SIC0361",
+            "SIC0741",
+            "SIC0411"
+          ],
+          "optionKeys": [
+            "SIC0058",
+            "SIC0241",
+            "SIC0361",
+            "SIC0741",
+            "SIC0411"
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 242；原分册 PDF 246",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              242
+            ],
+            "volume": [
+              246
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "专业认知实验",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "SIC0552",
+          "courseKey": "SIC0552",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "实验室轮转",
+          "credits": 8.0,
+          "semester": 2,
+          "code": "SIC0053",
+          "courseKey": "SIC0053",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "创新实践与企业实践",
+          "credits": 4.0,
+          "semester": 6,
+          "code": "SIC0054",
+          "courseKey": "SIC0054",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "微电子工艺创新实践",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "SIC0018",
+          "courseKey": "SIC0018",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 10.0,
+          "semester": 7,
+          "code": "SIC0068",
+          "courseKey": "SIC0068",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "软件课程设计",
+          "credits": 2.0,
+          "semester": 2,
+          "code": "SIC0008",
+          "courseKey": "SIC0008",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "微电子器件建模创新实践",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "SIC0022",
+          "courseKey": "SIC0022",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "集成电路设计创新实践",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "SIC0023",
+          "courseKey": "SIC0023",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "微波器件与微波电路设计课程设计",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "SIC0007",
+          "courseKey": "SIC0007",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        },
+        {
+          "name": "嵌入式系统创新实践",
+          "credits": 2.0,
+          "semester": 7,
+          "code": "SIC0033",
+          "courseKey": "SIC0033",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 242,
+            "volume": 246
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 238,
+            "volume": 242
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动                 社会实践活动              提交社会调查报告，通过答辩者                            2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实践活动",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "社会实践活动                 社会实践活动        积极分子者，集体被校团委或团省委评为                              2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "英语及计算机考试             全国大学英语六级考试                       获六级证书者                           2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "英语及计算机考试             全国计算机等级考试                       获二级以上证书者                          2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机软件资格、水平考试                        获程序员证书者                          2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机软件资格、水平考试                       获高级程序员证书                          3",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机软件资格、水平考试                       获系统分析员证书                          4",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "竞赛                  校级                          获一等奖者                           3",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "竞赛                  校级                          获二等奖者                           2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "竞赛                  校级                          获三等奖者                           1",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "竞赛                  省级                          获一等奖者                           4",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "·236·",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 236,
+              "volume": 240
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "竞赛                省级                    获二等奖者               3",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "竞赛                省级                    获三等奖者               2",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "竞赛                全国                    获一等奖者               6",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "竞赛                全国                    获二等奖者               4",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "竞赛                全国                    获三等奖者               3",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "在全国性及国际期刊",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "论文                                       每篇论文              2-3",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "或会议发表论文",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          },
+          {
+            "text": "创新实践       大学生创新创业计划项目        完成院级及以上大创项目并结题                2",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 237,
+              "volume": 241
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 4–5",
+        "sourcePageRefs": {
+          "local": [
+            4,
+            5
+          ],
+          "printed": [
+            236,
+            237
+          ],
+          "volume": [
+            240,
+            241
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 77,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": [
+          {
+            "code": "module_semester_missing",
+            "message": "模块 专业选修 有 25 门课未给出学期（181131038、181131039、182131006、182131063、190111001、190111002、190111004、190111022…）；原表该选修/表格未列学期，已按 null 保留。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 8,
+              "printed": 240,
+              "volume": 244
+            }
+          },
+          {
+            "code": "major_code_missing",
+            "message": "专业目录中未匹配到官方专业代码；majorCode 置空。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 1,
+              "printed": 233,
+              "volume": 237
+            }
+          }
+        ]
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

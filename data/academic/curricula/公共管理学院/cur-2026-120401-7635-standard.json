@@ -1,0 +1,1759 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-120401-7635-standard",
+      "college": "公共管理学院",
+      "major": "公共事业管理",
+      "majorCode": "120401",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "公共事业管理",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "管理学学士",
+      "degrees": [
+        "管理学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/公共管理学院/公共事业管理/培养方案/公共管理学院_公共事业管理_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–13；印刷页 117–129；原分册 PDF 121–133",
+        "sha256": "1f69ce850acc27b6960d636666927b921498a9c6c832c1b96ee1adf863032426"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 121,
+          "end": 133
+        },
+        "printedPages": {
+          "start": 117,
+          "end": 129
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 13
+        },
+        "sha256": "1f69ce850acc27b6960d636666927b921498a9c6c832c1b96ee1adf863032426",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "printed": [
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129
+          ],
+          "volume": [
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 3,
+          "printed": 119,
+          "volume": 123
+        },
+        "credits": {
+          "local": 3,
+          "printed": 119,
+          "volume": 123
+        },
+        "extracurricular": {
+          "local": 3,
+          "printed": 119,
+          "volume": 123
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 121,
+          "volume": 125
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 124,
+          "volume": 128
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 146.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 3,
+          "printed": 119,
+          "volume": 123
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 146.0,
+            "practiceCredits": 30.375,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 49.0,
+                "hours": 784.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 22.0,
+                "hours": 352.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 20.0,
+                "hours": 640.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 146.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 121,
+                "volume": 125
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 121；原分册 PDF 125",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              121
+            ],
+            "volume": [
+              125
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 121；原分册 PDF 125",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              121
+            ],
+            "volume": [
+              125
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 49.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 49.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PUBA0551",
+              "name": "公共管理学",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0036",
+              "name": "数据库技术及应用",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0041",
+              "name": "微积分（C）",
+              "credits": 5.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "PUBA0601",
+              "name": "行政法学",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0001",
+              "name": "学科导论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PUBA0511",
+              "name": "政治学原理",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0044",
+              "name": "AI赋能公文写作与管理文秘",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0044",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0000",
+              "name": "公共管理研究方法概论",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0561",
+              "name": "管理学",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SOC0572",
+              "name": "社会学概论",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOC0572",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0591",
+              "name": "微观经济学",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PUBA0005",
+              "name": "质性研究方法",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0701",
+              "name": "管理定量研究方法",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PUBA0571",
+              "name": "宏观经济学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PUBA0031",
+              "name": "计算社会科学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI0731",
+              "name": "公共伦理学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 122；原分册 PDF 126",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              122
+            ],
+            "volume": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 22.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 22.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PUBA0521",
+              "name": "城市管理学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0041",
+              "name": "社会组织管理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0081",
+              "name": "公共事业管理概论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0039",
+              "name": "政务大数据与公共政策分析",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0611",
+              "name": "组织行为学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0040",
+              "name": "电子政务（数字政府）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA2171",
+              "name": "公共部门人力资源管理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA2171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0731",
+              "name": "公共经济学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 122,
+                "volume": 126
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PUBA2081",
+              "name": "决策理论与方法",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA2081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 122–123；原分册 PDF 126–127",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              122,
+              123
+            ],
+            "volume": [
+              126,
+              127
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 20.0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PUBA5061",
+              "name": "会计与财务管理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0021",
+              "name": "GIS与城市大数据",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5011",
+              "name": "房地产管理",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA2211",
+              "name": "管理信息系统",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA2211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA5071",
+              "name": "领导学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5111",
+              "name": "政府绩效管理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0007",
+              "name": "数据治理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0037",
+              "name": "数智风险治理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5092",
+              "name": "土地资源管理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5092",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PUBA0014",
+              "name": "政府规制",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0026",
+              "name": "智慧应急管理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5021",
+              "name": "公共部门战略管理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5031",
+              "name": "公共关系学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5042",
+              "name": "公务员制度与公务员选拔",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA2051",
+              "name": "社会保障学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA2051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA5161",
+              "name": "社会政策",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PUBA5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 123；原分册 PDF 127",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              123
+            ],
+            "volume": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PUBA0016",
+              "name": "科学研究训练与社会调查",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PUBA0042",
+              "name": "新生研讨课",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0045",
+              "name": "科研认知实践",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0045",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 123,
+                "volume": 127
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUBA0019",
+              "name": "生产实习（社会实践）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 124,
+                "volume": 128
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PUBA3511",
+              "name": "毕业论文",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUBA3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 124,
+                "volume": 128
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 123–124；原分册 PDF 127–128",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              123,
+              124
+            ],
+            "volume": [
+              127,
+              128
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 20.0,
+          "options": [
+            "PUBA5061",
+            "PUBA0021",
+            "PUBA5011",
+            "PUBA2211",
+            "PUBA5071",
+            "PUBA5111",
+            "PUBA0007",
+            "PUBA0037",
+            "PUBA5092",
+            "PUBA0014",
+            "PUBA0026",
+            "PUBA5021",
+            "PUBA5031",
+            "PUBA5042",
+            "PUBA2051",
+            "PUBA5161"
+          ],
+          "optionKeys": [
+            "PUBA5061",
+            "PUBA0021",
+            "PUBA5011",
+            "PUBA2211",
+            "PUBA5071",
+            "PUBA5111",
+            "PUBA0007",
+            "PUBA0037",
+            "PUBA5092",
+            "PUBA0014",
+            "PUBA0026",
+            "PUBA5021",
+            "PUBA5031",
+            "PUBA5042",
+            "PUBA2051",
+            "PUBA5161"
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 123；原分册 PDF 127",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              123
+            ],
+            "volume": [
+              127
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "科学研究训练与社会调查",
+          "credits": 6.0,
+          "semester": 2,
+          "code": "PUBA0016",
+          "courseKey": "PUBA0016",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 123,
+            "volume": 127
+          }
+        },
+        {
+          "name": "新生研讨课",
+          "credits": 2.0,
+          "semester": 2,
+          "code": "PUBA0042",
+          "courseKey": "PUBA0042",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 123,
+            "volume": 127
+          }
+        },
+        {
+          "name": "科研认知实践",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "PUBA0045",
+          "courseKey": "PUBA0045",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 123,
+            "volume": 127
+          }
+        },
+        {
+          "name": "生产实习（社会实践）",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "PUBA0019",
+          "courseKey": "PUBA0019",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 124,
+            "volume": 128
+          }
+        },
+        {
+          "name": "毕业论文",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "PUBA3511",
+          "courseKey": "PUBA3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 124,
+            "volume": 128
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 121,
+            "volume": 125
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 2.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "参加 各类 竞赛 或大创项目    至少参加一次各类竞赛或大创项目",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "text": "社会实践活动                                                                            2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          },
+          {
+            "text": "或专业教师的科研课题        或专业教师的科研课题",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 119,
+              "volume": 123
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 3",
+        "sourcePageRefs": {
+          "local": [
+            3
+          ],
+          "printed": [
+            119
+          ],
+          "volume": [
+            123
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 2.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 61,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 1
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": [
+          {
+            "code": "semester_plan_extra",
+            "message": "学期计划中有 1 个课程代码未出现在模块课程表；可能是未列出的选修/研究生课程。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 8,
+              "printed": 124,
+              "volume": 128
+            }
+          }
+        ]
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

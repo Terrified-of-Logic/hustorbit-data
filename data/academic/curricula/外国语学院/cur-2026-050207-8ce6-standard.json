@@ -1,0 +1,2280 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-050207-8ce6-standard",
+      "college": "外国语学院",
+      "major": "日语",
+      "majorCode": "050207",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "日语",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "文学学士",
+      "degrees": [
+        "文学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/外国语学院/日语/培养方案/外国语学院_日语_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–14；印刷页 453–466；原分册 PDF 457–470",
+        "sha256": "c0fb2e96e35f599844e772861389781cc9d555a49d6bd28804acfa33c3a949d5"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 457,
+          "end": 470
+        },
+        "printedPages": {
+          "start": 453,
+          "end": 466
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 14
+        },
+        "sha256": "c0fb2e96e35f599844e772861389781cc9d555a49d6bd28804acfa33c3a949d5",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "printed": [
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466
+          ],
+          "volume": [
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 454,
+          "volume": 458
+        },
+        "credits": {
+          "local": 2,
+          "printed": 454,
+          "volume": 458
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 454,
+          "volume": 458
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 456,
+          "volume": 460
+        },
+        "semesterTable": {
+          "local": 7,
+          "printed": 459,
+          "volume": 463
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 150.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 454,
+          "volume": 458
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 150.0,
+            "practiceCredits": 27.125,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 33.0,
+                "hours": 528.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 26.0,
+                "hours": 416.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 30.0,
+                "hours": 480.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 16.0,
+                "hours": null
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 6.0,
+                "hours": 96.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 150.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 456,
+                "volume": 460
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4；印刷页 456；原分册 PDF 460",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              456
+            ],
+            "volume": [
+              460
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 456；原分册 PDF 460",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              456
+            ],
+            "volume": [
+              460
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 33.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 33.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFL0073",
+              "name": "基础日语（一）",
+              "credits": 7.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "112"
+              ]
+            },
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL0112",
+              "name": "基础日语（二）",
+              "credits": 7.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0112",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "112"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0113",
+              "name": "基础日语（三）",
+              "credits": 6.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0113",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SFL0114",
+              "name": "基础日语（四）",
+              "credits": 6.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0114",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "96"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 457；原分册 PDF 461",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              457
+            ],
+            "volume": [
+              461
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 26.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 26.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFL5751",
+              "name": "中日文化交流史",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL5751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0115",
+              "name": "人工智能辅助外语写作（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0115",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0119",
+              "name": "高级日语（一）",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0119",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL0116",
+              "name": "汉日翻译",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0116",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0123",
+              "name": "数字工具与外国文学研究",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0123",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0117",
+              "name": "语言学与计算技术",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0117",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0120",
+              "name": "高级日语（二）",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0120",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL0118",
+              "name": "演讲与辩论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0118",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0122",
+              "name": "高级日语（三）",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL5371",
+              "name": "跨文化交际",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL5371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 457；原分册 PDF 461",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              457
+            ],
+            "volume": [
+              461
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 30.0,
+          "electiveMinCredits": 30.0,
+          "totalMinCredits": 30.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFL5421",
+              "name": "日本国情",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL5461",
+              "name": "日本史",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5461",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 457,
+                "volume": 461
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0100",
+              "name": "大国外交",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0100",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL5431",
+              "name": "日本近现代文学作品赏析",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL2181",
+              "name": "日本文化论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL2181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL5771",
+              "name": "日语语言与文化",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5771",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL3441",
+              "name": "中国经典与国际传播",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL3441",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL5621",
+              "name": "中国文化翻译",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL5481",
+              "name": "日本文化专题研究",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5481",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL5491",
+              "name": "日本文学专题研究",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5491",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0075",
+              "name": "日语听力（一）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0075",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL5761",
+              "name": "日语语音与表现",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0127",
+              "name": "日语听力（二）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0127",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL0128",
+              "name": "日语听力（三）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0128",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL0130",
+              "name": "综合日语（一）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0130",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0129",
+              "name": "日语听力（四）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0129",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0132",
+              "name": "综合日语（二）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0132",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0133",
+              "name": "高级听说（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0133",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL4051",
+              "name": "日本企业文化与商务交际",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL4051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0024",
+              "name": "日文报刊选读",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL0134",
+              "name": "高级听说（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0134",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0025",
+              "name": "日语学术写作与研究方法",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFL5501",
+              "name": "日本语言专题研究",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 457–458；原分册 PDF 461–462",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              457,
+              458
+            ],
+            "volume": [
+              461,
+              462
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 16.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 16.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFL0074",
+              "name": "日语会话训练（一）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0074",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0138",
+              "name": "日语会话训练（二）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0138",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0139",
+              "name": "日语会话训练（三）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0139",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0140",
+              "name": "日语会话训练（四）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0140",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL3581",
+              "name": "专业实习",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL3581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "SFL3521",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 458–459；原分册 PDF 462–463",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              458,
+              459
+            ],
+            "volume": [
+              462,
+              463
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFL0145",
+              "name": "智创工坊",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0145",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0124",
+              "name": "日语会话（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0124",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 458,
+                "volume": 462
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0125",
+              "name": "日语会话（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0125",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0126",
+              "name": "日语会话（三）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0126",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 458–459；原分册 PDF 462–463",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              458,
+              459
+            ],
+            "volume": [
+              462,
+              463
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 6.0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFL5471",
+              "name": "日本网络资源检索与利用",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL5442",
+              "name": "日本经济",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5442",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFL0023",
+              "name": "AI日本美学与现代设计工作坊",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL5511",
+              "name": "日本政治与外交",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL5511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0135",
+              "name": "人工智能辅助外语写作（二）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0135",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0142",
+              "name": "多模态大数据辅助汉日口译（一）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0142",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0136",
+              "name": "计算机辅助外语翻译",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0136",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0137",
+              "name": "多模态大数据辅助汉日口译（二）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0137",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0109",
+              "name": "数字人文导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFL0109",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 459,
+                "volume": 463
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 459；原分册 PDF 463",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              459
+            ],
+            "volume": [
+              463
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 30.0,
+          "options": [
+            "SFL5421",
+            "SFL5461",
+            "SFL0100",
+            "SFL5431",
+            "SFL2181",
+            "SFL5771",
+            "SFL3441",
+            "SFL5621",
+            "SFL5481",
+            "SFL5491",
+            "SFL0075",
+            "SFL5761",
+            "SFL0127",
+            "SFL0128",
+            "SFL0130",
+            "SFL0129",
+            "SFL0132",
+            "SFL0133",
+            "SFL4051",
+            "SFL0024",
+            "SFL0134",
+            "SFL0025",
+            "SFL5501"
+          ],
+          "optionKeys": [
+            "SFL5421",
+            "SFL5461",
+            "SFL0100",
+            "SFL5431",
+            "SFL2181",
+            "SFL5771",
+            "SFL3441",
+            "SFL5621",
+            "SFL5481",
+            "SFL5491",
+            "SFL0075",
+            "SFL5761",
+            "SFL0127",
+            "SFL0128",
+            "SFL0130",
+            "SFL0129",
+            "SFL0132",
+            "SFL0133",
+            "SFL4051",
+            "SFL0024",
+            "SFL0134",
+            "SFL0025",
+            "SFL5501"
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 457–458；原分册 PDF 461–462",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              457,
+              458
+            ],
+            "volume": [
+              461,
+              462
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "minCredits": 4.0,
+          "options": [
+            "SFL0145",
+            "SFL0124",
+            "SFL0125",
+            "SFL0126"
+          ],
+          "optionKeys": [
+            "SFL0145",
+            "SFL0124",
+            "SFL0125",
+            "SFL0126"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 458–459；原分册 PDF 462–463",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              458,
+              459
+            ],
+            "volume": [
+              462,
+              463
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 6.0,
+          "options": [
+            "SFL5471",
+            "SFL5442",
+            "SFL0023",
+            "SFL5511",
+            "SFL0135",
+            "SFL0142",
+            "SFL0136",
+            "SFL0137",
+            "SFL0109"
+          ],
+          "optionKeys": [
+            "SFL5471",
+            "SFL5442",
+            "SFL0023",
+            "SFL5511",
+            "SFL0135",
+            "SFL0142",
+            "SFL0136",
+            "SFL0137",
+            "SFL0109"
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 459；原分册 PDF 463",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              459
+            ],
+            "volume": [
+              463
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "日语会话训练（一）",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "SFL0074",
+          "courseKey": "SFL0074",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 458,
+            "volume": 462
+          }
+        },
+        {
+          "name": "日语会话训练（二）",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "SFL0138",
+          "courseKey": "SFL0138",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 458,
+            "volume": 462
+          }
+        },
+        {
+          "name": "日语会话训练（三）",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "SFL0139",
+          "courseKey": "SFL0139",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 458,
+            "volume": 462
+          }
+        },
+        {
+          "name": "日语会话训练（四）",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "SFL0140",
+          "courseKey": "SFL0140",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 459,
+            "volume": 463
+          }
+        },
+        {
+          "name": "专业实习",
+          "credits": 2.0,
+          "semester": 7,
+          "code": "SFL3581",
+          "courseKey": "SFL3581",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 459,
+            "volume": 463
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "SFL3521",
+          "courseKey": "SFL3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 459,
+            "volume": 463
+          }
+        },
+        {
+          "name": "智创工坊",
+          "credits": 2.0,
+          "semester": 1,
+          "code": "SFL0145",
+          "courseKey": "SFL0145",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 458,
+            "volume": 462
+          }
+        },
+        {
+          "name": "日语会话（一）",
+          "credits": 3.0,
+          "semester": 2,
+          "code": "SFL0124",
+          "courseKey": "SFL0124",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 458,
+            "volume": 462
+          }
+        },
+        {
+          "name": "日语会话（二）",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "SFL0125",
+          "courseKey": "SFL0125",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 459,
+            "volume": 463
+          }
+        },
+        {
+          "name": "日语会话（三）",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "SFL0126",
+          "courseKey": "SFL0126",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 459,
+            "volume": 463
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 456,
+            "volume": 460
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "英语及计算机考试           全国大学英语六级考试                  获六级证书者获 2 学分                      2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "text": "英语及计算机考试               日语 N1 考试               获得 N1 证书者获 2 学分                    2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "text": "英语及计算机考试                托福考试                   达 90 分以上者获 2 学分                   2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "text": "英语及计算机考试                雅思考试                  达 6.5 分以上者获 2 学分                   2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "text": "·454·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 454,
+              "volume": 458
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "英语及计算机考试                GRE 考试           达 280 分以上者获 2 学分             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "英语及计算机考试               CATTI 口笔译            获证书者 2 学分                 2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机等级考试             获二级以上证书者获 2 学分                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "英语及计算机考试       全国计算机软件资格、水平考试            获程序员证书者获 2 学分                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "英语及计算机考试       全国计算机软件资格、水平考试           获高级程序员证书者获 3 学分               3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "英语及计算机考试       全国计算机软件资格、水平考试           获系统分析员证书者获 4 学分               4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "竞赛                  省级              获一等奖者获 2 学分                 2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "竞赛                  省级              获二等奖者获 1 学分                 1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "竞赛                  省级             获三等奖者获 0.5 学分                0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "竞赛                 国家级              获一等奖者获 4 学分                 4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "竞赛                 国家级              获二等奖者获 3 学分                 3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "竞赛                 国家级              获三等奖者获 2 学分                 2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "论文      在全国性刊物发表论文（须有刊号）                   每篇 2 学分              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "社会实践活动                   参加                       参加                 2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          },
+          {
+            "text": "创新实践         大学生创新创业训练                     主持或者参与                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 455,
+              "volume": 459
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            454,
+            455
+          ],
+          "volume": [
+            458,
+            459
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 70,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

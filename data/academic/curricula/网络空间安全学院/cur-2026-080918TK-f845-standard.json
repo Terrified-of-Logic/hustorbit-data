@@ -1,0 +1,3011 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080918TK-f845-standard",
+      "college": "网络空间安全学院",
+      "major": "密码科学与技术",
+      "majorCode": "080918TK",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "密码科学与技术",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/网络空间安全学院/密码科学与技术/培养方案/网络空间安全学院_密码科学与技术_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–17；印刷页 503–519；原分册 PDF 507–523",
+        "sha256": "e5c1eb76f85708ad18cab232d1bb1ccbf31a18f4c11e2d92cc782ba0844d512f"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 507,
+          "end": 523
+        },
+        "printedPages": {
+          "start": 503,
+          "end": 519
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 17
+        },
+        "sha256": "e5c1eb76f85708ad18cab232d1bb1ccbf31a18f4c11e2d92cc782ba0844d512f",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "printed": [
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519
+          ],
+          "volume": [
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 504,
+          "volume": 508
+        },
+        "credits": {
+          "local": 2,
+          "printed": 504,
+          "volume": 508
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 504,
+          "volume": 508
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 507,
+          "volume": 511
+        },
+        "semesterTable": {
+          "local": 10,
+          "printed": 512,
+          "volume": 516
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 155.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 504,
+          "volume": 508
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 155.0,
+            "practiceCredits": 41.625,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 49.0,
+                "hours": 848.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 19.5,
+                "hours": 328.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 24.5,
+                "hours": 296.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 27.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 155.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 508；原分册 PDF 512",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              508
+            ],
+            "volume": [
+              512
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 507；原分册 PDF 511",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              507
+            ],
+            "volume": [
+              511
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 49.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 49.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SCS0051",
+              "name": "C语言程序设计",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0061",
+              "name": "C语言程序设计实验",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SCS0271",
+              "name": "计算机基础",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0021",
+              "name": "网安中国",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SCS0047",
+              "name": "离散数学（一）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0047",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0066",
+              "name": "数据结构",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0066",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SCS0067",
+              "name": "数据结构实验",
+              "credits": 0.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0067",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 508,
+                "volume": 512
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS0068",
+              "name": "计算机通信与网络",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0068",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS0069",
+              "name": "计算机通信与网络实验",
+              "credits": 0.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0069",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0048",
+              "name": "离散数学（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS2012",
+              "name": "数字电路与逻辑设计",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS2012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS2021",
+              "name": "数字电路与逻辑设计实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0211",
+              "name": "信息安全数学基础",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0050",
+              "name": "编译原理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0321",
+              "name": "编译原理实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0102",
+              "name": "算法设计与分析",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0341",
+              "name": "算法设计与分析实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 508–509；原分册 PDF 512–513",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              508,
+              509
+            ],
+            "volume": [
+              512,
+              513
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 19.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 19.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SCS0000",
+              "name": "汇编语言与逆向技术基础",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0002",
+              "name": "汇编语言与逆向技术基础实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS2111",
+              "name": "密码学概论",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS2111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS2032",
+              "name": "计算机组成原理",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS2032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS2041",
+              "name": "计算机组成原理实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0121",
+              "name": "密码学原理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0072",
+              "name": "操作系统原理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS0073",
+              "name": "操作系统原理实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS2101",
+              "name": "计算机网络安全",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0003",
+              "name": "计算机网络安全实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0431",
+              "name": "密码硬件工程基础",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0058",
+              "name": "密码系统设计与测评",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0058",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 509,
+                "volume": 513
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 509；原分册 PDF 513",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              509
+            ],
+            "volume": [
+              513
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 24.5,
+          "electiveMinCredits": 24.5,
+          "totalMinCredits": 24.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SCS0007",
+              "name": "软件工程与项目管理",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0078",
+              "name": "数据库系统原理",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0078",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SCS0281",
+              "name": "高级密码学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS5111",
+              "name": "密码协议基础",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0054",
+              "name": "区块链技术及应用",
+              "credits": 1.25,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0056",
+              "name": "多媒体数据安全",
+              "credits": 1.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0056",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0055",
+              "name": "可信计算与密码应用",
+              "credits": 1.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0035",
+              "name": "密码分析学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0049",
+              "name": "物联网隐私保护与密码应用",
+              "credits": 1.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0049",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS5021",
+              "name": "认证与访问控制",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0006",
+              "name": "Python语言程序设计",
+              "credits": 0.75,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0016",
+              "name": "机器人与安全",
+              "credits": 0.75,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS5071",
+              "name": "计算方法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0381",
+              "name": "数字电路工程实践",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0014",
+              "name": "工业网络安全综合实践",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0019",
+              "name": "密码工程实践",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0009",
+              "name": "逆向技术与漏洞挖掘工程实践",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0015",
+              "name": "软件安全开发综合实践",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0064",
+              "name": "数据与内容安全",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0064",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SCS0010",
+              "name": "数字取证",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS5171",
+              "name": "通信编码安全理论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0013",
+              "name": "网络安全与社会工程",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0075",
+              "name": "无线网络安全",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0075",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0079",
+              "name": "物联网安全攻防技术",
+              "credits": 1.25,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0079",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "28"
+              ]
+            },
+            {
+              "code": "SCS0017",
+              "name": "系统安全基础实践",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS5161",
+              "name": "移动通信原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0071",
+              "name": "移动应用安全",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0171",
+              "name": "云计算安全",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0008",
+              "name": "Web安全技术",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS5031",
+              "name": "程序分析与安全",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0251",
+              "name": "多天线通信理论与技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 510,
+                "volume": 514
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0001",
+              "name": "多载波通信技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0020",
+              "name": "鸿蒙终端安全",
+              "credits": 1.75,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0241",
+              "name": "机器学习",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0057",
+              "name": "人工智能安全",
+              "credits": 0.75,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0057",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SCS0060",
+              "name": "网络空间安全测绘",
+              "credits": 1.75,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0060",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS5091",
+              "name": "芯片安全与测试技术导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS5091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 510–511；原分册 PDF 514–515",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              510,
+              511
+            ],
+            "volume": [
+              514,
+              515
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 27.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 27.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SCS0022",
+              "name": "网络空间安全综合实践（I）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ENG3551",
+              "name": "工程训练（七）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SCS0026",
+              "name": "程序设计综合课程设计",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0023",
+              "name": "网络空间安全综合实践（II）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0027",
+              "name": "计算机网络与安全工程实践",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0036",
+              "name": "密码软件综合实践",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS0037",
+              "name": "密码硬件综合实践",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS0028",
+              "name": "操作系统课程设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0038",
+              "name": "密码系统综合实践",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SCS0076",
+              "name": "生产实习",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0076",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "SCS0030",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SCS0030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 511；原分册 PDF 515",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              511
+            ],
+            "volume": [
+              515
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 0.0,
+          "electiveMinCredits": 0.0,
+          "totalMinCredits": 0.0,
+          "creditSource": "options_only",
+          "courses": [
+            {
+              "code": "SCS0181",
+              "name": "ACM算法实践",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 511,
+                "volume": 515
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0080",
+              "name": "开源软件通识",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0080",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 512,
+                "volume": 516
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SCS0161",
+              "name": "CTF攻防实践",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 512,
+                "volume": 516
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SCS0044",
+              "name": "网络空间安全综合实践（V）",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SCS0044",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 512,
+                "volume": 516
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9–10；印刷页 511–512；原分册 PDF 515–516",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10
+            ],
+            "printed": [
+              511,
+              512
+            ],
+            "volume": [
+              515,
+              516
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 24.5,
+          "options": [
+            "SCS0007",
+            "SCS0078",
+            "SCS0281",
+            "SCS5111",
+            "SCS0054",
+            "SCS0056",
+            "SCS0055",
+            "SCS0035",
+            "SCS0049",
+            "SCS5021",
+            "SCS0006",
+            "SCS0016",
+            "SCS5071",
+            "SCS0381",
+            "SCS0014",
+            "SCS0019",
+            "SCS0009",
+            "SCS0015",
+            "SCS0064",
+            "SCS0010",
+            "SCS5171",
+            "SCS0013",
+            "SCS0075",
+            "SCS0079",
+            "SCS0017",
+            "SCS5161",
+            "SCS0071",
+            "SCS0171",
+            "SCS0008",
+            "SCS5031",
+            "SCS0251",
+            "SCS0001",
+            "SCS0020",
+            "SCS0241",
+            "SCS0057",
+            "SCS0060",
+            "SCS5091"
+          ],
+          "optionKeys": [
+            "SCS0007",
+            "SCS0078",
+            "SCS0281",
+            "SCS5111",
+            "SCS0054",
+            "SCS0056",
+            "SCS0055",
+            "SCS0035",
+            "SCS0049",
+            "SCS5021",
+            "SCS0006",
+            "SCS0016",
+            "SCS5071",
+            "SCS0381",
+            "SCS0014",
+            "SCS0019",
+            "SCS0009",
+            "SCS0015",
+            "SCS0064",
+            "SCS0010",
+            "SCS5171",
+            "SCS0013",
+            "SCS0075",
+            "SCS0079",
+            "SCS0017",
+            "SCS5161",
+            "SCS0071",
+            "SCS0171",
+            "SCS0008",
+            "SCS5031",
+            "SCS0251",
+            "SCS0001",
+            "SCS0020",
+            "SCS0241",
+            "SCS0057",
+            "SCS0060",
+            "SCS5091"
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 510–511；原分册 PDF 514–515",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              510,
+              511
+            ],
+            "volume": [
+              514,
+              515
+            ]
+          },
+          "subgroups": [
+            {
+              "id": "a",
+              "name": "A组选修课",
+              "minCredits": null,
+              "options": [
+                "SCS0007",
+                "SCS0078",
+                "SCS0281",
+                "SCS5111",
+                "SCS0054",
+                "SCS0056",
+                "SCS0055",
+                "SCS0035",
+                "SCS0049",
+                "SCS5021"
+              ],
+              "optionKeys": [
+                "SCS0007",
+                "SCS0078",
+                "SCS0281",
+                "SCS5111",
+                "SCS0054",
+                "SCS0056",
+                "SCS0055",
+                "SCS0035",
+                "SCS0049",
+                "SCS5021"
+              ],
+              "sourcePages": "拆分 PDF 8–9；印刷页 510–511；原分册 PDF 514–515"
+            },
+            {
+              "id": "b",
+              "name": "B组选修课",
+              "minCredits": 24.5,
+              "options": [
+                "SCS0006",
+                "SCS0016",
+                "SCS5071",
+                "SCS0381",
+                "SCS0014",
+                "SCS0019",
+                "SCS0009",
+                "SCS0015",
+                "SCS0064",
+                "SCS0010",
+                "SCS5171",
+                "SCS0013",
+                "SCS0075",
+                "SCS0079",
+                "SCS0017",
+                "SCS5161",
+                "SCS0071",
+                "SCS0171",
+                "SCS0008",
+                "SCS5031",
+                "SCS0251",
+                "SCS0001",
+                "SCS0020",
+                "SCS0241",
+                "SCS0057",
+                "SCS0060",
+                "SCS5091"
+              ],
+              "optionKeys": [
+                "SCS0006",
+                "SCS0016",
+                "SCS5071",
+                "SCS0381",
+                "SCS0014",
+                "SCS0019",
+                "SCS0009",
+                "SCS0015",
+                "SCS0064",
+                "SCS0010",
+                "SCS5171",
+                "SCS0013",
+                "SCS0075",
+                "SCS0079",
+                "SCS0017",
+                "SCS5161",
+                "SCS0071",
+                "SCS0171",
+                "SCS0008",
+                "SCS5031",
+                "SCS0251",
+                "SCS0001",
+                "SCS0020",
+                "SCS0241",
+                "SCS0057",
+                "SCS0060",
+                "SCS5091"
+              ],
+              "sourcePages": "拆分 PDF 8–9；印刷页 510–511；原分册 PDF 514–515"
+            }
+          ]
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 0.0,
+          "options": [
+            "SCS0181",
+            "SCS0080",
+            "SCS0161",
+            "SCS0044"
+          ],
+          "optionKeys": [
+            "SCS0181",
+            "SCS0080",
+            "SCS0161",
+            "SCS0044"
+          ],
+          "sourcePages": "拆分 PDF 9–10；印刷页 511–512；原分册 PDF 515–516",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10
+            ],
+            "printed": [
+              511,
+              512
+            ],
+            "volume": [
+              515,
+              516
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "网络空间安全综合实践（I）",
+          "credits": 2.0,
+          "semester": 2,
+          "code": "SCS0022",
+          "courseKey": "SCS0022",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "工程训练（七）",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "ENG3551",
+          "courseKey": "ENG3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "程序设计综合课程设计",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "SCS0026",
+          "courseKey": "SCS0026",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "网络空间安全综合实践（II）",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "SCS0023",
+          "courseKey": "SCS0023",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "计算机网络与安全工程实践",
+          "credits": 1.0,
+          "semester": 5,
+          "code": "SCS0027",
+          "courseKey": "SCS0027",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "密码软件综合实践",
+          "credits": 2.5,
+          "semester": 5,
+          "code": "SCS0036",
+          "courseKey": "SCS0036",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "密码硬件综合实践",
+          "credits": 2.5,
+          "semester": 5,
+          "code": "SCS0037",
+          "courseKey": "SCS0037",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "操作系统课程设计",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "SCS0028",
+          "courseKey": "SCS0028",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "密码系统综合实践",
+          "credits": 2.5,
+          "semester": 6,
+          "code": "SCS0038",
+          "courseKey": "SCS0038",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "SCS0076",
+          "courseKey": "SCS0076",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "SCS0030",
+          "courseKey": "SCS0030",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 511,
+            "volume": 515
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 508,
+            "volume": 512
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "创新实践          创新创业项目                国家级立项并结题       6.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "创新实践          创新创业项目                省级立项并结题        4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "创新实践          创新创业项目                校级立项并结题        2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会         个人被校团委或团省委评为社会",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "实践活动积极分子者，集体被校         实践活动积极分子者，集体被校",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "社会实践活动                                              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "团委或团省委评为优秀社会实践         团委或团省委评为优秀社会实践",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "队者                     队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "英语及计算机考试     全国大学英语六级考试            考试成绩达到学校要求者      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "英语及计算机考试          CSP 考试              200-500 分     2-5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               校级                 获一等奖者         3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               校级                 获二等奖者         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               校级                 获三等奖者         1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               省级                 获一等奖者         4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               省级                 获二等奖者         3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               省级                 获三等奖者         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               全国                 获一等奖者         6.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               全国                 获二等奖者         4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "竞赛               全国                 获三等奖者         3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "在国内外学术期刊或国际学术会",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "论文       议上发表高水平论文（学生一作            视每篇论文质量        2-6",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "或者导师一作学生二作）",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "创新创业成果、授权专利、专业认",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "专利       证证书、有编号漏洞、开源项目贡            每项成果等级        1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "献等",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "为学校、学院组织的大型活动提",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "其它                                  每单元时间        0.5-2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "供服务，工程体验",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "学院开设的课外选修实践课程，",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "其它                                  完成课程考核        2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "每门课 1 学分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "参加校体育运动会获第一名、第",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "二名者与校级一等奖等同，获第",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "其它       三名至第五名者与校级二等奖等",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "同，获第六至第八名者与校级三",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "等奖等同",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "·505·",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 505,
+              "volume": 509
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 506,
+              "volume": 510
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–4",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3,
+            4
+          ],
+          "printed": [
+            504,
+            505,
+            506
+          ],
+          "volume": [
+            508,
+            509,
+            510
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 99,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

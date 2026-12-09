@@ -1,0 +1,2325 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-101001-4081-standard",
+      "college": "临床学院",
+      "major": "医学检验技术",
+      "majorCode": "101001",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "医学检验技术",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "理学学士",
+      "degrees": [
+        "理学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/临床学院/医学检验技术/培养方案/临床学院_医学检验技术_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 220–235；原分册 PDF 224–239",
+        "sha256": "cd2c8859e0207b1a94b7516a6ca66ba4df847854da12371d38159304c0f76cb5"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 224,
+          "end": 239
+        },
+        "printedPages": {
+          "start": 220,
+          "end": 235
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "cd2c8859e0207b1a94b7516a6ca66ba4df847854da12371d38159304c0f76cb5",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ],
+          "volume": [
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 221,
+          "volume": 225
+        },
+        "credits": {
+          "local": 2,
+          "printed": 221,
+          "volume": 225
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 221,
+          "volume": 225
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 224,
+          "volume": 228
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 228,
+          "volume": 232
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 158.75,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 221,
+          "volume": 225
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 158.75,
+            "practiceCredits": 43.975,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 27.0,
+                "hours": 512.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 8.0,
+                "hours": 128.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 79.0,
+                "hours": 1425.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 22.0,
+                "hours": 491.0
+              },
+              {
+                "category": "专业方向选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 2.0,
+                "hours": 32.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.75,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 158.75,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 27.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 27.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 224,
+                "volume": 228
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 224,
+                "volume": 228
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 224,
+                "volume": 228
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 224,
+                "volume": 228
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 224,
+                "volume": 228
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0008",
+              "name": "人工智能概论（B）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 224–225；原分册 PDF 228–229",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              224,
+              225
+            ],
+            "volume": [
+              228,
+              229
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 8.0,
+          "electiveMinCredits": 8.0,
+          "totalMinCredits": 8.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 224；原分册 PDF 228",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              224
+            ],
+            "volume": [
+              228
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 79.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 79.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0721",
+              "name": "基础化学（一）",
+              "credits": 4.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHY0211",
+              "name": "大学物理（B）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BIO0786",
+              "name": "细胞生物学",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0786",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0821",
+              "name": "有机化学（一）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0821",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "CHE0524",
+              "name": "分析化学",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0524",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BMS0746",
+              "name": "生理学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0746",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BMS0599",
+              "name": "生物化学与分子生物学",
+              "credits": 5.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0599",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "104"
+              ]
+            },
+            {
+              "code": "BMS0516",
+              "name": "系统解剖学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0516",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "BMS0802",
+              "name": "医学免疫学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0802",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0831",
+              "name": "医学遗传学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0563",
+              "name": "组织学与胚胎学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0563",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "BMS0533",
+              "name": "病理生理学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0533",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0545",
+              "name": "病理学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0545",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "BMS0962",
+              "name": "病原生物学（二）",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0962",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "62"
+              ]
+            },
+            {
+              "code": "BMS0952",
+              "name": "病原生物学（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0952",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "47"
+              ]
+            },
+            {
+              "code": "BMS0586",
+              "name": "药理学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0586",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 225,
+                "volume": 229
+              },
+              "hours": [
+                "36"
+              ]
+            },
+            {
+              "code": "PUH0585",
+              "name": "医学统计学",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUH0585",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0792",
+              "name": "仪器分析",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0792",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "CLF0511",
+              "name": "传染病学",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CLF0521",
+              "name": "儿科学",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CLF0561",
+              "name": "内科学",
+              "credits": 5.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "CLF0591",
+              "name": "外科学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CLF0602",
+              "name": "物理诊断学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0602",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "BMS0892",
+              "name": "生物信息学",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0892",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MHM0692",
+              "name": "医学伦理学",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MHM0692",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 225–226；原分册 PDF 229–230",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              225,
+              226
+            ],
+            "volume": [
+              229,
+              230
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 22.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 22.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CLF2132",
+              "name": "临床病理学和病理技术",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF2132",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CLF2142",
+              "name": "临床分子生物学检验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF2142",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CLF0038",
+              "name": "临床检验基础",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "59"
+              ]
+            },
+            {
+              "code": "CLF0037",
+              "name": "临床免疫学检验",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "75"
+              ]
+            },
+            {
+              "code": "CLF0039",
+              "name": "临床生物化学检验",
+              "credits": 5.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "100"
+              ]
+            },
+            {
+              "code": "CLF0040",
+              "name": "临床输血学检验",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "35"
+              ]
+            },
+            {
+              "code": "CLF0043",
+              "name": "临床微生物学检验",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "CLF0044",
+              "name": "临床血液学检验",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0044",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "70"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 226；原分册 PDF 230",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              226
+            ],
+            "volume": [
+              230
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 2.0,
+          "electiveMinCredits": 2.0,
+          "totalMinCredits": 2.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "GEC6141",
+              "name": "AdobeIllustrator科研绘图",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC6141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC4891",
+              "name": "科学应对微生物耐药",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC2751",
+              "name": "常用急救知识与技能",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 226,
+                "volume": 230
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC3341",
+              "name": "临床医学沟通",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC3341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC2651",
+              "name": "医疗质量与安全",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 226–227；原分册 PDF 230–231",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              226,
+              227
+            ],
+            "volume": [
+              230,
+              231
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.75,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.75,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CLF3552",
+              "name": "传染病学见习",
+              "credits": 0.25,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF3552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "CLF3572",
+              "name": "儿科学见习",
+              "credits": 0.25,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF3572",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "CLF3713",
+              "name": "内科学见习",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF3713",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CLF3792",
+              "name": "专业见习",
+              "credits": 0.25,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF3792",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "CLF0028",
+              "name": "临床病理学和病理技术实习",
+              "credits": 0.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CLF0029",
+              "name": "临床分子生物学检验实习",
+              "credits": 0.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CLF0027",
+              "name": "临床检验基础实习",
+              "credits": 1.25,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "CLF0030",
+              "name": "临床免疫学检验实习",
+              "credits": 1.25,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "CLF0033",
+              "name": "临床生物化学检验实习",
+              "credits": 1.25,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "CLF0034",
+              "name": "临床输血学实习",
+              "credits": 0.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CLF0035",
+              "name": "临床微生物学检验实习",
+              "credits": 1.25,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "CLF0036",
+              "name": "临床血液学检验实习",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "CLF0121",
+              "name": "毕业设计（论文）",
+              "credits": 12.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "24w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 227；原分册 PDF 231",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              227
+            ],
+            "volume": [
+              231
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 0.0,
+          "electiveMinCredits": 0.0,
+          "totalMinCredits": 0.0,
+          "creditSource": "options_only",
+          "courses": [
+            {
+              "code": "GEC6121",
+              "name": "结构化医学沟通技能",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC6121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC2741",
+              "name": "肿瘤学",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC4031",
+              "name": "健康管理",
+              "credits": 1.5,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "GEC2761",
+              "name": "老年医学",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC0139",
+              "name": "AI工具在文献与写作中的应用",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC0139",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 227,
+                "volume": 231
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 227；原分册 PDF 231",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              227
+            ],
+            "volume": [
+              231
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 8.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。其中美育至少 2 学分；本模块最低 8 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 2.0,
+          "options": [
+            "GEC6141",
+            "GEC4891",
+            "GEC2751",
+            "GEC3341",
+            "GEC2651"
+          ],
+          "optionKeys": [
+            "GEC6141",
+            "GEC4891",
+            "GEC2751",
+            "GEC3341",
+            "GEC2651"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 226–227；原分册 PDF 230–231",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              226,
+              227
+            ],
+            "volume": [
+              230,
+              231
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 0.0,
+          "options": [
+            "GEC6121",
+            "GEC2741",
+            "GEC4031",
+            "GEC2761",
+            "GEC0139"
+          ],
+          "optionKeys": [
+            "GEC6121",
+            "GEC2741",
+            "GEC4031",
+            "GEC2761",
+            "GEC0139"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 227；原分册 PDF 231",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              227
+            ],
+            "volume": [
+              231
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "传染病学见习",
+          "credits": 0.25,
+          "semester": 5,
+          "code": "CLF3552",
+          "courseKey": "CLF3552",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "儿科学见习",
+          "credits": 0.25,
+          "semester": 5,
+          "code": "CLF3572",
+          "courseKey": "CLF3572",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "内科学见习",
+          "credits": 0.5,
+          "semester": 5,
+          "code": "CLF3713",
+          "courseKey": "CLF3713",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "专业见习",
+          "credits": 0.25,
+          "semester": 6,
+          "code": "CLF3792",
+          "courseKey": "CLF3792",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床病理学和病理技术实习",
+          "credits": 0.5,
+          "semester": 7,
+          "code": "CLF0028",
+          "courseKey": "CLF0028",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床分子生物学检验实习",
+          "credits": 0.5,
+          "semester": 7,
+          "code": "CLF0029",
+          "courseKey": "CLF0029",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床检验基础实习",
+          "credits": 1.25,
+          "semester": 7,
+          "code": "CLF0027",
+          "courseKey": "CLF0027",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床免疫学检验实习",
+          "credits": 1.25,
+          "semester": 7,
+          "code": "CLF0030",
+          "courseKey": "CLF0030",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床生物化学检验实习",
+          "credits": 1.25,
+          "semester": 7,
+          "code": "CLF0033",
+          "courseKey": "CLF0033",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床输血学实习",
+          "credits": 0.5,
+          "semester": 7,
+          "code": "CLF0034",
+          "courseKey": "CLF0034",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床微生物学检验实习",
+          "credits": 1.25,
+          "semester": 7,
+          "code": "CLF0035",
+          "courseKey": "CLF0035",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "临床血液学检验实习",
+          "credits": 1.0,
+          "semester": 7,
+          "code": "CLF0036",
+          "courseKey": "CLF0036",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 12.0,
+          "semester": 8,
+          "code": "CLF0121",
+          "courseKey": "CLF0121",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 227,
+            "volume": 231
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 224,
+            "volume": 228
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 221,
+              "volume": 225
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "提交社会调查报告，通过",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "社会实践活动             社会实践活动                                    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "答辩者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "为社会实践活动积极分子",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "社会实践活动             社会实践活动                                    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "者，集体被校团委或团省",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "委评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "英语考试            全国大学英语四级考试     考试成绩达到学校要求者                  1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "英语考试            全国大学英语六级考试     考试成绩达到学校要求者                  2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "英语考试               托福考试              达 90 分以上者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "英语考试               雅思考试              达 6.5 分以上者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "英语考试              GRE 考试             达 300 分以上者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "计算机考试           全国计算机等级考试            获二级以上证书者               2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "计算机考试         全国计算机软件资格、水平考试         获程序员证书者                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "计算机考试         全国计算机软件资格、水平考试        获高级程序员证书者               3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "计算机考试         全国计算机软件资格、水平考试        获系统分析员证书者               4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             校级                获一等奖者                 3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             校级                获二等奖者                 2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             校级                获三等奖者                 1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             省级                获一等奖者                 4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             省级                获二等奖者                 3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             省级                获三等奖者                 2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             全国                获一等奖者                 6",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             全国                获二等奖者                 4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "竞赛             全国                获三等奖者                 3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "论文        在国内外权威刊物发表论文            每篇论文               2.0-3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "科研       参与科研项目时间与科研能力             每项                1.0-3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "大创项目                院级                  每项             主持 1；参与 0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "大创项目                校级                  每项             主持 1.5；参与 1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "·222·",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 222,
+              "volume": 226
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 223,
+              "volume": 227
+            }
+          },
+          {
+            "text": "大创项目                省级               每项             主持 2；参与 1.5",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 223,
+              "volume": 227
+            }
+          },
+          {
+            "text": "大创项目                全国               每项             主持 3；参与 2",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 223,
+              "volume": 227
+            }
+          },
+          {
+            "text": "实验                创新情况              每项                1.0-3.0",
+            "sourcePageRefs": {
+              "local": 4,
+              "printed": 223,
+              "volume": 227
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–4",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3,
+            4
+          ],
+          "printed": [
+            221,
+            222,
+            223
+          ],
+          "volume": [
+            225,
+            226,
+            227
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 69,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

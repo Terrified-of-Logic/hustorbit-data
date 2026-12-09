@@ -1,0 +1,2461 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-120110T-32c3-standard",
+      "college": "管理学院",
+      "major": "计算金融",
+      "majorCode": "120110T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "计算金融",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "管理学学士",
+      "degrees": [
+        "管理学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/管理学院/计算金融/培养方案/管理学院_计算金融_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–14；印刷页 346–359；原分册 PDF 350–363",
+        "sha256": "9af1e34ac8308fbac4a54de8dad7ad4976ca41f2a828cdb3a4293fb4b1ffdae9"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 350,
+          "end": 363
+        },
+        "printedPages": {
+          "start": 346,
+          "end": 359
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 14
+        },
+        "sha256": "9af1e34ac8308fbac4a54de8dad7ad4976ca41f2a828cdb3a4293fb4b1ffdae9",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "printed": [
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359
+          ],
+          "volume": [
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            362,
+            363
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 347,
+          "volume": 351
+        },
+        "credits": {
+          "local": 2,
+          "printed": 347,
+          "volume": 351
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 347,
+          "volume": 351
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 350,
+          "volume": 354
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 353,
+          "volume": 357
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 149.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 347,
+          "volume": 351
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 149.0,
+            "practiceCredits": 37.625,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 42.5,
+                "hours": 680.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 21.5,
+                "hours": 344.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 20.0,
+                "hours": 320.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 26.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 149.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 350；原分册 PDF 354",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              350
+            ],
+            "volume": [
+              354
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 350；原分册 PDF 354",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              350
+            ],
+            "volume": [
+              354
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 42.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 42.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0032",
+              "name": "C语言程序设计",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN0691",
+              "name": "管理经济学",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN0751",
+              "name": "管理学",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAN0533",
+              "name": "会计学",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0533",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 350,
+                "volume": 354
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0043",
+              "name": "数据库原理及应用",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0742",
+              "name": "组织行为学",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0742",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0521",
+              "name": "宏观经济学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0611",
+              "name": "学科（专业）概论",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAN0653",
+              "name": "运筹学（一）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0653",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN2651",
+              "name": "计量经济学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN0771",
+              "name": "运营管理",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0771",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0601",
+              "name": "学科发展前沿专题研究",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 350–351；原分册 PDF 354–355",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              350,
+              351
+            ],
+            "volume": [
+              354,
+              355
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 21.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 21.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0791",
+              "name": "财务会计",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0791",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0241",
+              "name": "公司金融",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN1361",
+              "name": "数值计算",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0921",
+              "name": "行为金融学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0921",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN5011",
+              "name": "博弈论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN5121",
+              "name": "金融工程",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN5121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN5421",
+              "name": "金融经济学",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN5421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN2121",
+              "name": "投资学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN2551",
+              "name": "财务分析与证券估值",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 351；原分册 PDF 355",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              351
+            ],
+            "volume": [
+              355
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 20.0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0461",
+              "name": "编程和计算机科学基础",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0461",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 351,
+                "volume": 355
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN2701",
+              "name": "数据结构",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN2701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0411",
+              "name": "多模态数据分析",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0005",
+              "name": "量化金融方法",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN1521",
+              "name": "机器学习与深度学习",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0201",
+              "name": "大数据分析与可视化",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0004",
+              "name": "金融大数据分析",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN1101",
+              "name": "区块链与数字货币",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1061",
+              "name": "数据安全与人工智能伦理",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAN1051",
+              "name": "数据要素与数据治理",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAN5131",
+              "name": "金融市场与金融机构",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN5131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0006",
+              "name": "金融科技导论",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN5081",
+              "name": "公司战略与风险管理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN5081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN2101",
+              "name": "固定收益证券",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0941",
+              "name": "金融随机分析",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0941",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0931",
+              "name": "数字金融导论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0931",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1501",
+              "name": "金融时间序列分析",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0981",
+              "name": "量化策略开发与程序化交易",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0981",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1111",
+              "name": "量化大类资产配置",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1191",
+              "name": "期权、期货与其他衍生品",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1071",
+              "name": "实物期权",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0361",
+              "name": "大数据证券投资专题研究",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 351–352；原分册 PDF 355–356",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              351,
+              352
+            ],
+            "volume": [
+              355,
+              356
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 26.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 26.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ENG3541",
+              "name": "工程训练（三）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1561",
+              "name": "AI与金融分析实训",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN0401",
+              "name": "Python与量化投资实训",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1381",
+              "name": "实验金融",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN3541",
+              "name": "管理类综合实验（ERP）",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1491",
+              "name": "金融实务综合实训",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1491",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1481",
+              "name": "金融数据挖掘实训",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1481",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 352,
+                "volume": 356
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1471",
+              "name": "金融数学建模",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN3571",
+              "name": "课程设计",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN3581",
+              "name": "生产实习",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MAN3631",
+              "name": "专业实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN3521",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 352–353；原分册 PDF 356–357",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              352,
+              353
+            ],
+            "volume": [
+              356,
+              357
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0261",
+              "name": "数据驱动的智能决策",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1401",
+              "name": "人工智能与投资决策",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 353,
+                "volume": 357
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 353；原分册 PDF 357",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              353
+            ],
+            "volume": [
+              357
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 20.0,
+          "options": [
+            "MAN0461",
+            "MAN2701",
+            "MAN0411",
+            "MAN0005",
+            "MAN1521",
+            "MAN0201",
+            "MAN0004",
+            "MAN1101",
+            "MAN1061",
+            "MAN1051",
+            "MAN5131",
+            "MAN0006",
+            "MAN5081",
+            "MAN2101",
+            "MAN0941",
+            "MAN0931",
+            "MAN1501",
+            "MAN0981",
+            "MAN1111",
+            "MAN1191",
+            "MAN1071",
+            "MAN0361"
+          ],
+          "optionKeys": [
+            "MAN0461",
+            "MAN2701",
+            "MAN0411",
+            "MAN0005",
+            "MAN1521",
+            "MAN0201",
+            "MAN0004",
+            "MAN1101",
+            "MAN1061",
+            "MAN1051",
+            "MAN5131",
+            "MAN0006",
+            "MAN5081",
+            "MAN2101",
+            "MAN0941",
+            "MAN0931",
+            "MAN1501",
+            "MAN0981",
+            "MAN1111",
+            "MAN1191",
+            "MAN1071",
+            "MAN0361"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 351–352；原分册 PDF 355–356",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              351,
+              352
+            ],
+            "volume": [
+              355,
+              356
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "MAN0261",
+            "MAN1401"
+          ],
+          "optionKeys": [
+            "MAN0261",
+            "MAN1401"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 353；原分册 PDF 357",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              353
+            ],
+            "volume": [
+              357
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "工程训练（三）",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "ENG3541",
+          "courseKey": "ENG3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "AI与金融分析实训",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "MAN1561",
+          "courseKey": "MAN1561",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "Python与量化投资实训",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MAN0401",
+          "courseKey": "MAN0401",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "实验金融",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MAN1381",
+          "courseKey": "MAN1381",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "管理类综合实验（ERP）",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "MAN3541",
+          "courseKey": "MAN3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "金融实务综合实训",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MAN1491",
+          "courseKey": "MAN1491",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "金融数据挖掘实训",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MAN1481",
+          "courseKey": "MAN1481",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 352,
+            "volume": 356
+          }
+        },
+        {
+          "name": "金融数学建模",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MAN1471",
+          "courseKey": "MAN1471",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 353,
+            "volume": 357
+          }
+        },
+        {
+          "name": "课程设计",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "MAN3571",
+          "courseKey": "MAN3571",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 353,
+            "volume": 357
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MAN3581",
+          "courseKey": "MAN3581",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 353,
+            "volume": 357
+          }
+        },
+        {
+          "name": "专业实验",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "MAN3631",
+          "courseKey": "MAN3631",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 353,
+            "volume": 357
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "MAN3521",
+          "courseKey": "MAN3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 353,
+            "volume": 357
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "（二）课外选修其他环节要求完成学业最低课外选修学分要求：4学分。其中，科研或创新实践需至少选择1项；竞赛、大创项目团队负责人可认定领导者经历。",
+          "sourcePageRefs": {
+            "local": 2,
+            "printed": 347,
+            "volume": 351
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 350,
+            "volume": 354
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "演讲                              选修，至少参加一次公众演讲                                  1.0",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "text": "·347·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 347,
+              "volume": 351
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "领导者经历                        选修，至少有一年领导者经历            0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "社会实践活动                       选修，提交社会调查报告，通过答辩者            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "选修，个人被校团委或团省委评为社会实践活动积极",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "社会实践活动                    分子者，集体被校团委或团省委评为优秀社会实践队         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "英语及计算机考试                   选修，全国大学英语六级考试，获六级证书者            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "英语及计算机考试                   选修，托福、GRE 考试，达到相应水平（需认定）        2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "英语及计算机考试                   选修，全国计算机等级考试，获二级以上证书者           2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "选修，全国计算机软件资格、水平考试，获程序员证书",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "英语及计算机考试                                                   2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "选修，全国计算机软件资格、水平考试，获高级程序员",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "英语及计算机考试                                                   3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "证书者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "选修，全国计算机软件资格、水平考试，获系统分析员",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "英语及计算机考试                                                   4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "证书者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                   选修，参加并完成一项科技、文化或体育竞赛           1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，校级获一等奖者              1.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，校级获二等奖者              0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，省级获一等奖者              2.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，省级获二等奖者              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，省级获三等奖者              1.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，全国获一等奖者              3.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，全国获二等奖者              3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛                          选修，全国获三等奖者              2.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛          校运动会       选修，参加某项目获得第 1 名、第 2 名        3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛          校运动会           选修，参加某项目获得 3-5 名         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "竞赛          校运动会           选修，参加某项目获得 6-8 名         1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "科研           论文     选修，在全国性刊物发表论文（第一作者，每篇论文）        2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "选修，在全国性刊物投稿论文且获导师认可（第一作",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "科研           论文                                     1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "者，每篇论文）",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "科研         校级基金项目              选修，立项                2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "科研         校级基金项目           选修，申报且获导师认可             1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "科研      教材、专著、译著    选修，参与编写，有明确章节内容，教材负责人认可         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "创新实践          大创项目               选修，国家级               2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "创新实践          大创项目               选修，省级                1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          },
+          {
+            "text": "创新实践          大创项目               选修，校级                0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 348,
+              "volume": 352
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            347,
+            348
+          ],
+          "volume": [
+            351,
+            352
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 73,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

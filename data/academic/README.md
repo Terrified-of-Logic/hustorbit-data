@@ -1,9 +1,66 @@
-# 学业试点数据
+# 学业培养方案数据
 
-- 物理学院物理学普通班 2026 级培养方案由理科分册 PDF 实际第 83–97 页摘编。保留 96 条有代码的课程、3 个选修组和 9 个必修集中实践项目。多学期课程的起止学期分别记录。
-- 课内模块要求合计 160 学分。部分开放选修和课外活动在原表中未列课程代码，按条件保留。选修组和实践不与模块重复累加。
-- 物理学院 2027 届本科推免学业口径来源是学院推荐办法第二、三条。届别与入学年份独立，后续届别以当届公告为准。
+`data/hust/index.json` 中已归档的 2026 级培养方案已拆成 166 份可独立读取的方案 JSON，覆盖 41 个学院、148 份四年制、16 份五年制、1 份六年制（MBBS）和 1 份八年制（临床医学）。每份方案保留身份、学分要求、模块课程、选修组、集中实践、课外学分、互认/重复计入条款和三套来源页码。
 
-使用后端的 `go run . import-academic <文件>` 导入。培养方案和口径使用稳定版本 ID。
+## 入口
 
-[本科生院培养方案发布页](https://ugs.hust.edu.cn/info/1146/7605.htm) · [物理学院 2027 届推荐办法](https://phys.hust.edu.cn/info/1069/10025.htm)
+| 文件 | 用途 |
+| --- | --- |
+| `curricula/<学院>/<id>.json` | 单份方案版本，字段见 [schema-v2.md](schema-v2.md) |
+| `bundle.json` | 全部 166 份方案的 v2 合并文件 |
+| `bundle-v1.json` | 现有后端可导入的 v1 投影，146 份，只含 4 年制/学期 ≤ 8/结构完整的已发布方案 |
+| `index.json` / `coverage.csv` | 覆盖清单：学院、专业、代码、方向、学制、文件、页码、计数、核对状态 |
+| `validation-report.json` | 逐方案校验结果 |
+| `physics-pilot.json` | 2026-12 物理普通班试点，保留作历史基线 |
+
+按学院、专业、入学年级、班型匹配用 `bundle.json` 顶层的 `college`、`major`、`effectiveFrom`、`direction`；学期上限用 `maxSemester`（4 年制 8、5 年制 10、6 年制 12、8 年制 16）；按课程代码匹配已修课程用 `modules[].courses[].code`，缺代码课程用 `courseKey`；按模块算缺口用 `modules[].requiredCredits`，`electiveGroups` 和 `practice` 只是明细视图，不重复加总。
+
+## 覆盖
+
+| 指标 | 数量 |
+| --- | ---: |
+| 已转换方案 | 166 |
+| 自动核对通过 / 已发布 | 163 |
+| 待核对 | 3 |
+| v1 后端可导入 | 146 |
+| 学院 | 41 |
+| 四年制 / 五年制 / 六年制 / 八年制 | 148 / 16 / 1 / 1 |
+
+`data/hust/index.json` 有 177 条 `kind=plan` 记录：166 条是单专业方案；其余 11 条不计入方案数——6 份校级分册、1 份计算机学院院级合册是来源合册，4 份环境学院“学院发布版”与对应校级分册摘编课程行逐条相同，以校级分册摘编为准。环境 4 份重复版本已核对课程代码/名称/学分一致。
+
+163 份方案通过身份、文件 SHA-256、三套页码、课程代码、学期范围、模块学分闭合、选修引用、实践引用和重复计入检查。每份方案还执行模块课程表与“教学进程学期计划表”的交叉核对，`crossCheck.semesterPlan` 记录匹配/补全/冲突数；学期或学分口径冲突作为 warning 保留在 `review.issues`，不静默覆盖。3 份 `pending_review` 是 PDF 自身或目录层面的待核对项，仍保留在 `bundle.json`，不进入 `bundle-v1.json`：
+
+| 方案 | 待核对事项 | PDF 页（拆分 / 印刷 / 原分册） |
+| --- | --- | --- |
+| 临床医学（五年制中德实验班） | `BMS1012` 重复用于人体形态学Ⅱ、人体功能学、生物化学；`CLS0062` 重复用于神经及精神系统、心血管系统；专业选修/个性化表未列学期 | 7 / 61 / 65；8 / 62 / 66；9 / 63 / 67；11 / 65 / 69 |
+| 工业工程 | 汇总表各行学分之和 161.5，与“合计”159.5 不一致 | 2 / 107 / 111 |
+| 环境科学与工程类（智慧环境启明实验班） | 汇总表含环工/给排水/建环方向备选行，模块合计 130 与总计 160 不直接相等；专业目录未匹配到该班官方代码；核心选修 30 学分未在汇总表单列 | 3 / 207 / 211；9 / 213 / 217；1 / 205 / 209 |
+
+完整逐条问题与页码见 `validation-report.json` 和每份方案的 `review.issues`。
+
+## 页码与来源
+
+每份方案区分：
+
+- **原分册 PDF 页码**：`source.volumePdfPages`，如理科分册 PDF 83–97；
+- **印刷页码**：`source.printedPages`，页脚 `·79·` 一类；
+- **拆分后 PDF 页码**：`source.localPdfPages`，单份 PDF 的 1–15。
+
+`source.pageMap` 给出逐页对应；`keyPages` 给出学制、课内学分、课外学分、教学进程表、学期计划表的起始页；模块和课程另有 `sourcePageRefs`。官方发布页和仓库 PDF 路径、SHA-256 在 `sourceUrl`、`file`、`source` 中。
+
+## 构建与校验
+
+```bash
+python3 data/academic/scripts/build_academic.py
+python3 data/academic/scripts/validate_academic.py
+```
+
+构建依赖 Python 3.10+ 和 poppler `pdftotext`，从 `data/hust/index.json`、各学院 `sources.json` 和拆分后的 PDF 重新生成全部文件；ID、顺序和页码映射是确定性的。校验不依赖 PDF 解析，只读 JSON 和 PDF 哈希，退出码 0 表示没有未声明错误。
+
+## 后端
+
+现有后端可直接导入 `bundle-v1.json`（已在临时副本中跑通 `import-academic`，146 份方案）。`bundle.json` 的 v2 字段（长学制、课外学分、嵌套选修、来源页码、`review`）需要同步 `internal/academic/types.go`、`ReadBundle`/`Validate` 和课程学期上限；具体改动见 [schema-v2.md](schema-v2.md) 的“v1 兼容与后端改动”。当前后端 HEAD 另有 `internal/server/ai.go:61` 的无关编译错误，导入前需先修复。
+
+## 历史试点
+
+`physics-pilot.json` 保留了 2026-12 的物理普通班试点（160 学分、96 条有代码课程、3 个选修组、9 个必修集中实践）。新数据中对应方案 ID 为 `cur-2026-070201-7a55-standard`，结构已按 v2 重建，二者可用于回归对照。

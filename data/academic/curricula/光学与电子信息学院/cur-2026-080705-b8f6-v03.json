@@ -1,0 +1,3686 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080705-b8f6-v03",
+      "college": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "majorCode": "080705",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "光电融合芯片启明实验班",
+      "programTitle": "光电信息科学与工程（光电融合芯片启明实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（光电融合芯片启明实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–25；印刷页 158–182；原分册 PDF 162–186",
+        "sha256": "7536f4fc18f463c132aff882626563dcf5f0f1509c0e24d07e7b8d9c984cf641"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 162,
+          "end": 186
+        },
+        "printedPages": {
+          "start": 158,
+          "end": 182
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 25
+        },
+        "sha256": "7536f4fc18f463c132aff882626563dcf5f0f1509c0e24d07e7b8d9c984cf641",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "printed": [
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ],
+          "volume": [
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 159,
+          "volume": 163
+        },
+        "credits": {
+          "local": 2,
+          "printed": 159,
+          "volume": 163
+        },
+        "extracurricular": {
+          "local": 3,
+          "printed": 160,
+          "volume": 164
+        },
+        "planTable": {
+          "local": 6,
+          "printed": 163,
+          "volume": 167
+        },
+        "semesterTable": {
+          "local": 11,
+          "printed": 168,
+          "volume": 172
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 159.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 159,
+          "volume": 163
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 159.0,
+            "practiceCredits": 40.625,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 31.0,
+                "hours": 576.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 6.0,
+                "hours": 96.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 52.5,
+                "hours": 840.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 15.5,
+                "hours": 248.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 27.0,
+                "hours": 432.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 23.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 159.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 1
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 31.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 31.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN2041",
+              "name": "创新管理",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC3911",
+              "name": "大学生批判性思维",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "GEC3911",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0591",
+              "name": "科技阅读与写作",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 163,
+                "volume": 167
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 163；原分册 PDF 167",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              163
+            ],
+            "volume": [
+              167
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 6.0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 6；印刷页 163；原分册 PDF 167",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              163
+            ],
+            "volume": [
+              167
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 52.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 52.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "OEI0561",
+              "name": "软件技术基础",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0552",
+              "name": "微积分（A）（上）",
+              "credits": 6.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "MAT0722",
+              "name": "线性代数（A）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0721",
+              "name": "电路理论（五）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0592",
+              "name": "概率论与数理统计（A）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0532",
+              "name": "微积分（A）（下）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0701",
+              "name": "数理方程与特殊函数",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0000",
+              "name": "信号与线性系统",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC0801",
+              "name": "模拟电子技术实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0591",
+              "name": "模拟电子技术（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "OEI0002",
+              "name": "单片机原理及应用",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "EEE0671",
+              "name": "电路测试实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EEE0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0026",
+              "name": "电动力学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0003",
+              "name": "量子力学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0066",
+              "name": "微机实验",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0066",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0532",
+              "name": "热力学与统计物理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0811",
+              "name": "数字逻辑与系统设计基础",
+              "credits": 4.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0811",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "88"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 164；原分册 PDF 168",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              164
+            ],
+            "volume": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 15.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 15.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "OEI0117",
+              "name": "工程光学",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0117",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "OEI0007",
+              "name": "激光原理与技术（Ⅰ）",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 164,
+                "volume": 168
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "OEI0120",
+              "name": "半导体光电子学",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0120",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "OEI0122",
+              "name": "半导体物理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0118",
+              "name": "工程光学实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0118",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0116",
+              "name": "光电子器件实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0116",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0056",
+              "name": "激光技术实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0056",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 164–165；原分册 PDF 168–169",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              164,
+              165
+            ],
+            "volume": [
+              168,
+              169
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 27.0,
+          "electiveMinCredits": 27.0,
+          "totalMinCredits": 27.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "OEI0040",
+              "name": "固体物理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI2161",
+              "name": "光电探测与信号处理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI2161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "EIC2053",
+              "name": "通信电子线路",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC2053",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "OEI0191",
+              "name": "微波理论与技术",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0115",
+              "name": "光伏与显示技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0115",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5271",
+              "name": "量子信息学导论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0181",
+              "name": "射频与光电集成芯片",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "OEI5621",
+              "name": "微纳光电器件",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0029",
+              "name": "光电子材料基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0123",
+              "name": "光电子器件制备与表征",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0123",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0059",
+              "name": "硅基光子学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0059",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0113",
+              "name": "计算电磁学",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0113",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "OEI0064",
+              "name": "信息光电子器件",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0064",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "OEI2071",
+              "name": "电子材料物理",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI2071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "OEI5161",
+              "name": "高等化学",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI5741",
+              "name": "光电信息功能材料",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5361",
+              "name": "光网络技术",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0030",
+              "name": "晶体材料物理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0035",
+              "name": "宽禁带半导体材料与器件",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0032",
+              "name": "纳米压印光电子学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 165,
+                "volume": 169
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0033",
+              "name": "能源光电材料与器件",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0611",
+              "name": "算法设计与分析",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI5541",
+              "name": "太阳能电池",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0034",
+              "name": "MEMS设计与集成技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0891",
+              "name": "工程制图（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "EEE0671",
+              "name": "电路测试实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EEE0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ],
+              "crossListed": true,
+              "primaryModuleId": "discipline"
+            },
+            {
+              "code": "OEI2311",
+              "name": "现代化学基础（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI2311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5611",
+              "name": "IC微电子器件与设计（二）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI5031",
+              "name": "半导体薄膜材料",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0104",
+              "name": "半导体光电子器件导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0104",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5731",
+              "name": "超快激光微纳制造原理与技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0111",
+              "name": "电磁兼容导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0103",
+              "name": "硅基光电子集成芯片",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0103",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI2211",
+              "name": "计算材料学与材料设计",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI2211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0171",
+              "name": "3D视觉科学与显示技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "OEI5241",
+              "name": "天线原理与雷达技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0114",
+              "name": "现代光学实验",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0114",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "OEI5521",
+              "name": "生物医学光子学基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5201",
+              "name": "固态照明与显示技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5331",
+              "name": "光电图像处理",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI5221",
+              "name": "光互联与光交换网络技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5371",
+              "name": "光纤传感及网络技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5441",
+              "name": "激光与物质相互作用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5441",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5471",
+              "name": "CAD精密机械设计与",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI5511",
+              "name": "生物医学光学原理与成像技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5211",
+              "name": "现代材料分析技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0129",
+              "name": "超精密光学系统制造及应用",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0129",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0101",
+              "name": "光电子器件工艺原理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0091",
+              "name": "光学薄膜设计与应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 166,
+                "volume": 170
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 165–166；原分册 PDF 169–170",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              165,
+              166
+            ],
+            "volume": [
+              169,
+              170
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 23.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 23.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "OEI3701",
+              "name": "软件课程设计",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI3701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "OEI0065",
+              "name": "专业认知实验",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0065",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "OEI0133",
+              "name": "科研认知实践",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0133",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "ENG3551",
+              "name": "工程训练（七）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "OEI0005",
+              "name": "光学系统设计",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "OEI3541",
+              "name": "光电创新项目实践",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "OEI0028",
+              "name": "光电融合芯片方向课程设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "5w"
+              ]
+            },
+            {
+              "code": "OEI0127",
+              "name": "毕业设计（论文）",
+              "credits": 14.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0127",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "21w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 167；原分册 PDF 171",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              167
+            ],
+            "volume": [
+              171
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "OEI0076",
+              "name": "沟通写作与信息检索",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0076",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0074",
+              "name": "光电信息技术导论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0074",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "semesterEnd": 6,
+              "semesterList": [
+                1,
+                6
+              ],
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0080",
+              "name": "半导体超快光谱和成像表征技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0080",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0092",
+              "name": "半导体辐射探测器前沿",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0092",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0121",
+              "name": "超构光学导论",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0093",
+              "name": "超快超强激光技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0093",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0094",
+              "name": "等离子体光学导论",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0094",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0131",
+              "name": "低相干干涉量测技术与应用",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0089",
+              "name": "叠层光伏技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0089",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0098",
+              "name": "钙钛矿太阳能电池",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0098",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0102",
+              "name": "高速光子芯片前沿导论",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0100",
+              "name": "光电成像芯片与系统",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0100",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0097",
+              "name": "光电器件智能设计方法",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0097",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0099",
+              "name": "光纤放大技术及应用",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0099",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0088",
+              "name": "光学成像探针前沿技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0088",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0090",
+              "name": "硅基光信号处理芯片与技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0090",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0301",
+              "name": "基于光散射的精密测量技术及应用",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 167,
+                "volume": 171
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0132",
+              "name": "近眼显示技术导论",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0132",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0151",
+              "name": "空间激光通信",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0085",
+              "name": "前沿半导体激光器芯片技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0085",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0141",
+              "name": "微纳光电子器件工艺",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0381",
+              "name": "微纳集成光子器件导论",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0086",
+              "name": "下一代通信光纤及关键器件技术",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0086",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0321",
+              "name": "超快激光测量技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0341",
+              "name": "超宽带共形天线及其激光制造技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0095",
+              "name": "第三代半导体光电子技术前沿",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0095",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0371",
+              "name": "电磁超表面",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0331",
+              "name": "发光二极管与新型显示技术前沿",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0096",
+              "name": "3D飞行器防热与电路组件激光打印技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0096",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0087",
+              "name": "光场多维探测技术与器件",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0087",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0084",
+              "name": "光电材料及器件原子尺度结构性能表征",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0084",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0311",
+              "name": "光电计算原理和技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0161",
+              "name": "光学精密压电器件技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0361",
+              "name": "光学神经网络导论",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0401",
+              "name": "光学仪器装置的软件集成开发",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0082",
+              "name": "集成激光器技术前沿",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0082",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0351",
+              "name": "近场光学导论",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0291",
+              "name": "宽禁带半导体与紫外发光器件",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0079",
+              "name": "人工光合成技术导论",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0079",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0078",
+              "name": "隐身理论与实践",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0078",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "OEI0083",
+              "name": "组织光透明成像",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0083",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 168,
+                "volume": 172
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 10–11；印刷页 167–168；原分册 PDF 171–172",
+          "sourcePageRefs": {
+            "local": [
+              10,
+              11
+            ],
+            "printed": [
+              167,
+              168
+            ],
+            "volume": [
+              171,
+              172
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 6.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 6 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 27.0,
+          "options": [
+            "OEI0040",
+            "OEI2161",
+            "EIC2053",
+            "OEI0191",
+            "OEI0115",
+            "OEI5271",
+            "OEI0181",
+            "OEI5621",
+            "OEI0029",
+            "OEI0123",
+            "OEI0059",
+            "OEI0113",
+            "OEI0064",
+            "OEI2071",
+            "OEI5161",
+            "OEI5741",
+            "OEI5361",
+            "OEI0030",
+            "OEI0035",
+            "OEI0032",
+            "OEI0033",
+            "OEI0611",
+            "OEI5541",
+            "OEI0034",
+            "MESE0891",
+            "EEE0671",
+            "OEI2311",
+            "OEI5611",
+            "OEI5031",
+            "OEI0104",
+            "OEI5731",
+            "OEI0111",
+            "OEI0103",
+            "OEI2211",
+            "OEI0171",
+            "OEI5241",
+            "OEI0114",
+            "OEI5521",
+            "OEI5201",
+            "OEI5331",
+            "OEI5221",
+            "OEI5371",
+            "OEI5441",
+            "OEI5471",
+            "OEI5511",
+            "OEI5211",
+            "OEI0129",
+            "OEI0101",
+            "OEI0091"
+          ],
+          "optionKeys": [
+            "OEI0040",
+            "OEI2161",
+            "EIC2053",
+            "OEI0191",
+            "OEI0115",
+            "OEI5271",
+            "OEI0181",
+            "OEI5621",
+            "OEI0029",
+            "OEI0123",
+            "OEI0059",
+            "OEI0113",
+            "OEI0064",
+            "OEI2071",
+            "OEI5161",
+            "OEI5741",
+            "OEI5361",
+            "OEI0030",
+            "OEI0035",
+            "OEI0032",
+            "OEI0033",
+            "OEI0611",
+            "OEI5541",
+            "OEI0034",
+            "MESE0891",
+            "EEE0671",
+            "OEI2311",
+            "OEI5611",
+            "OEI5031",
+            "OEI0104",
+            "OEI5731",
+            "OEI0111",
+            "OEI0103",
+            "OEI2211",
+            "OEI0171",
+            "OEI5241",
+            "OEI0114",
+            "OEI5521",
+            "OEI5201",
+            "OEI5331",
+            "OEI5221",
+            "OEI5371",
+            "OEI5441",
+            "OEI5471",
+            "OEI5511",
+            "OEI5211",
+            "OEI0129",
+            "OEI0101",
+            "OEI0091"
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 165–166；原分册 PDF 169–170",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              165,
+              166
+            ],
+            "volume": [
+              169,
+              170
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "OEI0076",
+            "OEI0074",
+            "OEI0080",
+            "OEI0092",
+            "OEI0121",
+            "OEI0093",
+            "OEI0094",
+            "OEI0131",
+            "OEI0089",
+            "OEI0098",
+            "OEI0102",
+            "OEI0100",
+            "OEI0097",
+            "OEI0099",
+            "OEI0088",
+            "OEI0090",
+            "OEI0301",
+            "OEI0132",
+            "OEI0151",
+            "OEI0085",
+            "OEI0141",
+            "OEI0381",
+            "OEI0086",
+            "OEI0321",
+            "OEI0341",
+            "OEI0095",
+            "OEI0371",
+            "OEI0331",
+            "OEI0096",
+            "OEI0087",
+            "OEI0084",
+            "OEI0311",
+            "OEI0161",
+            "OEI0361",
+            "OEI0401",
+            "OEI0082",
+            "OEI0351",
+            "OEI0291",
+            "OEI0079",
+            "OEI0078",
+            "OEI0083"
+          ],
+          "optionKeys": [
+            "OEI0076",
+            "OEI0074",
+            "OEI0080",
+            "OEI0092",
+            "OEI0121",
+            "OEI0093",
+            "OEI0094",
+            "OEI0131",
+            "OEI0089",
+            "OEI0098",
+            "OEI0102",
+            "OEI0100",
+            "OEI0097",
+            "OEI0099",
+            "OEI0088",
+            "OEI0090",
+            "OEI0301",
+            "OEI0132",
+            "OEI0151",
+            "OEI0085",
+            "OEI0141",
+            "OEI0381",
+            "OEI0086",
+            "OEI0321",
+            "OEI0341",
+            "OEI0095",
+            "OEI0371",
+            "OEI0331",
+            "OEI0096",
+            "OEI0087",
+            "OEI0084",
+            "OEI0311",
+            "OEI0161",
+            "OEI0361",
+            "OEI0401",
+            "OEI0082",
+            "OEI0351",
+            "OEI0291",
+            "OEI0079",
+            "OEI0078",
+            "OEI0083"
+          ],
+          "sourcePages": "拆分 PDF 10–11；印刷页 167–168；原分册 PDF 171–172",
+          "sourcePageRefs": {
+            "local": [
+              10,
+              11
+            ],
+            "printed": [
+              167,
+              168
+            ],
+            "volume": [
+              171,
+              172
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "软件课程设计",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "OEI3701",
+          "courseKey": "OEI3701",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "专业认知实验",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "OEI0065",
+          "courseKey": "OEI0065",
+          "moduleId": "practice",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "科研认知实践",
+          "credits": 2.5,
+          "semester": 3,
+          "code": "OEI0133",
+          "courseKey": "OEI0133",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "工程训练（七）",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "ENG3551",
+          "courseKey": "ENG3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "光学系统设计",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "OEI0005",
+          "courseKey": "OEI0005",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "光电创新项目实践",
+          "credits": 1.5,
+          "semester": 6,
+          "code": "OEI3541",
+          "courseKey": "OEI3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "光电融合芯片方向课程设计",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "OEI0028",
+          "courseKey": "OEI0028",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 14.0,
+          "semester": 7,
+          "code": "OEI0127",
+          "courseKey": "OEI0127",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 167,
+            "volume": 171
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 163,
+            "volume": 167
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动                 报告                 提交社会调查报告，通过答辩者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实践",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "社会实践活动                获得荣誉          活动积极分子者，集体被校团委或团省                2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "委评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国大学英语六级考试                       获六级证书者              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机等级考试                   获二级以上证书者                 2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机软件资格、水平考试                 获程序员证书者                 2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机软件资格、水平考试                获高级程序员证书者                3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机软件资格、水平考试                获系统分析员证书者                4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                校级                         获一等奖者              3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                校级                         获二等奖者              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                校级                         获三等奖者              1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                省级                         获一等奖者              4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                省级                         获二等奖者              3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                省级                         获三等奖者              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                全国                         获一等奖者              6.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                全国                         获二等奖者              4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "竞赛                全国                         获三等奖者              3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "大学生创新创业计划项目或",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "创新实践                                            参与               2-3 学分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "科研项目等创新实践",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "2至3学",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "论文               发表论文           在全国性及国际期刊或会议发表论文",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          },
+          {
+            "text": "分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 160,
+              "volume": 164
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 3",
+        "sourcePageRefs": {
+          "local": [
+            3
+          ],
+          "printed": [
+            160
+          ],
+          "volume": [
+            164
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 141,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 2
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": [
+          {
+            "code": "semester_credit_mismatch",
+            "message": "课程 OEI0035 学分在课程表 2.0 与学期计划 2.5 不一致。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 16,
+              "printed": 173,
+              "volume": 177
+            }
+          },
+          {
+            "code": "semester_plan_extra",
+            "message": "学期计划中有 2 个课程代码未出现在模块课程表；可能是未列出的选修/研究生课程。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 11,
+              "printed": 168,
+              "volume": 172
+            }
+          }
+        ]
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

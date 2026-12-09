@@ -1,0 +1,3375 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080203-1d40-v02",
+      "college": "材料科学与工程学院",
+      "major": "材料成型及控制工程",
+      "majorCode": "080203",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "智能成形启明实验班",
+      "programTitle": "材料成型及控制工程（智能成形启明实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/材料科学与工程学院/材料成型及控制工程/培养方案/材料科学与工程学院_材料成型及控制工程（智能成形启明实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–19；印刷页 167–185；原分册 PDF 171–189",
+        "sha256": "eb9ba3953e024a5067bd9684ad24e4f19e46e7faae69e30af1cfb8bc6c12884b"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 171,
+          "end": 189
+        },
+        "printedPages": {
+          "start": 167,
+          "end": 185
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 19
+        },
+        "sha256": "eb9ba3953e024a5067bd9684ad24e4f19e46e7faae69e30af1cfb8bc6c12884b",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "printed": [
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185
+          ],
+          "volume": [
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 168,
+          "volume": 172
+        },
+        "credits": {
+          "local": 2,
+          "printed": 168,
+          "volume": 172
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 168,
+          "volume": 172
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 171,
+          "volume": 175
+        },
+        "semesterTable": {
+          "local": 10,
+          "printed": 176,
+          "volume": 180
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 165.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 168,
+          "volume": 172
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 165.0,
+            "practiceCredits": 44.625,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 48.5,
+                "hours": 776.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 27.5,
+                "hours": 440.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 20.0,
+                "hours": 320.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 30.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 165.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 171,
+                "volume": 175
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 171；原分册 PDF 175",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              171
+            ],
+            "volume": [
+              175
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 171；原分册 PDF 175",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              171
+            ],
+            "volume": [
+              175
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 48.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 48.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MASE0001",
+              "name": "C++面向对象程序设计与实践",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MESE1111",
+              "name": "机械设计理论与方法（一）上",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0552",
+              "name": "微积分（A）（上）",
+              "credits": 6.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0592",
+              "name": "概率论与数理统计（A）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MASE0631",
+              "name": "工程化学",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE1122",
+              "name": "机械设计理论与方法（一）下",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT0532",
+              "name": "微积分（A）（下）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0006",
+              "name": "电路与模拟电子技术",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE0611",
+              "name": "机械原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "EPE2021",
+              "name": "工程传热学（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NAO0571",
+              "name": "流体力学（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NAO0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 172；原分册 PDF 176",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              172
+            ],
+            "volume": [
+              176
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 27.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 27.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MASE0711",
+              "name": "学科（专业）概论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0711",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MASE0541",
+              "name": "材料科学基础（上）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MASE0551",
+              "name": "材料科学基础（下）",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MASE0054",
+              "name": "材料科学基础实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "CEM0522",
+              "name": "材料力学（二）",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CEM0522",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MASE2021",
+              "name": "材料成型理论基础",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MASE0371",
+              "name": "液压传动",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5041",
+              "name": "CAD技术基础",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE5041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE0057",
+              "name": "材料成型创新实践（实验班）",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0057",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MASE0058",
+              "name": "材料成型基础实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0058",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MASE2031",
+              "name": "材料成型装备及自动化",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE2031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 172,
+                "volume": 176
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MASE2041",
+              "name": "材料加工工程",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MASE0052",
+              "name": "CAD/CAE/CAM模具一体化综合实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 172–173；原分册 PDF 176–177",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              172,
+              173
+            ],
+            "volume": [
+              176,
+              177
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 20.0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MASE0681",
+              "name": "微机原理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE0022",
+              "name": "材料智能成形技术基础",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0015",
+              "name": "软件工程基础",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0018",
+              "name": "增材制造技术原理及应用",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5021",
+              "name": "3D打印材料",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5072",
+              "name": "材料表面工程",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0014",
+              "name": "材料成形工业软件开发与应用",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MASE0251",
+              "name": "材料大数据与机器学习",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0002",
+              "name": "材料晶体学",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5111",
+              "name": "材料失效分析",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0020",
+              "name": "材料智能成形（Ⅰ）金属成形",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MASE0019",
+              "name": "材料智能成形（Ⅱ）非金属成形",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5152",
+              "name": "冲压工艺与模具设计",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5152",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0023",
+              "name": "磁性物理与磁性材料",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5832",
+              "name": "电化学原理和方法",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5832",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5291",
+              "name": "粉末材料成型",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5822",
+              "name": "高分子材料结构与性能",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5822",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0024",
+              "name": "功能高分子材料",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5342",
+              "name": "光电材料与器件",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5342",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE3631",
+              "name": "焊接电源",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE3631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5392",
+              "name": "焊接结构",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5392",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5731",
+              "name": "机器人技术基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5411",
+              "name": "激光加工技术",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5961",
+              "name": "金属材料及熔炼",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5961",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 173,
+                "volume": 177
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0261",
+              "name": "金属智能设计与制造",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5522",
+              "name": "纳米材料和技术",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5522",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0013",
+              "name": "数据结构",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0241",
+              "name": "双碳能源战略",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5641",
+              "name": "新材料概论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5951",
+              "name": "造型材料及工艺优化",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5951",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0017",
+              "name": "增材制造材料及应用",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MASE0016",
+              "name": "增材制造设计与构件评测",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0021",
+              "name": "增材制造装备及控制",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0271",
+              "name": "智能材料与器件",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5931",
+              "name": "智能锻造技术与模具设计",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5931",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0341",
+              "name": "智能复合材料",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5881",
+              "name": "材料的焊接性",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5881",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0281",
+              "name": "电子材料",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5172",
+              "name": "电子材料测试技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5172",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5262",
+              "name": "电子制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5262",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5451",
+              "name": "精密模锻",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5451",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5471",
+              "name": "冷挤压成型工艺及模具设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5511",
+              "name": "模具制造工艺",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5561",
+              "name": "汽车覆盖件模具/应用技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0031",
+              "name": "青铜文化与艺术铸造",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5632",
+              "name": "生物材料学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5632",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5741",
+              "name": "数控技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5602",
+              "name": "塑料成形工艺与模具设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5602",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0151",
+              "name": "算法设计与分析",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5891",
+              "name": "碳纤维复合材料及其成形工艺",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5941",
+              "name": "特种精密成形",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5941",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE3641",
+              "name": "有机材料合成",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE3641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0141",
+              "name": "增材制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5651",
+              "name": "ERP铸造企业管理与技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5761",
+              "name": "CAD/CAE铸造及模具技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5721",
+              "name": "Java程序设计基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0161",
+              "name": "Python设计基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 174,
+                "volume": 178
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE0006",
+              "name": "数据库技术及应用",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AE0651",
+              "name": "理论力学（三）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AE0651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MASE5431",
+              "name": "检测与控制",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0831",
+              "name": "机械设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MASE5771",
+              "name": "计算方法二（有限差分法)",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5771",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5671",
+              "name": "计算方法一（有限元法）",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5501",
+              "name": "模具材料及强化技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–9；印刷页 173–175；原分册 PDF 177–179",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8,
+              9
+            ],
+            "printed": [
+              173,
+              174,
+              175
+            ],
+            "volume": [
+              177,
+              178,
+              179
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 30.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 30.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MASE0004",
+              "name": "新生研讨课",
+              "credits": 0.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "ENG3511",
+              "name": "工程训练（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "ENG3521",
+              "name": "工程训练（五）",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "MASE0005",
+              "name": "科研认知实践",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "MASE0040",
+              "name": "专业社会实践",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "MASE3571",
+              "name": "工程创新实践（大学生科创活动，任意参加一次竞赛，课外）",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE3571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "MASE0053",
+              "name": "机械基础工程训练",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0053",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "MASE0043",
+              "name": "生产实习",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "MASE0055",
+              "name": "科技写作",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "MASE0042",
+              "name": "专业课程设计",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "MASE0012",
+              "name": "毕业设计（论文）",
+              "credits": 14.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "14w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 175；原分册 PDF 179",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              175
+            ],
+            "volume": [
+              179
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MASE0038",
+              "name": "材料专业创新创业导论",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 175,
+                "volume": 179
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MASE5331",
+              "name": "管理与工业工程",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MASE5331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 176,
+                "volume": 180
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9–10；印刷页 175–176；原分册 PDF 179–180",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10
+            ],
+            "printed": [
+              175,
+              176
+            ],
+            "volume": [
+              179,
+              180
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 20.0,
+          "options": [
+            "MASE0681",
+            "MASE0022",
+            "MASE0015",
+            "MASE0018",
+            "MASE5021",
+            "MASE5072",
+            "MASE0014",
+            "MASE0251",
+            "MASE0002",
+            "MASE5111",
+            "MASE0020",
+            "MASE0019",
+            "MASE5152",
+            "MASE0023",
+            "MASE5832",
+            "MASE5291",
+            "MASE5822",
+            "MASE0024",
+            "MASE5342",
+            "MASE3631",
+            "MASE5392",
+            "MASE5731",
+            "MASE5411",
+            "MASE5961",
+            "MASE0261",
+            "MASE5522",
+            "MASE0013",
+            "MASE0241",
+            "MASE5641",
+            "MASE5951",
+            "MASE0017",
+            "MASE0016",
+            "MASE0021",
+            "MASE0271",
+            "MASE5931",
+            "MASE0341",
+            "MASE5881",
+            "MASE0281",
+            "MASE5172",
+            "MASE5262",
+            "MASE5451",
+            "MASE5471",
+            "MASE5511",
+            "MASE5561",
+            "MASE0031",
+            "MASE5632",
+            "MASE5741",
+            "MASE5602",
+            "MASE0151",
+            "MASE5891",
+            "MASE5941",
+            "MASE3641",
+            "MASE0141",
+            "MASE5651",
+            "MASE5761",
+            "MASE5721",
+            "MASE0161",
+            "MASE0006",
+            "AE0651",
+            "MASE5431",
+            "MESE0831",
+            "MASE5771",
+            "MASE5671",
+            "MASE5501"
+          ],
+          "optionKeys": [
+            "MASE0681",
+            "MASE0022",
+            "MASE0015",
+            "MASE0018",
+            "MASE5021",
+            "MASE5072",
+            "MASE0014",
+            "MASE0251",
+            "MASE0002",
+            "MASE5111",
+            "MASE0020",
+            "MASE0019",
+            "MASE5152",
+            "MASE0023",
+            "MASE5832",
+            "MASE5291",
+            "MASE5822",
+            "MASE0024",
+            "MASE5342",
+            "MASE3631",
+            "MASE5392",
+            "MASE5731",
+            "MASE5411",
+            "MASE5961",
+            "MASE0261",
+            "MASE5522",
+            "MASE0013",
+            "MASE0241",
+            "MASE5641",
+            "MASE5951",
+            "MASE0017",
+            "MASE0016",
+            "MASE0021",
+            "MASE0271",
+            "MASE5931",
+            "MASE0341",
+            "MASE5881",
+            "MASE0281",
+            "MASE5172",
+            "MASE5262",
+            "MASE5451",
+            "MASE5471",
+            "MASE5511",
+            "MASE5561",
+            "MASE0031",
+            "MASE5632",
+            "MASE5741",
+            "MASE5602",
+            "MASE0151",
+            "MASE5891",
+            "MASE5941",
+            "MASE3641",
+            "MASE0141",
+            "MASE5651",
+            "MASE5761",
+            "MASE5721",
+            "MASE0161",
+            "MASE0006",
+            "AE0651",
+            "MASE5431",
+            "MESE0831",
+            "MASE5771",
+            "MASE5671",
+            "MASE5501"
+          ],
+          "sourcePages": "拆分 PDF 7–9；印刷页 173–175；原分册 PDF 177–179",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8,
+              9
+            ],
+            "printed": [
+              173,
+              174,
+              175
+            ],
+            "volume": [
+              177,
+              178,
+              179
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "MASE0038",
+            "MASE5331"
+          ],
+          "optionKeys": [
+            "MASE0038",
+            "MASE5331"
+          ],
+          "sourcePages": "拆分 PDF 9–10；印刷页 175–176；原分册 PDF 179–180",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10
+            ],
+            "printed": [
+              175,
+              176
+            ],
+            "volume": [
+              179,
+              180
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "新生研讨课",
+          "credits": 0.5,
+          "semester": 2,
+          "code": "MASE0004",
+          "courseKey": "MASE0004",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "工程训练（一）",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "ENG3511",
+          "courseKey": "ENG3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "工程训练（五）",
+          "credits": 0.5,
+          "semester": 4,
+          "code": "ENG3521",
+          "courseKey": "ENG3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "科研认知实践",
+          "credits": 0.5,
+          "semester": 4,
+          "code": "MASE0005",
+          "courseKey": "MASE0005",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "专业社会实践",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "MASE0040",
+          "courseKey": "MASE0040",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "工程创新实践（大学生科创活动，任意参加一次竞赛，课外）",
+          "credits": 1.5,
+          "semester": 5,
+          "code": "MASE3571",
+          "courseKey": "MASE3571",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "机械基础工程训练",
+          "credits": 3.0,
+          "semester": 5,
+          "code": "MASE0053",
+          "courseKey": "MASE0053",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 3.0,
+          "semester": 6,
+          "code": "MASE0043",
+          "courseKey": "MASE0043",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "科技写作",
+          "credits": 1.0,
+          "semester": 7,
+          "code": "MASE0055",
+          "courseKey": "MASE0055",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "专业课程设计",
+          "credits": 3.0,
+          "semester": 7,
+          "code": "MASE0042",
+          "courseKey": "MASE0042",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 14.0,
+          "semester": 8,
+          "code": "MASE0012",
+          "courseKey": "MASE0012",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 175,
+            "volume": 179
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 171,
+            "volume": 175
+          }
+        },
+        {
+          "kind": "mutual_recognition",
+          "text": "可修读本研衔接、创新创业、跨学科、校际、国际交流课程，支持学分互认",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 176,
+            "volume": 180
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 6.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动              社会实践活动            提交社会实践报告并通过答辩者                            2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "text": "·168·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 168,
+              "volume": 172
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实践",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "社会实践活动            社会实践活动          活动积极分子者，集体被校团委或团省            2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "委评为优秀社会实践队者。",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国大学英语六级考试                    获六级证书者              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试               托福考试                 达 90 分以上者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试               雅思考试                达 6.5 分以上者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试              GRE 考试               达 300 分以上者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国大学生英语口语考试                      A，B，C           3，2，1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国计算机等级考试                       二级以上              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "全国计算机软件资格、水",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试                                         程序员               2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "平考试",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "全国计算机软件资格、水",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试                                        高级程序员              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "平考试",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "全国计算机软件资格、水",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "英语及计算机考试                                        系统分析员              4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "平考试",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                校级                      获一等奖者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                校级                      获二等奖者              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                校级                      获三等奖者              1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                省级                      获一等奖者              4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                省级                      获二等奖者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                省级                      获三等奖者              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                全国                      获一等奖者              6",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                全国                      获二等奖者              4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "竞赛                全国                      获三等奖者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "论文        在全国性及以上刊物发表                      每篇论文             2-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "实用新型专利或软件著作",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "专利                                        每项前两名             1-2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "权授权",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "专利              发明专利授权                    每项前三名             2-4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "视参与科研项目时间与科",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "科研                                          每项              1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "研能力",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "视创新情况,含主持、参与",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "创新实践                                         每项              1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          },
+          {
+            "text": "大学生创新创业项目",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 169,
+              "volume": 173
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            168,
+            169
+          ],
+          "volume": [
+            172,
+            173
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 6.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 119,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

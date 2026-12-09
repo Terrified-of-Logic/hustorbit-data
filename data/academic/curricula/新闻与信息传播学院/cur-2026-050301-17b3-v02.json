@@ -1,0 +1,1669 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-050301-17b3-v02",
+      "college": "新闻与信息传播学院",
+      "major": "新闻学",
+      "majorCode": "050301",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "新闻评论",
+      "programTitle": "新闻学（新闻评论）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "文学学士",
+      "degrees": [
+        "文学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学（新闻评论）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–12；印刷页 153–164；原分册 PDF 157–168",
+        "sha256": "85b519012f385e3cb4d2051b4391a1cd74f37e675441824898d880d87b65647e"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 157,
+          "end": 168
+        },
+        "printedPages": {
+          "start": 153,
+          "end": 164
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 12
+        },
+        "sha256": "85b519012f385e3cb4d2051b4391a1cd74f37e675441824898d880d87b65647e",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "printed": [
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ],
+          "volume": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 154,
+          "volume": 158
+        },
+        "credits": {
+          "local": 2,
+          "printed": 154,
+          "volume": 158
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 154,
+          "volume": 158
+        },
+        "planTable": {
+          "local": 3,
+          "printed": 155,
+          "volume": 159
+        },
+        "semesterTable": {
+          "local": 6,
+          "printed": 158,
+          "volume": 162
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 148.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 154,
+          "volume": 158
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 148.0,
+            "practiceCredits": 29.875,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 43.0,
+                "hours": 688.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 400.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 21.0,
+                "hours": 336.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 148.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 3,
+                "printed": 155,
+                "volume": 159
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 3–4；印刷页 155–156；原分册 PDF 159–160",
+          "sourcePageRefs": {
+            "local": [
+              3,
+              4
+            ],
+            "printed": [
+              155,
+              156
+            ],
+            "volume": [
+              159,
+              160
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 3；印刷页 155；原分册 PDF 159",
+          "sourcePageRefs": {
+            "local": [
+              3
+            ],
+            "printed": [
+              155
+            ],
+            "volume": [
+              159
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 43.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 43.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "JOU0581",
+              "name": "品牌传播概论",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0651",
+              "name": "视听传播概论",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "JOU0621",
+              "name": "新闻学原理",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "JOU0641",
+              "name": "中国新闻传播史",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "JOU0531",
+              "name": "传播学原理",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "JOU0000",
+              "name": "经典阅读导引",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "JOU0671",
+              "name": "马克思主义新闻观",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0601",
+              "name": "外国新闻传播史",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI0521",
+              "name": "哲学导论",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "JOU0521",
+              "name": "传播学研究方法",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "JOU0003",
+              "name": "国际新闻传播",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 156,
+                "volume": 160
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0612",
+              "name": "新闻传播伦理与法制",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0612",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU5861",
+              "name": "智能传播",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU5861",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU5251",
+              "name": "口语表达与形象造型",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU5251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOC0571",
+              "name": "社会学概论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOC0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0050",
+              "name": "数据分析与可视化",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0631",
+              "name": "学术规范与论文写作",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 156–157；原分册 PDF 160–161",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              156,
+              157
+            ],
+            "volume": [
+              160,
+              161
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "JOU0043",
+              "name": "事实核查",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU2381",
+              "name": "新闻编辑",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU2381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "JOU2391",
+              "name": "新闻采写",
+              "credits": 5.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU2391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "JOU0032",
+              "name": "新闻报道策划",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "JOU0023",
+              "name": "新闻评论与批判性思维",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "JOU2412",
+              "name": "新闻摄影",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU2412",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "JOU5931",
+              "name": "融合新闻报道",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU5931",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0063",
+              "name": "数智媒体前沿",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0063",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0542",
+              "name": "传媒经营管理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0542",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 157；原分册 PDF 161",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              157
+            ],
+            "volume": [
+              161
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 21.0,
+          "electiveMinCredits": 21.0,
+          "totalMinCredits": 21.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "JOU5971",
+              "name": "实践逻辑",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU5971",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "JOU0008",
+              "name": "影视画面与拍摄",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "JOU0007",
+              "name": "公共舆论与融媒评论",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "JOU5241",
+              "name": "经济评论专题",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "JOU5921",
+              "name": "数据新闻报道",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU5921",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 157,
+                "volume": 161
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU5161",
+              "name": "广播电视及新媒体评论",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "JOU2231",
+              "name": "深度报道",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU2231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU0034",
+              "name": "视觉新闻报道",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU5531",
+              "name": "新闻评论作品评析",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU5531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "JOU0033",
+              "name": "政治传播",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "JOU0044",
+              "name": "智能技术与新闻创新",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0044",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "JOU0301",
+              "name": "中国新闻评论思想史",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "JOU0045",
+              "name": "媒介与数字社会",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU0045",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "JOU6051",
+              "name": "质性研究",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "JOU6051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 157–158；原分册 PDF 161–162",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              157,
+              158
+            ],
+            "volume": [
+              161,
+              162
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "JOU0073",
+              "name": "工作坊",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "JOU0035",
+              "name": "专业实习",
+              "credits": 10.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "12w"
+              ]
+            },
+            {
+              "code": "JOU3511",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "JOU3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 158,
+                "volume": 162
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 158；原分册 PDF 162",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              158
+            ],
+            "volume": [
+              162
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 6；印刷页 158；原分册 PDF 162",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              158
+            ],
+            "volume": [
+              162
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 21.0,
+          "options": [
+            "JOU5971",
+            "JOU0008",
+            "JOU0007",
+            "JOU5241",
+            "JOU5921",
+            "JOU5161",
+            "JOU2231",
+            "JOU0034",
+            "JOU5531",
+            "JOU0033",
+            "JOU0044",
+            "JOU0301",
+            "JOU0045",
+            "JOU6051"
+          ],
+          "optionKeys": [
+            "JOU5971",
+            "JOU0008",
+            "JOU0007",
+            "JOU5241",
+            "JOU5921",
+            "JOU5161",
+            "JOU2231",
+            "JOU0034",
+            "JOU5531",
+            "JOU0033",
+            "JOU0044",
+            "JOU0301",
+            "JOU0045",
+            "JOU6051"
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 157–158；原分册 PDF 161–162",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              157,
+              158
+            ],
+            "volume": [
+              161,
+              162
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "note": "原表未列具体课程代码；个性化发展学分通过研究生课程、创新训练或长期境外交流等途径取得。"
+        }
+      ],
+      "practice": [
+        {
+          "name": "工作坊",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "JOU0073",
+          "courseKey": "JOU0073",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 158,
+            "volume": 162
+          }
+        },
+        {
+          "name": "专业实习",
+          "credits": 10.0,
+          "semester": 6,
+          "code": "JOU0035",
+          "courseKey": "JOU0035",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 158,
+            "volume": 162
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "JOU3511",
+          "courseKey": "JOU3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 158,
+            "volume": 162
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "mutual_recognition",
+          "text": "（二）课外选修其他环节要求完成学业最低课外选修学分要求：4学分（修读要求包含社会实践、创新实践、科研成果、国际交流等，支持与学校“第二课堂”所涵盖的各类特色模块学时学分互认，学生参与“大学生创新创业计划项目”为必选项2个学分）",
+          "sourcePageRefs": {
+            "local": 2,
+            "printed": 154,
+            "volume": 158
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 3,
+            "printed": 155,
+            "volume": 159
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 154,
+              "volume": 158
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 154,
+              "volume": 158
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 154,
+              "volume": 158
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 154,
+              "volume": 158
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 154,
+              "volume": 158
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 154,
+              "volume": 158
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [],
+        "sourcePages": "拆分 PDF 2",
+        "sourcePageRefs": {
+          "local": [
+            2
+          ],
+          "printed": [
+            154
+          ],
+          "volume": [
+            158
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 57,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,2859 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-100301K-1541-standard",
+      "college": "口腔医学院",
+      "major": "口腔医学",
+      "majorCode": "100301K",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "口腔医学",
+      "durationYears": 5,
+      "maxSemester": 10,
+      "maxDurationYears": 7,
+      "undergraduateYears": 5,
+      "degree": "医学学士",
+      "degrees": [
+        "医学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/口腔医学院/口腔医学/培养方案/口腔医学院_口腔医学_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 204–219；原分册 PDF 208–223",
+        "sha256": "683f50446b7cab023eae6004c54dc774ce8636fddc3393be62cfac044572cf3d"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 208,
+          "end": 223
+        },
+        "printedPages": {
+          "start": 204,
+          "end": 219
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "683f50446b7cab023eae6004c54dc774ce8636fddc3393be62cfac044572cf3d",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219
+          ],
+          "volume": [
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 205,
+          "volume": 209
+        },
+        "credits": {
+          "local": 2,
+          "printed": 205,
+          "volume": 209
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 205,
+          "volume": 209
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 208,
+          "volume": 212
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 212,
+          "volume": 216
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 200.25,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 205,
+          "volume": 209
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 200.25,
+            "practiceCredits": 74.563,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 100.75,
+                "hours": 1812.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "选修",
+                "credits": 2.0,
+                "hours": 32.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 28.5,
+                "hours": 456.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 2.0,
+                "hours": 32.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 32.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 200.25,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SSE0022",
+              "name": "人工智能概论（B）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SSE0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 208,
+                "volume": 212
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 208–209；原分册 PDF 212–213",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              208,
+              209
+            ],
+            "volume": [
+              212,
+              213
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 208；原分册 PDF 212",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              208
+            ],
+            "volume": [
+              212
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 100.75,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 100.75,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0721",
+              "name": "基础化学（一）",
+              "credits": 4.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHY0211",
+              "name": "大学物理（B）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHY0561",
+              "name": "物理实验（二）",
+              "credits": 0.75,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO0786",
+              "name": "细胞生物学",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0786",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0821",
+              "name": "有机化学（一）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0821",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "DEN0081",
+              "name": "口腔医学导论",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BMS0746",
+              "name": "生理学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0746",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BMS0599",
+              "name": "生物化学与分子生物学",
+              "credits": 5.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0599",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "104"
+              ]
+            },
+            {
+              "code": "BMS0514",
+              "name": "系统解剖学",
+              "credits": 4.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0514",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "BMS0806",
+              "name": "医学免疫学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0806",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "36"
+              ]
+            },
+            {
+              "code": "PUH0592",
+              "name": "医学心理学",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUH0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BMS0563",
+              "name": "组织学与胚胎学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0563",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "BMS0533",
+              "name": "病理生理学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0533",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0545",
+              "name": "病理学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0545",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "BMS0552",
+              "name": "病原生物学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0683",
+              "name": "机能实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0683",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0001",
+              "name": "口腔生物学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BMS0586",
+              "name": "药理学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0586",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "36"
+              ]
+            },
+            {
+              "code": "DEN0002",
+              "name": "口腔解剖生理学",
+              "credits": 4.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "CLF0571",
+              "name": "实验诊断学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CLF0603",
+              "name": "物理诊断学",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0603",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "PUH0585",
+              "name": "医学统计学",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUH0585",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CLF0611",
+              "name": "医学影像学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 209,
+                "volume": 213
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PUH0606",
+              "name": "预防医学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUH0606",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "36"
+              ]
+            },
+            {
+              "code": "BMS0721",
+              "name": "口腔组织病理学",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "CLF0562",
+              "name": "内科学",
+              "credits": 6.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0562",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "CLF0582",
+              "name": "手术学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0582",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CLF0592",
+              "name": "外科学",
+              "credits": 6.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "MHM0692",
+              "name": "医学伦理学",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MHM0692",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CLF0621",
+              "name": "中医学",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CLF2041",
+              "name": "耳鼻咽喉科学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CLF2221",
+              "name": "皮肤性病学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF2221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PUH2091",
+              "name": "循证医学",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PUH2091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CLF2251",
+              "name": "眼科学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF2251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "DEN0091",
+              "name": "口腔影像诊断学",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 209–210；原分册 PDF 213–214",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              209,
+              210
+            ],
+            "volume": [
+              213,
+              214
+            ]
+          }
+        },
+        {
+          "id": "discipline-electives",
+          "name": "学科（专业）基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 2.0,
+          "electiveMinCredits": 2.0,
+          "totalMinCredits": 2.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 6；印刷页 209；原分册 PDF 213",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              209
+            ],
+            "volume": [
+              213
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 28.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 28.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "DEN0021",
+              "name": "口腔颌面外科学（1）",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "DEN0121",
+              "name": "口腔黏膜病学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "DEN0141",
+              "name": "口腔修复学（1）",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "DEN0101",
+              "name": "口腔预防医学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "DEN0181",
+              "name": "口腔种植学",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0111",
+              "name": "牙体牙髓病学",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "DEN0131",
+              "name": "儿童口腔医学",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0162",
+              "name": "口腔材料学",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0162",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0031",
+              "name": "口腔颌面外科学（2）",
+              "credits": 4.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "DEN0151",
+              "name": "口腔修复学（2）",
+              "credits": 3.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "DEN0171",
+              "name": "口腔医学美学",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0003",
+              "name": "口腔正畸学",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "DEN0011",
+              "name": "牙周病学",
+              "credits": 3.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 210,
+                "volume": 214
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 210；原分册 PDF 214",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              210
+            ],
+            "volume": [
+              214
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 2.0,
+          "electiveMinCredits": 2.0,
+          "totalMinCredits": 2.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "GEC6221",
+              "name": "口腔遗传学",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC6221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC6231",
+              "name": "口腔专业英语",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC6231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0301",
+              "name": "数字化口腔医学导论",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "DEN0301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "DEN0291",
+              "name": "牙合学",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "DEN0291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 211；原分册 PDF 215",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              211
+            ],
+            "volume": [
+              215
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 32.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 32.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "DEN0281",
+              "name": "毕业设计（论文）",
+              "credits": 2.0,
+              "semester": 10,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "DEN0231",
+              "name": "口腔颌面外科学实习",
+              "credits": 7.5,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "15w"
+              ]
+            },
+            {
+              "code": "DEN0221",
+              "name": "口腔黏膜病学实习",
+              "credits": 1.5,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "DEN0241",
+              "name": "口腔修复学实习",
+              "credits": 6.0,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "12w"
+              ]
+            },
+            {
+              "code": "DEN0191",
+              "name": "口腔影像诊断学实习",
+              "credits": 0.5,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "DEN0251",
+              "name": "口腔正畸学实习",
+              "credits": 2.0,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "DEN0201",
+              "name": "牙体牙髓病学实习",
+              "credits": 5.0,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "10w"
+              ]
+            },
+            {
+              "code": "DEN0211",
+              "name": "牙周病学实习",
+              "credits": 1.5,
+              "semester": 9,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "DEN0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "semesterEnd": 10,
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "CLF3725",
+              "name": "内科学实习",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF3725",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "CLF3765",
+              "name": "外科学实习",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF3765",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "CLF0031",
+              "name": "耳鼻咽喉科见习",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CLF0011",
+              "name": "皮肤性病科见习",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CLF0001",
+              "name": "眼科见习",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLF0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "2w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 211；原分册 PDF 215",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              211
+            ],
+            "volume": [
+              215
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 0.0,
+          "electiveMinCredits": 0.0,
+          "totalMinCredits": 0.0,
+          "creditSource": "options_only",
+          "courses": [
+            {
+              "code": "GEC0139",
+              "name": "AI工具在文献与写作中的应用",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC0139",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC0145",
+              "name": "AI时代的医学科普创新",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC0145",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC0147",
+              "name": "医工智造：3D打印与社会健康创新",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC0147",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 211,
+                "volume": 215
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC0177",
+              "name": "医学人工智能大数据标注工程",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC0177",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC6251",
+              "name": "生物医学科学可视化入门",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC6251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC6241",
+              "name": "信息检索与科技论文撰写",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC6241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC6211",
+              "name": "创新创业理论与实践基础",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "GEC6211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "520132001",
+              "name": "学术规范与论文写作",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "520132001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "520131001",
+              "name": "颌面美学",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "520131001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "520131002",
+              "name": "口腔疾病和全身疾病的关系",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "520131002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "520131003",
+              "name": "口腔医学前沿",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "520131003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 212,
+                "volume": 216
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 211–212；原分册 PDF 215–216",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              211,
+              212
+            ],
+            "volume": [
+              215,
+              216
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "discipline-electives",
+          "name": "学科（专业）基础选修",
+          "minCredits": 2.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {}
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 2.0,
+          "options": [
+            "GEC6221",
+            "GEC6231",
+            "DEN0301",
+            "DEN0291"
+          ],
+          "optionKeys": [
+            "GEC6221",
+            "GEC6231",
+            "DEN0301",
+            "DEN0291"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 211；原分册 PDF 215",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              211
+            ],
+            "volume": [
+              215
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 0.0,
+          "options": [
+            "GEC0139",
+            "GEC0145",
+            "GEC0147",
+            "GEC0177",
+            "GEC6251",
+            "GEC6241",
+            "GEC6211",
+            "520132001",
+            "520131001",
+            "520131002",
+            "520131003"
+          ],
+          "optionKeys": [
+            "GEC0139",
+            "GEC0145",
+            "GEC0147",
+            "GEC0177",
+            "GEC6251",
+            "GEC6241",
+            "GEC6211",
+            "520132001",
+            "520131001",
+            "520131002",
+            "520131003"
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 211–212；原分册 PDF 215–216",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              211,
+              212
+            ],
+            "volume": [
+              215,
+              216
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "毕业设计（论文）",
+          "credits": 2.0,
+          "semester": 10,
+          "code": "DEN0281",
+          "courseKey": "DEN0281",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "口腔颌面外科学实习",
+          "credits": 7.5,
+          "semester": 9,
+          "code": "DEN0231",
+          "courseKey": "DEN0231",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "口腔黏膜病学实习",
+          "credits": 1.5,
+          "semester": 9,
+          "code": "DEN0221",
+          "courseKey": "DEN0221",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "口腔修复学实习",
+          "credits": 6.0,
+          "semester": 9,
+          "code": "DEN0241",
+          "courseKey": "DEN0241",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "口腔影像诊断学实习",
+          "credits": 0.5,
+          "semester": 9,
+          "code": "DEN0191",
+          "courseKey": "DEN0191",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "口腔正畸学实习",
+          "credits": 2.0,
+          "semester": 9,
+          "code": "DEN0251",
+          "courseKey": "DEN0251",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "牙体牙髓病学实习",
+          "credits": 5.0,
+          "semester": 9,
+          "code": "DEN0201",
+          "courseKey": "DEN0201",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "牙周病学实习",
+          "credits": 1.5,
+          "semester": 9,
+          "code": "DEN0211",
+          "courseKey": "DEN0211",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "内科学实习",
+          "credits": 1.5,
+          "semester": 6,
+          "code": "CLF3725",
+          "courseKey": "CLF3725",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "外科学实习",
+          "credits": 1.5,
+          "semester": 6,
+          "code": "CLF3765",
+          "courseKey": "CLF3765",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "耳鼻咽喉科见习",
+          "credits": 1.0,
+          "semester": 7,
+          "code": "CLF0031",
+          "courseKey": "CLF0031",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "皮肤性病科见习",
+          "credits": 1.0,
+          "semester": 7,
+          "code": "CLF0011",
+          "courseKey": "CLF0011",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        },
+        {
+          "name": "眼科见习",
+          "credits": 1.0,
+          "semester": 7,
+          "code": "CLF0001",
+          "courseKey": "CLF0001",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 211,
+            "volume": 215
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "英语及计算机考试全国计算机等级考试获二级以上证书者2全国计算机软件资格、水平获程序员证书者2学分；获高级程序员证英语及计算机考试2-4考试书者3学分；获系统分析员证书者4学分一、二、三等奖分别认定：负责人4、3、2竞赛国家级竞赛学分；参与者3、2、1学分（需有获奖证书1-4或竞赛成绩公示）",
+          "sourcePageRefs": {
+            "local": 3,
+            "printed": 206,
+            "volume": 210
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "一、二、三等奖分别认定：负责人3、2、1竞赛省级竞赛学分；参与者均为0.5学分（需有获奖证0.5-3书或竞赛成绩公示）在读期间以（共同）第一作者论文身份在SCI或中文核心期刊发论文需见刊2-3表论文社会实践活动志愿服务提供活动证书或主办方证明材料1提交社会调查报告，通过答辩者；参加爱牙日宣传活动，提交活动报告，评审合格社会实践活动社会调查者；个人被校团委或团省委评为社会实践2",
+          "sourcePageRefs": {
+            "local": 3,
+            "printed": 206,
+            "volume": 210
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 208,
+            "volume": 212
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "1-10",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "第 3 学期课外及节假日实习时间累计达到 2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "text": "医学实践活动          预防战略实习*       周(72 学时)以上者，提交实习论文，评审合                          1",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "text": "格者",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "text": "·205·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 205,
+              "volume": 209
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "第 3-4 学期医学课程学习阶段，每学期安",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "排不少于 10 次、每次不少于 3 小时、跟导",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "早期接触临床教育           口腔早临床见习*                                       1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "师开展的口腔医疗见习，并按要求完成学",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "生日志者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "参加各类口腔创新创业实践活动并提供相",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "创新实践         口腔创新创业实践                                       1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "关证明及活动总结报告，经考核合格者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "境外交流学习、境外实习实践、科学研究等",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "国际交流             口腔国际交流                                     1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "交流项目",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "四级考试成绩达到学校要求者 1 学分； 六",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国大学英语四六级考试                                     1-2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "级考试成绩达到学校要求者 2 学分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "托福考试达 90 分以上者；雅思考试达 6.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "英语及计算机考试           其他类型英语考试                                       3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "分以上者；GRE 考试达 300 分以上者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机等级考试                 获二级以上证书者              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "全国计算机软件资格、水平 获程序员证书者 2 学分；获高级程序员证",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "英语及计算机考试                                                         2-4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "考试      书者 3 学分；获系统分析员证书者 4 学分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "一、二、三等奖分别认定：负责人 4、3、2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "竞赛            国家级竞赛       学分；参与者 3、2、1 学分（需有获奖证书          1-4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "或竞赛成绩公示）",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "一、二、三等奖分别认定：负责人 3、2、1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "竞赛             省级竞赛       学分； 参与者均为 0.5 学分（需有获奖证         0.5-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "书或竞赛成绩公示）",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "在读期间以（共同）第一作者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "论文       身份在 SCI 或中文核心期刊发          论文需见刊                  2-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "表论文",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "社会实践活动             志愿服务          提供活动证书或主办方证明材料              1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "提交社会调查报告，通过答辩者； 参加爱",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "牙日宣传活动，提交活动报告，评审合格",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "社会实践活动             社会调查          者；个人被校团委或团省委评为社会实践          2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "活动积极分子者，集体被校团委或团省委",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "以华中科技大学为第一完成",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "发明专利 2 学分；实用新型专利 1 学分；",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "专利       单位，学生本人为第一完成人                                    1-2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "软件著作权 1 学分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          },
+          {
+            "text": "的专利或著作权",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 206,
+              "volume": 210
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            205,
+            206
+          ],
+          "volume": [
+            209,
+            210
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 79,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": [
+          {
+            "code": "module_semester_missing",
+            "message": "模块 个性化发展 有 11 门课未给出学期（GEC0139、GEC0145、GEC0147、GEC0177、GEC6251、GEC6241、GEC6211、520132001…）；原表该选修/表格未列学期，已按 null 保留。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 8,
+              "printed": 211,
+              "volume": 215
+            }
+          }
+        ]
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,2164 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-030101K-6d07-standard",
+      "college": "法学院",
+      "major": "法学",
+      "majorCode": "030101K",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "法学",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "法学学士",
+      "degrees": [
+        "法学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/法学院/法学/培养方案/法学院_法学_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–14；印刷页 103–116；原分册 PDF 107–120",
+        "sha256": "d4d207d12b43d94cd9d7c18ec694acd61b29674a585a02cc38d9b3614004bfe9"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 107,
+          "end": 120
+        },
+        "printedPages": {
+          "start": 103,
+          "end": 116
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 14
+        },
+        "sha256": "d4d207d12b43d94cd9d7c18ec694acd61b29674a585a02cc38d9b3614004bfe9",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "printed": [
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ],
+          "volume": [
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 104,
+          "volume": 108
+        },
+        "credits": {
+          "local": 2,
+          "printed": 104,
+          "volume": 108
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 104,
+          "volume": 108
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 106,
+          "volume": 110
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 110,
+          "volume": 114
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 150.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 104,
+          "volume": 108
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 150.0,
+            "practiceCredits": 35.125,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 50.0,
+                "hours": 800.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 18.0,
+                "hours": 288.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 27.0,
+                "hours": 432.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 17.0,
+                "hours": 272.0
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "必修",
+                "credits": 3.0,
+                "hours": 48.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 150.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 106,
+                "volume": 110
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 106–107；原分册 PDF 110–111",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              106,
+              107
+            ],
+            "volume": [
+              110,
+              111
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 106；原分册 PDF 110",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              106
+            ],
+            "volume": [
+              110
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 50.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 50.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "LAW0512",
+              "name": "法理学（一）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0512",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "LAW0041",
+              "name": "习近平法治思想概论",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW0181",
+              "name": "民法总论",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW0531",
+              "name": "宪法",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW0171",
+              "name": "刑法总论",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW2151",
+              "name": "行政法与行政诉讼法",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW2151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "LAW0201",
+              "name": "国际法",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0191",
+              "name": "经济法",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0311",
+              "name": "中国法制史",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW2021",
+              "name": "环境与资源保护法",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW0221",
+              "name": "民事诉讼法",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 107,
+                "volume": 111
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW0211",
+              "name": "知识产权法",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "LAW5101",
+              "name": "法理学（二）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW5101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0291",
+              "name": "法律职业伦理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW2121",
+              "name": "劳动与社会保障法（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW2121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0231",
+              "name": "刑事诉讼法",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 107–108；原分册 PDF 111–112",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              107,
+              108
+            ],
+            "volume": [
+              111,
+              112
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 18.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 18.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "LAW0241",
+              "name": "公司法",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0321",
+              "name": "刑法分论",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "LAW0331",
+              "name": "债法",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW2102",
+              "name": "国际经济法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW2102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0251",
+              "name": "物权法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0261",
+              "name": "侵权责任法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW2112",
+              "name": "国际私法",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW2112",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5351",
+              "name": "科技法",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW5351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 108；原分册 PDF 112",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              108
+            ],
+            "volume": [
+              112
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 27.0,
+          "electiveMinCredits": 27.0,
+          "totalMinCredits": 27.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "LAW0371",
+              "name": "民商法诊所",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5471",
+              "name": "学术规范与论文写作",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "LAW5092",
+              "name": "财税法",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5092",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0361",
+              "name": "婚姻家庭继承法",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5322",
+              "name": "金融法",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5322",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 108,
+                "volume": 112
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5401",
+              "name": "劳动与社会保障法（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5251",
+              "name": "证据法",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5281",
+              "name": "中国法律思想史",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5482",
+              "name": "国际商法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5482",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5341",
+              "name": "竞争法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0271",
+              "name": "破产法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0091",
+              "name": "人权法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0281",
+              "name": "证券法",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0341",
+              "name": "中华民族共同体概论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5041",
+              "name": "德国民法概论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5111",
+              "name": "法律经济学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5011",
+              "name": "法律社会学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5131",
+              "name": "法律英语",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5361",
+              "name": "国际知识产权法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0111",
+              "name": "人工智能法学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0003",
+              "name": "人工智能知识产权法律前沿",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0101",
+              "name": "数字法学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5421",
+              "name": "外国法制史",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0121",
+              "name": "网络安全法学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5431",
+              "name": "网络知识产权法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0351",
+              "name": "刑法理论与实务",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0141",
+              "name": "法律人工智能系统实验",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW3551",
+              "name": "法律实务",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0401",
+              "name": "公务员法实务",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5021",
+              "name": "环境法诊所",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0391",
+              "name": "监察法实务",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW3541",
+              "name": "立法（虚拟仿真实验）法律诊所",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0151",
+              "name": "司法大数据前沿应用与实践",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "LAW5451",
+              "name": "刑法诊所",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5451",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW5261",
+              "name": "知识产权法诊所",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0381",
+              "name": "仲裁法实务",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 109,
+                "volume": 113
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 108–109；原分册 PDF 112–113",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              108,
+              109
+            ],
+            "volume": [
+              112,
+              113
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 17.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 17.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "LAW0521",
+              "name": "法学导论（法学导引）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW3512",
+              "name": "毕业实习",
+              "credits": 6.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW3512",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "LAW3523",
+              "name": "毕业论文",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW3523",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "128"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 110；原分册 PDF 114",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              110
+            ],
+            "volume": [
+              114
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 3.0,
+          "electiveMinCredits": 3.0,
+          "totalMinCredits": 3.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "LAW0301",
+              "name": "创新创业课社会实践（认知实习）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "LAW0301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "LAW5411",
+              "name": "世界贸易组织法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW5411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0061",
+              "name": "国际法律竞赛",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "LAW0071",
+              "name": "世界贸易组织(WTO)法模拟竞赛",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "LAW0071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 110；原分册 PDF 114",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              110
+            ],
+            "volume": [
+              114
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 27.0,
+          "options": [
+            "LAW0371",
+            "LAW5471",
+            "LAW5092",
+            "LAW0361",
+            "LAW5322",
+            "LAW5401",
+            "LAW5251",
+            "LAW5281",
+            "LAW5482",
+            "LAW5341",
+            "LAW0271",
+            "LAW0091",
+            "LAW0281",
+            "LAW0341",
+            "LAW5041",
+            "LAW5111",
+            "LAW5011",
+            "LAW5131",
+            "LAW5361",
+            "LAW0111",
+            "LAW0003",
+            "LAW0101",
+            "LAW5421",
+            "LAW0121",
+            "LAW5431",
+            "LAW0351",
+            "LAW0141",
+            "LAW3551",
+            "LAW0401",
+            "LAW5021",
+            "LAW0391",
+            "LAW3541",
+            "LAW0151",
+            "LAW5451",
+            "LAW5261",
+            "LAW0381"
+          ],
+          "optionKeys": [
+            "LAW0371",
+            "LAW5471",
+            "LAW5092",
+            "LAW0361",
+            "LAW5322",
+            "LAW5401",
+            "LAW5251",
+            "LAW5281",
+            "LAW5482",
+            "LAW5341",
+            "LAW0271",
+            "LAW0091",
+            "LAW0281",
+            "LAW0341",
+            "LAW5041",
+            "LAW5111",
+            "LAW5011",
+            "LAW5131",
+            "LAW5361",
+            "LAW0111",
+            "LAW0003",
+            "LAW0101",
+            "LAW5421",
+            "LAW0121",
+            "LAW5431",
+            "LAW0351",
+            "LAW0141",
+            "LAW3551",
+            "LAW0401",
+            "LAW5021",
+            "LAW0391",
+            "LAW3541",
+            "LAW0151",
+            "LAW5451",
+            "LAW5261",
+            "LAW0381"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 108–109；原分册 PDF 112–113",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              108,
+              109
+            ],
+            "volume": [
+              112,
+              113
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 3.0,
+          "options": [
+            "LAW0301",
+            "LAW5411",
+            "LAW0061",
+            "LAW0071"
+          ],
+          "optionKeys": [
+            "LAW0301",
+            "LAW5411",
+            "LAW0061",
+            "LAW0071"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 110；原分册 PDF 114",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              110
+            ],
+            "volume": [
+              114
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "法学导论（法学导引）",
+          "credits": 3.0,
+          "semester": 1,
+          "code": "LAW0521",
+          "courseKey": "LAW0521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 110,
+            "volume": 114
+          }
+        },
+        {
+          "name": "毕业实习",
+          "credits": 6.0,
+          "semester": 7,
+          "code": "LAW3512",
+          "courseKey": "LAW3512",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 110,
+            "volume": 114
+          }
+        },
+        {
+          "name": "毕业论文",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "LAW3523",
+          "courseKey": "LAW3523",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 110,
+            "volume": 114
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 106,
+            "volume": 110
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 104,
+              "volume": 108
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 104,
+              "volume": 108
+            }
+          },
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 104,
+              "volume": 108
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 104,
+              "volume": 108
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 104,
+              "volume": 108
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 104,
+              "volume": 108
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            104,
+            105
+          ],
+          "volume": [
+            108,
+            109
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 81,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

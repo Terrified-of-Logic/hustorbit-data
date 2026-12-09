@@ -1,0 +1,5876 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09",
+  "scope": {
+    "cohort": 2026,
+    "source": "data/hust/index.json",
+    "planRecords": 177,
+    "plans": 166,
+    "excluded": [
+      {
+        "path": "计算机科学与技术学院/院级资料/培养方案/计算机科学与技术学院_2026级本科培养方案.pdf",
+        "reason": "source_volume"
+      },
+      {
+        "path": "环境科学与工程学院/建筑环境与能源应用工程/培养方案/环境科学与工程学院_建筑环境与能源应用工程_2026级本科培养方案_学院发布版.pdf",
+        "reason": "duplicate_college_release"
+      },
+      {
+        "path": "环境科学与工程学院/环境工程/培养方案/环境科学与工程学院_环境工程_2026级本科培养方案_学院发布版.pdf",
+        "reason": "duplicate_college_release"
+      },
+      {
+        "path": "环境科学与工程学院/给排水科学与工程/培养方案/环境科学与工程学院_给排水科学与工程_2026级本科培养方案_学院发布版.pdf",
+        "reason": "duplicate_college_release"
+      },
+      {
+        "path": "环境科学与工程学院/环境科学与工程类（智慧环境启明实验班）/培养方案/环境科学与工程学院_智慧环境启明实验班_2026级本科培养方案.pdf",
+        "reason": "duplicate_college_release"
+      },
+      {
+        "path": "校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+        "reason": "source_volume"
+      },
+      {
+        "path": "校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+        "reason": "source_volume"
+      },
+      {
+        "path": "校级文件/院级资料/培养方案/2026级培养方案-土建环分册（定稿）.pdf",
+        "reason": "source_volume"
+      },
+      {
+        "path": "校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "reason": "source_volume"
+      },
+      {
+        "path": "校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "reason": "source_volume"
+      },
+      {
+        "path": "校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+        "reason": "source_volume"
+      }
+    ]
+  },
+  "summary": {
+    "converted": 166,
+    "published": 163,
+    "pendingReview": 3,
+    "machineVerified": 163,
+    "needsReview": 3,
+    "v1Compatible": 146
+  },
+  "curricula": [
+    {
+      "id": "cur-2026-100601K-4081-standard",
+      "college": "临床学院",
+      "major": "中西医临床医学",
+      "majorCode": "100601K",
+      "programTitle": "中西医临床医学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/中西医临床医学/培养方案/临床学院_中西医临床医学_2026级本科培养方案.pdf",
+      "sha256": "d260d4c222ec44221361e86a7efc3947d3b3746d08e790941344bf44893d155b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 185,
+        "end": 207
+      },
+      "printedPages": {
+        "start": 181,
+        "end": 203
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 23
+      },
+      "modules": 8,
+      "courses": 120,
+      "electiveGroups": 4,
+      "practice": 17,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 4,
+      "json": "data/academic/curricula/临床学院/cur-2026-100601K-4081-standard.json"
+    },
+    {
+      "id": "cur-2026-100201K-4081-v01",
+      "college": "临床学院",
+      "major": "临床医学",
+      "majorCode": "100201K",
+      "programTitle": "临床医学（MBBS）",
+      "direction": "MBBS",
+      "cohort": 2026,
+      "durationYears": 6,
+      "maxSemester": 12,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/临床医学/培养方案/临床学院_临床医学（MBBS）_2026级本科培养方案.pdf",
+      "sha256": "41c3b68af1c48675c03bcee0ce963cb9850cfb22a0160814fe7dfdb1b74590ea",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 102,
+        "end": 118
+      },
+      "printedPages": {
+        "start": 98,
+        "end": 114
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 4,
+      "courses": 75,
+      "electiveGroups": 1,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 10,
+      "json": "data/academic/curricula/临床学院/cur-2026-100201K-4081-v01.json"
+    },
+    {
+      "id": "cur-2026-100201K-4081-v02",
+      "college": "临床学院",
+      "major": "临床医学",
+      "majorCode": "100201K",
+      "programTitle": "临床医学（五年制中德实验班）",
+      "direction": "五年制中德实验班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/临床医学/培养方案/临床学院_临床医学（五年制中德实验班）_2026级本科培养方案.pdf",
+      "sha256": "c273dbf267d74ebc88dba8c7414c6417edca44abc3d28bd6960cc52302d4131d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 59,
+        "end": 81
+      },
+      "printedPages": {
+        "start": 55,
+        "end": 77
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 23
+      },
+      "modules": 8,
+      "courses": 133,
+      "electiveGroups": 4,
+      "practice": 15,
+      "status": "pending_review",
+      "reviewStatus": "needs_review",
+      "issues": 11,
+      "json": "data/academic/curricula/临床学院/cur-2026-100201K-4081-v02.json"
+    },
+    {
+      "id": "cur-2026-100201K-4081-v03",
+      "college": "临床学院",
+      "major": "临床医学",
+      "majorCode": "100201K",
+      "programTitle": "临床医学（五年制）",
+      "direction": "五年制",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/临床医学/培养方案/临床学院_临床医学（五年制）_2026级本科培养方案.pdf",
+      "sha256": "a5fb8abc920b20a120530926740c66d28b6f88c26137049bc9911581299c1fd8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 82,
+        "end": 101
+      },
+      "printedPages": {
+        "start": 78,
+        "end": 97
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 7,
+      "courses": 82,
+      "electiveGroups": 3,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/临床学院/cur-2026-100201K-4081-v03.json"
+    },
+    {
+      "id": "cur-2026-100201K-4081-v04",
+      "college": "临床学院",
+      "major": "临床医学",
+      "majorCode": "100201K",
+      "programTitle": "临床医学（八年制）",
+      "direction": "八年制",
+      "cohort": 2026,
+      "durationYears": 8,
+      "maxSemester": 16,
+      "degree": "医学学士、临床医学博士专业学位",
+      "file": "data/hust/临床学院/临床医学/培养方案/临床学院_临床医学（八年制）_2026级本科培养方案.pdf",
+      "sha256": "3eb6cab7218d13c3bd796865086b6a87a18efecbf6abafcf467379e55a943366",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 5,
+        "end": 35
+      },
+      "printedPages": {
+        "start": 1,
+        "end": 31
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 31
+      },
+      "modules": 8,
+      "courses": 202,
+      "electiveGroups": 4,
+      "practice": 15,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 5,
+      "json": "data/academic/curricula/临床学院/cur-2026-100201K-4081-v04.json"
+    },
+    {
+      "id": "cur-2026-100201K-4081-v05",
+      "college": "临床学院",
+      "major": "临床医学",
+      "majorCode": "100201K",
+      "programTitle": "临床医学（卓越医师启明实验班）",
+      "direction": "卓越医师启明实验班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/临床医学/培养方案/临床学院_临床医学（卓越医师启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "33922ae3c3a4bf790586a056c21c7dd4699c7257798000ffd034f25c291b8727",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 36,
+        "end": 58
+      },
+      "printedPages": {
+        "start": 32,
+        "end": 54
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 23
+      },
+      "modules": 7,
+      "courses": 86,
+      "electiveGroups": 3,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/临床学院/cur-2026-100201K-4081-v05.json"
+    },
+    {
+      "id": "cur-2026-100207TK-4081-standard",
+      "college": "临床学院",
+      "major": "儿科学",
+      "majorCode": "100207TK",
+      "programTitle": "儿科学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/儿科学/培养方案/临床学院_儿科学_2026级本科培养方案.pdf",
+      "sha256": "faa437ca6387e566ba6ec9c2ba5d4e78f8e6ac186c3f0e6ec5058a51219eed49",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 119,
+        "end": 140
+      },
+      "printedPages": {
+        "start": 115,
+        "end": 136
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 22
+      },
+      "modules": 8,
+      "courses": 113,
+      "electiveGroups": 4,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 3,
+      "json": "data/academic/curricula/临床学院/cur-2026-100207TK-4081-standard.json"
+    },
+    {
+      "id": "cur-2026-100203TK-4081-standard",
+      "college": "临床学院",
+      "major": "医学影像学",
+      "majorCode": "100203TK",
+      "programTitle": "医学影像学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/医学影像学/培养方案/临床学院_医学影像学_2026级本科培养方案.pdf",
+      "sha256": "0e89e4744a7b991cd31b224d4e497ddce89caa7b19d0cc4b614658edeab24320",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 141,
+        "end": 160
+      },
+      "printedPages": {
+        "start": 137,
+        "end": 156
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 89,
+      "electiveGroups": 4,
+      "practice": 16,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/临床学院/cur-2026-100203TK-4081-standard.json"
+    },
+    {
+      "id": "cur-2026-101001-4081-standard",
+      "college": "临床学院",
+      "major": "医学检验技术",
+      "majorCode": "101001",
+      "programTitle": "医学检验技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/临床学院/医学检验技术/培养方案/临床学院_医学检验技术_2026级本科培养方案.pdf",
+      "sha256": "cd2c8859e0207b1a94b7516a6ca66ba4df847854da12371d38159304c0f76cb5",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 224,
+        "end": 239
+      },
+      "printedPages": {
+        "start": 220,
+        "end": 235
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 70,
+      "electiveGroups": 3,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/临床学院/cur-2026-101001-4081-standard.json"
+    },
+    {
+      "id": "cur-2026-100202TK-4081-standard",
+      "college": "临床学院",
+      "major": "麻醉学",
+      "majorCode": "100202TK",
+      "programTitle": "麻醉学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/临床学院/麻醉学/培养方案/临床学院_麻醉学_2026级本科培养方案.pdf",
+      "sha256": "707bc13bfa312b5026c36020b651140bec01ccb34649beb8a1ad21c1e44a6a9c",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 161,
+        "end": 184
+      },
+      "printedPages": {
+        "start": 157,
+        "end": 180
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 24
+      },
+      "modules": 8,
+      "courses": 119,
+      "electiveGroups": 4,
+      "practice": 19,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/临床学院/cur-2026-100202TK-4081-standard.json"
+    },
+    {
+      "id": "cur-2026-080717T-5b23-standard",
+      "college": "人工智能与自动化学院",
+      "major": "人工智能",
+      "majorCode": "080717T",
+      "programTitle": "人工智能",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能_2026级本科培养方案.pdf",
+      "sha256": "0a2cad685e4d7cca5987487c91dcb9b1693cccc724d231279a3cdeb69980b972",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 294,
+        "end": 309
+      },
+      "printedPages": {
+        "start": 290,
+        "end": 305
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 8,
+      "courses": 101,
+      "electiveGroups": 4,
+      "practice": 17,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人工智能与自动化学院/cur-2026-080717T-5b23-standard.json"
+    },
+    {
+      "id": "cur-2026-080717T-5b23-v02",
+      "college": "人工智能与自动化学院",
+      "major": "人工智能",
+      "majorCode": "080717T",
+      "programTitle": "人工智能（具身交互智能启明实验班）",
+      "direction": "具身交互智能启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/人工智能与自动化学院/人工智能/培养方案/人工智能与自动化学院_人工智能（具身交互智能启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "f4407551fe945212114f1b806f770f6cad919f29d2cc462b13248b7bad6e76e0",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 310,
+        "end": 330
+      },
+      "printedPages": {
+        "start": 306,
+        "end": 326
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 21
+      },
+      "modules": 8,
+      "courses": 91,
+      "electiveGroups": 4,
+      "practice": 17,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人工智能与自动化学院/cur-2026-080717T-5b23-v02.json"
+    },
+    {
+      "id": "cur-2026-101011T-5b23-standard",
+      "college": "人工智能与自动化学院",
+      "major": "智能医学工程",
+      "majorCode": "101011T",
+      "programTitle": "智能医学工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/人工智能与自动化学院/智能医学工程/培养方案/人工智能与自动化学院_智能医学工程_2026级本科培养方案.pdf",
+      "sha256": "49b6adf45bd39c2f10a13410fc435e1b03f70b066d5d09e538e4831cd5d15dd7",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 366,
+        "end": 380
+      },
+      "printedPages": {
+        "start": 362,
+        "end": 376
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 91,
+      "electiveGroups": 4,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人工智能与自动化学院/cur-2026-101011T-5b23-standard.json"
+    },
+    {
+      "id": "cur-2026-080801-5b23-standard",
+      "college": "人工智能与自动化学院",
+      "major": "自动化",
+      "majorCode": "080801",
+      "programTitle": "自动化",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/人工智能与自动化学院/自动化/培养方案/人工智能与自动化学院_自动化_2026级本科培养方案.pdf",
+      "sha256": "3a7f3fddd7fc2d8bb3efbd11e5a9b7cf9a6392759f8fb7da1f002e194d503e2a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 331,
+        "end": 345
+      },
+      "printedPages": {
+        "start": 327,
+        "end": 341
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 99,
+      "electiveGroups": 4,
+      "practice": 18,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人工智能与自动化学院/cur-2026-080801-5b23-standard.json"
+    },
+    {
+      "id": "cur-2026-080801-5b23-v02",
+      "college": "人工智能与自动化学院",
+      "major": "自动化",
+      "majorCode": "080801",
+      "programTitle": "自动化（无人系统启明实验班）",
+      "direction": "无人系统启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/人工智能与自动化学院/自动化/培养方案/人工智能与自动化学院_自动化（无人系统启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "f671245ae80a29290b6be2a6626886cc8741af0b841a81ebee7b447c0f97bfa1",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 346,
+        "end": 365
+      },
+      "printedPages": {
+        "start": 342,
+        "end": 361
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 96,
+      "electiveGroups": 4,
+      "practice": 17,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人工智能与自动化学院/cur-2026-080801-5b23-v02.json"
+    },
+    {
+      "id": "cur-2026-050103-ff71-standard",
+      "college": "人文学院",
+      "major": "汉语国际教育",
+      "majorCode": "050103",
+      "programTitle": "汉语国际教育",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/人文学院/汉语国际教育/培养方案/人文学院_汉语国际教育_2026级本科培养方案.pdf",
+      "sha256": "3476bc85311be230a6b741823556464479fdeb6a874663f60f36ac12118405d7",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 93,
+        "end": 106
+      },
+      "printedPages": {
+        "start": 89,
+        "end": 102
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 66,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人文学院/cur-2026-050103-ff71-standard.json"
+    },
+    {
+      "id": "cur-2026-050101-ff71-standard",
+      "college": "人文学院",
+      "major": "汉语言文学",
+      "majorCode": "050101",
+      "programTitle": "汉语言文学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/人文学院/汉语言文学/培养方案/人文学院_汉语言文学_2026级本科培养方案.pdf",
+      "sha256": "8d4b49eb125767ed5e2ef8e604fc81724304b5dc46621291e8d22074dc832d0a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 60,
+        "end": 74
+      },
+      "printedPages": {
+        "start": 56,
+        "end": 70
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 71,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人文学院/cur-2026-050101-ff71-standard.json"
+    },
+    {
+      "id": "cur-2026-050101-ff71-v02",
+      "college": "人文学院",
+      "major": "汉语言文学",
+      "majorCode": "050101",
+      "programTitle": "汉语言文学（强基计划实验班，古文字学方向）",
+      "direction": "强基计划实验班，古文字学方向",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/人文学院/汉语言文学/培养方案/人文学院_汉语言文学（强基计划实验班，古文字学方向）_2026级本科培养方案.pdf",
+      "sha256": "67acbc6a4882e3ed6205c7760285cb19bbaf74ff419ff10830a8b7c935fffeca",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 75,
+        "end": 92
+      },
+      "printedPages": {
+        "start": 71,
+        "end": 88
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 72,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/人文学院/cur-2026-050101-ff71-v02.json"
+    },
+    {
+      "id": "cur-2026-040202K-1732-v01",
+      "college": "体育学院",
+      "major": "运动训练",
+      "majorCode": "040202K",
+      "programTitle": "运动训练（冠军班）",
+      "direction": "冠军班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "教育学学士",
+      "file": "data/hust/体育学院/运动训练/培养方案/体育学院_运动训练（冠军班）_2026级本科培养方案.pdf",
+      "sha256": "317257d36393ea0982f588a061f91219f5618ba5525a63a366e116143b7f6c02",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 562,
+        "end": 573
+      },
+      "printedPages": {
+        "start": 558,
+        "end": 569
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 8,
+      "courses": 50,
+      "electiveGroups": 1,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/体育学院/cur-2026-040202K-1732-v01.json"
+    },
+    {
+      "id": "cur-2026-040202K-1732-v02",
+      "college": "体育学院",
+      "major": "运动训练",
+      "majorCode": "040202K",
+      "programTitle": "运动训练（创新班）",
+      "direction": "创新班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "教育学学士",
+      "file": "data/hust/体育学院/运动训练/培养方案/体育学院_运动训练（创新班）_2026级本科培养方案.pdf",
+      "sha256": "9794d2815d5807e68a9b4f66ab6d626e32bfd49bc267784173addfcff32e6733",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 574,
+        "end": 586
+      },
+      "printedPages": {
+        "start": 570,
+        "end": 582
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 63,
+      "electiveGroups": 2,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/体育学院/cur-2026-040202K-1732-v02.json"
+    },
+    {
+      "id": "cur-2026-080705-b8f6-standard",
+      "college": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "majorCode": "080705",
+      "programTitle": "光电信息科学与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程_2026级本科培养方案.pdf",
+      "sha256": "c8079380f2260ee6a56346c7c31e0962d76caa10200151982a0868a43ccca638",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 143,
+        "end": 161
+      },
+      "printedPages": {
+        "start": 139,
+        "end": 157
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 8,
+      "courses": 140,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/光学与电子信息学院/cur-2026-080705-b8f6-standard.json"
+    },
+    {
+      "id": "cur-2026-080705-b8f6-v02",
+      "college": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "majorCode": "080705",
+      "programTitle": "光电信息科学与工程（中法班）",
+      "direction": "中法班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（中法班）_2026级本科培养方案.pdf",
+      "sha256": "f0bbcd7e3701704447b7288e48b0fa33522c997041891b109ffcc9a94f14df8f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 187,
+        "end": 206
+      },
+      "printedPages": {
+        "start": 183,
+        "end": 202
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 142,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/光学与电子信息学院/cur-2026-080705-b8f6-v02.json"
+    },
+    {
+      "id": "cur-2026-080705-b8f6-v03",
+      "college": "光学与电子信息学院",
+      "major": "光电信息科学与工程",
+      "majorCode": "080705",
+      "programTitle": "光电信息科学与工程（光电融合芯片启明实验班）",
+      "direction": "光电融合芯片启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/光学与电子信息学院/光电信息科学与工程/培养方案/光学与电子信息学院_光电信息科学与工程（光电融合芯片启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "7536f4fc18f463c132aff882626563dcf5f0f1509c0e24d07e7b8d9c984cf641",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 162,
+        "end": 186
+      },
+      "printedPages": {
+        "start": 158,
+        "end": 182
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 25
+      },
+      "modules": 7,
+      "courses": 142,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/光学与电子信息学院/cur-2026-080705-b8f6-v03.json"
+    },
+    {
+      "id": "cur-2026-100401K-e1fc-standard",
+      "college": "公共卫生学院",
+      "major": "预防医学",
+      "majorCode": "100401K",
+      "programTitle": "预防医学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/公共卫生学院/预防医学/培养方案/公共卫生学院_预防医学_2026级本科培养方案.pdf",
+      "sha256": "fe36c2539f2edd752b595cf0fa777bb931c5c0c1cd2302b9a064c608b6d0c2b9",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 304,
+        "end": 321
+      },
+      "printedPages": {
+        "start": 300,
+        "end": 317
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 8,
+      "courses": 81,
+      "electiveGroups": 4,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/公共卫生学院/cur-2026-100401K-e1fc-standard.json"
+    },
+    {
+      "id": "cur-2026-100401K-e1fc-v02",
+      "college": "公共卫生学院",
+      "major": "预防医学",
+      "majorCode": "100401K",
+      "programTitle": "预防医学（启明实验班）",
+      "direction": "启明实验班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/公共卫生学院/预防医学/培养方案/公共卫生学院_预防医学（启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "e67b10570776ff5954946bf627212e3e3d7b2ab4665c9de0f033c0f05971cf4c",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 284,
+        "end": 303
+      },
+      "printedPages": {
+        "start": 280,
+        "end": 299
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 84,
+      "electiveGroups": 4,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/公共卫生学院/cur-2026-100401K-e1fc-v02.json"
+    },
+    {
+      "id": "cur-2026-120401-7635-standard",
+      "college": "公共管理学院",
+      "major": "公共事业管理",
+      "majorCode": "120401",
+      "programTitle": "公共事业管理",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/公共管理学院/公共事业管理/培养方案/公共管理学院_公共事业管理_2026级本科培养方案.pdf",
+      "sha256": "1f69ce850acc27b6960d636666927b921498a9c6c832c1b96ee1adf863032426",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 121,
+        "end": 133
+      },
+      "printedPages": {
+        "start": 117,
+        "end": 129
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 6,
+      "courses": 61,
+      "electiveGroups": 2,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/公共管理学院/cur-2026-120401-7635-standard.json"
+    },
+    {
+      "id": "cur-2026-120402-7635-standard",
+      "college": "公共管理学院",
+      "major": "行政管理",
+      "majorCode": "120402",
+      "programTitle": "行政管理",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/公共管理学院/行政管理/培养方案/公共管理学院_行政管理_2026级本科培养方案.pdf",
+      "sha256": "d93c47e9d3a0739cdc592b826449cbafa83aa84118a99f624fe293da62cfeffb",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 134,
+        "end": 145
+      },
+      "printedPages": {
+        "start": 130,
+        "end": 141
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 6,
+      "courses": 59,
+      "electiveGroups": 2,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/公共管理学院/cur-2026-120402-7635-standard.json"
+    },
+    {
+      "id": "cur-2026-070301-b3aa-standard",
+      "college": "化学与化工学院",
+      "major": "化学",
+      "majorCode": "070301",
+      "programTitle": "化学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/化学与化工学院/化学/培养方案/化学与化工学院_化学_2026级本科培养方案.pdf",
+      "sha256": "547776fb79e32c9feea52cddb017cdf02140dd338f2ab297b25d68afdc12e44f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 180,
+        "end": 192
+      },
+      "printedPages": {
+        "start": 176,
+        "end": 188
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 84,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/化学与化工学院/cur-2026-070301-b3aa-standard.json"
+    },
+    {
+      "id": "cur-2026-070301-b3aa-v02",
+      "college": "化学与化工学院",
+      "major": "化学",
+      "majorCode": "070301",
+      "programTitle": "化学（强基计划实验班）",
+      "direction": "强基计划实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/化学与化工学院/化学/培养方案/化学与化工学院_化学（强基计划实验班）_2026级本科培养方案.pdf",
+      "sha256": "db27c1bd28ca78e2964c9c0f94f09cd02541ec284da9c77487da5d3caab000be",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 215,
+        "end": 236
+      },
+      "printedPages": {
+        "start": 211,
+        "end": 232
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 22
+      },
+      "modules": 8,
+      "courses": 81,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/化学与化工学院/cur-2026-070301-b3aa-v02.json"
+    },
+    {
+      "id": "cur-2026-070301-b3aa-v03",
+      "college": "化学与化工学院",
+      "major": "化学",
+      "majorCode": "070301",
+      "programTitle": "化学（拔尖基地启明实验班）",
+      "direction": "拔尖基地启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/化学与化工学院/化学/培养方案/化学与化工学院_化学（拔尖基地启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "f2997bbddc90a9d7570ad5322a83335d1673f3e2b6d35bab62c2548482c34029",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 193,
+        "end": 214
+      },
+      "printedPages": {
+        "start": 189,
+        "end": 210
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 22
+      },
+      "modules": 8,
+      "courses": 85,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/化学与化工学院/cur-2026-070301-b3aa-v03.json"
+    },
+    {
+      "id": "cur-2026-070302-b3aa-standard",
+      "college": "化学与化工学院",
+      "major": "应用化学",
+      "majorCode": "070302",
+      "programTitle": "应用化学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/化学与化工学院/应用化学/培养方案/化学与化工学院_应用化学_2026级本科培养方案.pdf",
+      "sha256": "9e987b86d506c00ac70cd71230747e5629e1d09989f96ae6e8ccad996497d8d2",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 166,
+        "end": 179
+      },
+      "printedPages": {
+        "start": 162,
+        "end": 175
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 8,
+      "courses": 92,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/化学与化工学院/cur-2026-070302-b3aa-standard.json"
+    },
+    {
+      "id": "cur-2026-120102-8c9e-standard",
+      "college": "医药卫生管理学院",
+      "major": "信息管理与信息系统",
+      "majorCode": "120102",
+      "programTitle": "信息管理与信息系统",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/医药卫生管理学院/信息管理与信息系统/培养方案/医药卫生管理学院_信息管理与信息系统_2026级本科培养方案.pdf",
+      "sha256": "27d0580d7743a035aa7788a343115d46a531c4910fa7de59f18c46bc8b201baa",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 499,
+        "end": 515
+      },
+      "printedPages": {
+        "start": 495,
+        "end": 511
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 8,
+      "courses": 60,
+      "electiveGroups": 4,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/医药卫生管理学院/cur-2026-120102-8c9e-standard.json"
+    },
+    {
+      "id": "cur-2026-120401-8c9e-standard",
+      "college": "医药卫生管理学院",
+      "major": "公共事业管理",
+      "majorCode": "120401",
+      "programTitle": "公共事业管理",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/医药卫生管理学院/公共事业管理/培养方案/医药卫生管理学院_公共事业管理_2026级本科培养方案.pdf",
+      "sha256": "e27db441ab8690faa639bb1b226abd960e1592fd5bd0484cdd84b7e54305b6bd",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 483,
+        "end": 498
+      },
+      "printedPages": {
+        "start": 479,
+        "end": 494
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 8,
+      "courses": 60,
+      "electiveGroups": 4,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/医药卫生管理学院/cur-2026-120401-8c9e-standard.json"
+    },
+    {
+      "id": "cur-2026-100301K-1541-standard",
+      "college": "口腔医学院",
+      "major": "口腔医学",
+      "majorCode": "100301K",
+      "programTitle": "口腔医学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/口腔医学院/口腔医学/培养方案/口腔医学院_口腔医学_2026级本科培养方案.pdf",
+      "sha256": "683f50446b7cab023eae6004c54dc774ce8636fddc3393be62cfac044572cf3d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 208,
+        "end": 223
+      },
+      "printedPages": {
+        "start": 204,
+        "end": 219
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 8,
+      "courses": 90,
+      "electiveGroups": 4,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/口腔医学院/cur-2026-100301K-1541-standard.json"
+    },
+    {
+      "id": "cur-2026-010101-bc59-standard",
+      "college": "哲学学院",
+      "major": "哲学",
+      "majorCode": "010101",
+      "programTitle": "哲学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "哲学学士",
+      "file": "data/hust/哲学学院/哲学/培养方案/哲学学院_哲学_2026级本科培养方案.pdf",
+      "sha256": "157b438dd6824334a23e5bd7a0c13b8d026e631e703c4cbe0178f30d0c376f5e",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 31,
+        "end": 44
+      },
+      "printedPages": {
+        "start": 27,
+        "end": 40
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 73,
+      "electiveGroups": 3,
+      "practice": 2,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/哲学学院/cur-2026-010101-bc59-standard.json"
+    },
+    {
+      "id": "cur-2026-010101-bc59-v02",
+      "college": "哲学学院",
+      "major": "哲学",
+      "majorCode": "010101",
+      "programTitle": "哲学（强基计划实验班）",
+      "direction": "强基计划实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "哲学学士",
+      "file": "data/hust/哲学学院/哲学/培养方案/哲学学院_哲学（强基计划实验班）_2026级本科培养方案.pdf",
+      "sha256": "d90f8626a5c9f94b3c4527793a66704aa5e2ea45933195677ef4660cfc4f1f33",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 45,
+        "end": 59
+      },
+      "printedPages": {
+        "start": 41,
+        "end": 55
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 73,
+      "electiveGroups": 3,
+      "practice": 2,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/哲学学院/cur-2026-010101-bc59-v02.json"
+    },
+    {
+      "id": "cur-2026-081802-f8ca-standard",
+      "college": "土木与水利工程学院",
+      "major": "交通工程",
+      "majorCode": "081802",
+      "programTitle": "交通工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/土木与水利工程学院/交通工程/培养方案/土木与水利工程学院_交通工程_2026级本科培养方案.pdf",
+      "sha256": "2465e6bcdab866f9a89df8781ddd4e1e68036d6eb203679176f99ec4c822493a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 61,
+        "end": 77
+      },
+      "printedPages": {
+        "start": 57,
+        "end": 73
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 85,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/土木与水利工程学院/cur-2026-081802-f8ca-standard.json"
+    },
+    {
+      "id": "cur-2026-081001-f8ca-standard",
+      "college": "土木与水利工程学院",
+      "major": "土木工程",
+      "majorCode": "081001",
+      "programTitle": "土木工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/土木与水利工程学院/土木工程/培养方案/土木与水利工程学院_土木工程_2026级本科培养方案.pdf",
+      "sha256": "50b860c5df231e6486adb3912dc31a3f937be17152fb672ac8903326178972cc",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 18,
+        "end": 31
+      },
+      "printedPages": {
+        "start": 14,
+        "end": 27
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 64,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/土木与水利工程学院/cur-2026-081001-f8ca-standard.json"
+    },
+    {
+      "id": "cur-2026-120103-f8ca-standard",
+      "college": "土木与水利工程学院",
+      "major": "工程管理",
+      "majorCode": "120103",
+      "programTitle": "工程管理",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/土木与水利工程学院/工程管理/培养方案/土木与水利工程学院_工程管理_2026级本科培养方案.pdf",
+      "sha256": "e284b7ebc7b8495d1a4aa9da9fac0f9405b708b15230e0aab57fd9a777c3f6f5",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 5,
+        "end": 17
+      },
+      "printedPages": {
+        "start": 1,
+        "end": 13
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 7,
+      "courses": 61,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/土木与水利工程学院/cur-2026-120103-f8ca-standard.json"
+    },
+    {
+      "id": "cur-2026-081008T-f8ca-standard",
+      "college": "土木与水利工程学院",
+      "major": "智能建造",
+      "majorCode": "081008T",
+      "programTitle": "智能建造",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/土木与水利工程学院/智能建造/培养方案/土木与水利工程学院_智能建造_2026级本科培养方案.pdf",
+      "sha256": "8a7481037927dc954cec6b01f85135cdc02204c8c97059027ae155cdd03ffec8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 32,
+        "end": 44
+      },
+      "printedPages": {
+        "start": 28,
+        "end": 40
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 7,
+      "courses": 58,
+      "electiveGroups": 3,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/土木与水利工程学院/cur-2026-081008T-f8ca-standard.json"
+    },
+    {
+      "id": "cur-2026-081008T-f8ca-v02",
+      "college": "土木与水利工程学院",
+      "major": "智能建造",
+      "majorCode": "081008T",
+      "programTitle": "智能建造（启明实验班）",
+      "direction": "启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/土木与水利工程学院/智能建造/培养方案/土木与水利工程学院_智能建造（启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "ab46054dae9c080cbc85b3b71bd20e5ec5568f22ec94b7895d6239f0ffaabaf8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 45,
+        "end": 60
+      },
+      "printedPages": {
+        "start": 41,
+        "end": 56
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 60,
+      "electiveGroups": 3,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/土木与水利工程学院/cur-2026-081008T-f8ca-v02.json"
+    },
+    {
+      "id": "cur-2026-081101-f8ca-standard",
+      "college": "土木与水利工程学院",
+      "major": "水利水电工程",
+      "majorCode": "081101",
+      "programTitle": "水利水电工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/土木与水利工程学院/水利水电工程/培养方案/土木与水利工程学院_水利水电工程_2026级本科培养方案.pdf",
+      "sha256": "6331ad587d216c4d1801b8479f04e6bfd4ad8f03e5db9039cbc806d95eff4340",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 78,
+        "end": 92
+      },
+      "printedPages": {
+        "start": 74,
+        "end": 88
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 71,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/土木与水利工程学院/cur-2026-081101-f8ca-standard.json"
+    },
+    {
+      "id": "cur-2026-100101K-ba14-standard",
+      "college": "基础医学院",
+      "major": "基础医学",
+      "majorCode": "100101K",
+      "programTitle": "基础医学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/基础医学院/基础医学/培养方案/基础医学院_基础医学_2026级本科培养方案.pdf",
+      "sha256": "89af09d729346b073699e1543ce9a9ee30d0b227e494f453ffc6cd60ede85324",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 265,
+        "end": 283
+      },
+      "printedPages": {
+        "start": 261,
+        "end": 279
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 7,
+      "courses": 95,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/基础医学院/cur-2026-100101K-ba14-standard.json"
+    },
+    {
+      "id": "cur-2026-100101K-ba14-v02",
+      "college": "基础医学院",
+      "major": "基础医学",
+      "majorCode": "100101K",
+      "programTitle": "基础医学（强基计划实验班）",
+      "direction": "强基计划实验班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/基础医学院/基础医学/培养方案/基础医学院_基础医学（强基计划实验班）_2026级本科培养方案.pdf",
+      "sha256": "0fd5fa54cdf406e5ae84912f55fb6a0aded1e816ed3bdb056c1139013fa10bc7",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 240,
+        "end": 264
+      },
+      "printedPages": {
+        "start": 236,
+        "end": 260
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 25
+      },
+      "modules": 7,
+      "courses": 97,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/基础医学院/cur-2026-100101K-ba14-v02.json"
+    },
+    {
+      "id": "cur-2026-050203-8ce6-standard",
+      "college": "外国语学院",
+      "major": "德语",
+      "majorCode": "050203",
+      "programTitle": "德语",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/外国语学院/德语/培养方案/外国语学院_德语_2026级本科培养方案.pdf",
+      "sha256": "56022445954ecbdd0d56151dd8674c3540e5baf203dd7ac4bde0fa1b3ebccf85",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 414,
+        "end": 427
+      },
+      "printedPages": {
+        "start": 410,
+        "end": 423
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 77,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/外国语学院/cur-2026-050203-8ce6-standard.json"
+    },
+    {
+      "id": "cur-2026-050207-8ce6-standard",
+      "college": "外国语学院",
+      "major": "日语",
+      "majorCode": "050207",
+      "programTitle": "日语",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/外国语学院/日语/培养方案/外国语学院_日语_2026级本科培养方案.pdf",
+      "sha256": "c0fb2e96e35f599844e772861389781cc9d555a49d6bd28804acfa33c3a949d5",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 457,
+        "end": 470
+      },
+      "printedPages": {
+        "start": 453,
+        "end": 466
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 8,
+      "courses": 70,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/外国语学院/cur-2026-050207-8ce6-standard.json"
+    },
+    {
+      "id": "cur-2026-050204-8ce6-standard",
+      "college": "外国语学院",
+      "major": "法语",
+      "majorCode": "050204",
+      "programTitle": "法语",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/外国语学院/法语/培养方案/外国语学院_法语_2026级本科培养方案.pdf",
+      "sha256": "126c8b4b26f349a7eb829c8c8bfaa974c8c00de65e864e349b876fb87aa3068e",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 428,
+        "end": 441
+      },
+      "printedPages": {
+        "start": 424,
+        "end": 437
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 79,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/外国语学院/cur-2026-050204-8ce6-standard.json"
+    },
+    {
+      "id": "cur-2026-050261-8ce6-standard",
+      "college": "外国语学院",
+      "major": "翻译",
+      "majorCode": "050261",
+      "programTitle": "翻译",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/外国语学院/翻译/培养方案/外国语学院_翻译_2026级本科培养方案.pdf",
+      "sha256": "d01b158321bee85210101c3b4b3962bbabe2eb6c3ac49dc69bdba7fb514e436b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 442,
+        "end": 456
+      },
+      "printedPages": {
+        "start": 438,
+        "end": 452
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 78,
+      "electiveGroups": 4,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/外国语学院/cur-2026-050261-8ce6-standard.json"
+    },
+    {
+      "id": "cur-2026-050201-8ce6-standard",
+      "college": "外国语学院",
+      "major": "英语",
+      "majorCode": "050201",
+      "programTitle": "英语",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/外国语学院/英语/培养方案/外国语学院_英语_2026级本科培养方案.pdf",
+      "sha256": "6b289afba6425cdd2a1f249ae1db91f9c1ebb6ed733179a47fecb22078c296fd",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 398,
+        "end": 413
+      },
+      "printedPages": {
+        "start": 394,
+        "end": 409
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 86,
+      "electiveGroups": 3,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/外国语学院/cur-2026-050201-8ce6-standard.json"
+    },
+    {
+      "id": "cur-2026-050201-8ce6-v02",
+      "college": "外国语学院",
+      "major": "英语",
+      "majorCode": "050201",
+      "programTitle": "英语（国际商务辅修学位）",
+      "direction": "国际商务辅修学位",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士、管理学学士",
+      "file": "data/hust/外国语学院/英语/培养方案/外国语学院_英语（国际商务辅修学位）_2026级本科培养方案.pdf",
+      "sha256": "a667553b13c616e74b579db56118058cdccee66979ed358ced45bb81cc4cfc79",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 471,
+        "end": 487
+      },
+      "printedPages": {
+        "start": 467,
+        "end": 483
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 99,
+      "electiveGroups": 3,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/外国语学院/cur-2026-050201-8ce6-v02.json"
+    },
+    {
+      "id": "cur-2026-082802-2436-v01",
+      "college": "建筑与城市规划学院",
+      "major": "城乡规划",
+      "majorCode": "082802",
+      "programTitle": "城乡规划（四年制）",
+      "direction": "四年制",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/建筑与城市规划学院/城乡规划/培养方案/建筑与城市规划学院_城乡规划（四年制）_2026级本科培养方案.pdf",
+      "sha256": "585c16e5b290b7db760199b4ee5e8fc9eaad55385407d2ac9f081c3efcfbe23d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 131,
+        "end": 146
+      },
+      "printedPages": {
+        "start": 127,
+        "end": 142
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 76,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/建筑与城市规划学院/cur-2026-082802-2436-v01.json"
+    },
+    {
+      "id": "cur-2026-082801-2436-standard",
+      "college": "建筑与城市规划学院",
+      "major": "建筑学",
+      "majorCode": "082801",
+      "programTitle": "建筑学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "建筑学学士",
+      "file": "data/hust/建筑与城市规划学院/建筑学/培养方案/建筑与城市规划学院_建筑学_2026级本科培养方案.pdf",
+      "sha256": "1681f6d15a8cc0bad26af3d900818e20b28a076dd2ae65e8ddd713a0438224dd",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 93,
+        "end": 111
+      },
+      "printedPages": {
+        "start": 89,
+        "end": 107
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 7,
+      "courses": 100,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/建筑与城市规划学院/cur-2026-082801-2436-standard.json"
+    },
+    {
+      "id": "cur-2026-X44416-2436-v01",
+      "college": "建筑与城市规划学院",
+      "major": "建筑类",
+      "majorCode": null,
+      "programTitle": "建筑类（智慧人居设计实验班）",
+      "direction": "智慧人居设计实验班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "建筑学学士",
+      "file": "data/hust/建筑与城市规划学院/建筑类/培养方案/建筑与城市规划学院_建筑类（智慧人居设计实验班）_2026级本科培养方案.pdf",
+      "sha256": "6389a3c78334d0ff3b6fcfaeb399b28711bf60543f2a1a1308f5a64e53a90b51",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 112,
+        "end": 130
+      },
+      "printedPages": {
+        "start": 108,
+        "end": 126
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 8,
+      "courses": 98,
+      "electiveGroups": 4,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/建筑与城市规划学院/cur-2026-X44416-2436-v01.json"
+    },
+    {
+      "id": "cur-2026-082803-2436-v01",
+      "college": "建筑与城市规划学院",
+      "major": "风景园林",
+      "majorCode": "082803",
+      "programTitle": "风景园林（四年制）",
+      "direction": "四年制",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/建筑与城市规划学院/风景园林/培养方案/建筑与城市规划学院_风景园林（四年制）_2026级本科培养方案.pdf",
+      "sha256": "b8496db0fa2f1dec26ecc997fcec593ab4530b839fe55b90532d9f8888474db1",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 147,
+        "end": 162
+      },
+      "printedPages": {
+        "start": 143,
+        "end": 158
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 81,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/建筑与城市规划学院/cur-2026-082803-2436-v01.json"
+    },
+    {
+      "id": "cur-2026-101101K-9524-standard",
+      "college": "护理学院",
+      "major": "护理学",
+      "majorCode": "101101K",
+      "programTitle": "护理学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/护理学院/护理学/培养方案/护理学院_护理学_2026级本科培养方案.pdf",
+      "sha256": "65adcc32d4350c8b6d2107f40a65a9ba29643d9db0ebe3eacee15f45e2851f98",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 355,
+        "end": 370
+      },
+      "printedPages": {
+        "start": 351,
+        "end": 366
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 63,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/护理学院/cur-2026-101101K-9524-standard.json"
+    },
+    {
+      "id": "cur-2026-101101K-9524-v02",
+      "college": "护理学院",
+      "major": "护理学",
+      "majorCode": "101101K",
+      "programTitle": "护理学（英语班）",
+      "direction": "英语班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/护理学院/护理学/培养方案/护理学院_护理学（英语班）_2026级本科培养方案.pdf",
+      "sha256": "3f89e182b312e8bd4a479382262433e72968911c8ee7a2c1fe82aa315fc69bb2",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 339,
+        "end": 354
+      },
+      "printedPages": {
+        "start": 335,
+        "end": 350
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 63,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/护理学院/cur-2026-101101K-9524-v02.json"
+    },
+    {
+      "id": "cur-2026-070102-0e61-standard",
+      "college": "数学与统计学院",
+      "major": "信息与计算科学",
+      "majorCode": "070102",
+      "programTitle": "信息与计算科学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/数学与统计学院/信息与计算科学/培养方案/数学与统计学院_信息与计算科学_2026级本科培养方案.pdf",
+      "sha256": "4d6530ed3e7110d31860c6379cb5893aed584672cf7df87065c1e98143729263",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 57,
+        "end": 69
+      },
+      "printedPages": {
+        "start": 53,
+        "end": 65
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 75,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/数学与统计学院/cur-2026-070102-0e61-standard.json"
+    },
+    {
+      "id": "cur-2026-070101-0e61-standard",
+      "college": "数学与统计学院",
+      "major": "数学与应用数学",
+      "majorCode": "070101",
+      "programTitle": "数学与应用数学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/数学与统计学院/数学与应用数学/培养方案/数学与统计学院_数学与应用数学_2026级本科培养方案.pdf",
+      "sha256": "6631b083eef3ab6b5c2dc3a8a8d989bf0b413e8280c4c3edbe0b2832dc56042c",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 5,
+        "end": 17
+      },
+      "printedPages": {
+        "start": 1,
+        "end": 13
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 71,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/数学与统计学院/cur-2026-070101-0e61-standard.json"
+    },
+    {
+      "id": "cur-2026-070101-0e61-v02",
+      "college": "数学与统计学院",
+      "major": "数学与应用数学",
+      "majorCode": "070101",
+      "programTitle": "数学与应用数学（强基计划实验班）",
+      "direction": "强基计划实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/数学与统计学院/数学与应用数学/培养方案/数学与统计学院_数学与应用数学（强基计划实验班）_2026级本科培养方案.pdf",
+      "sha256": "6287716b151ef8b8fc5f2cb6edff96e058de8e26de03914823325443d7db9231",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 37,
+        "end": 56
+      },
+      "printedPages": {
+        "start": 33,
+        "end": 52
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 78,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/数学与统计学院/cur-2026-070101-0e61-v02.json"
+    },
+    {
+      "id": "cur-2026-070101-0e61-v03",
+      "college": "数学与统计学院",
+      "major": "数学与应用数学",
+      "majorCode": "070101",
+      "programTitle": "数学与应用数学（拔尖基地启明实验班）",
+      "direction": "拔尖基地启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/数学与统计学院/数学与应用数学/培养方案/数学与统计学院_数学与应用数学（拔尖基地启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "d0673733fa1f5a66cc865485c262e50ca8a71f86c89c721c2bccebdceb73fb85",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 18,
+        "end": 36
+      },
+      "printedPages": {
+        "start": 14,
+        "end": 32
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 8,
+      "courses": 70,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/数学与统计学院/cur-2026-070101-0e61-v03.json"
+    },
+    {
+      "id": "cur-2026-071201-0e61-standard",
+      "college": "数学与统计学院",
+      "major": "统计学",
+      "majorCode": "071201",
+      "programTitle": "统计学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/数学与统计学院/统计学/培养方案/数学与统计学院_统计学_2026级本科培养方案.pdf",
+      "sha256": "ff7e71d1f42b54d8dc496e1ed08a4c410c5a76e728769c057d8b86673fec9803",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 70,
+        "end": 82
+      },
+      "printedPages": {
+        "start": 66,
+        "end": 78
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 66,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/数学与统计学院/cur-2026-071201-0e61-standard.json"
+    },
+    {
+      "id": "cur-2026-050304-17b3-standard",
+      "college": "新闻与信息传播学院",
+      "major": "传播学",
+      "majorCode": "050304",
+      "programTitle": "传播学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/新闻与信息传播学院/传播学/培养方案/新闻与信息传播学院_传播学_2026级本科培养方案.pdf",
+      "sha256": "a0641f4d5071c7d5256ca1e6aa88cb442e20dd6806fdc7c26ab8ae4e625bf3a3",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 191,
+        "end": 201
+      },
+      "printedPages": {
+        "start": 187,
+        "end": 197
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 11
+      },
+      "modules": 7,
+      "courses": 55,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/新闻与信息传播学院/cur-2026-050304-17b3-standard.json"
+    },
+    {
+      "id": "cur-2026-050303-17b3-standard",
+      "college": "新闻与信息传播学院",
+      "major": "广告学",
+      "majorCode": "050303",
+      "programTitle": "广告学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/新闻与信息传播学院/广告学/培养方案/新闻与信息传播学院_广告学_2026级本科培养方案.pdf",
+      "sha256": "443a17c1692b2b2b0c6bb6e462aae261fd331ebb2d5c34f39c3a5a8f7672132d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 180,
+        "end": 190
+      },
+      "printedPages": {
+        "start": 176,
+        "end": 186
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 11
+      },
+      "modules": 7,
+      "courses": 56,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/新闻与信息传播学院/cur-2026-050303-17b3-standard.json"
+    },
+    {
+      "id": "cur-2026-050302-17b3-standard",
+      "college": "新闻与信息传播学院",
+      "major": "广播电视学",
+      "majorCode": "050302",
+      "programTitle": "广播电视学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/新闻与信息传播学院/广播电视学/培养方案/新闻与信息传播学院_广播电视学_2026级本科培养方案.pdf",
+      "sha256": "226c567900313a66b0fdbcc7282f84e132a0c0f7907dc46f2d71a0748b585d2a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 169,
+        "end": 179
+      },
+      "printedPages": {
+        "start": 165,
+        "end": 175
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 11
+      },
+      "modules": 7,
+      "courses": 52,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/新闻与信息传播学院/cur-2026-050302-17b3-standard.json"
+    },
+    {
+      "id": "cur-2026-130309-17b3-standard",
+      "college": "新闻与信息传播学院",
+      "major": "播音与主持艺术",
+      "majorCode": "130309",
+      "programTitle": "播音与主持艺术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "艺术学学士",
+      "file": "data/hust/新闻与信息传播学院/播音与主持艺术/培养方案/新闻与信息传播学院_播音与主持艺术_2026级本科培养方案.pdf",
+      "sha256": "f33ea63691d98ad16e399b826a746842c9b0fd9ac04fa145f8d4fd160c238077",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 202,
+        "end": 212
+      },
+      "printedPages": {
+        "start": 198,
+        "end": 208
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 11
+      },
+      "modules": 7,
+      "courses": 53,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/新闻与信息传播学院/cur-2026-130309-17b3-standard.json"
+    },
+    {
+      "id": "cur-2026-050301-17b3-standard",
+      "college": "新闻与信息传播学院",
+      "major": "新闻学",
+      "majorCode": "050301",
+      "programTitle": "新闻学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学_2026级本科培养方案.pdf",
+      "sha256": "39f47b1181f09dbb0f43f5f22261c955a7de2f83e1e34760d70be4a7dc301bd8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 146,
+        "end": 156
+      },
+      "printedPages": {
+        "start": 142,
+        "end": 152
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 11
+      },
+      "modules": 7,
+      "courses": 53,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/新闻与信息传播学院/cur-2026-050301-17b3-standard.json"
+    },
+    {
+      "id": "cur-2026-050301-17b3-v02",
+      "college": "新闻与信息传播学院",
+      "major": "新闻学",
+      "majorCode": "050301",
+      "programTitle": "新闻学（新闻评论）",
+      "direction": "新闻评论",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "文学学士",
+      "file": "data/hust/新闻与信息传播学院/新闻学/培养方案/新闻与信息传播学院_新闻学（新闻评论）_2026级本科培养方案.pdf",
+      "sha256": "85b519012f385e3cb4d2051b4391a1cd74f37e675441824898d880d87b65647e",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 157,
+        "end": 168
+      },
+      "printedPages": {
+        "start": 153,
+        "end": 164
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 7,
+      "courses": 57,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/新闻与信息传播学院/cur-2026-050301-17b3-v02.json"
+    },
+    {
+      "id": "cur-2026-X2B0DE-a4ae-v01",
+      "college": "未来技术学院",
+      "major": "交叉工程",
+      "majorCode": null,
+      "programTitle": "交叉工程（未来技术实验班）",
+      "direction": "未来技术实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/未来技术学院/交叉工程/培养方案/未来技术学院_交叉工程（未来技术实验班）_2026级本科培养方案.pdf",
+      "sha256": "8a845f2a3e2cc4c29bab124f2a5f10ee413375e339a123518f92b9316eaf3aec",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 584,
+        "end": 617
+      },
+      "printedPages": {
+        "start": 580,
+        "end": 613
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 34
+      },
+      "modules": 8,
+      "courses": 190,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/未来技术学院/cur-2026-X2B0DE-a4ae-v01.json"
+    },
+    {
+      "id": "cur-2026-120701-bc27-standard",
+      "college": "机械科学与工程学院",
+      "major": "工业工程",
+      "majorCode": "120701",
+      "programTitle": "工业工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/工业工程/培养方案/机械科学与工程学院_工业工程_2026级本科培养方案.pdf",
+      "sha256": "dac7d3f6fb2143b671124478053e39a3d061a63b88015067fb53966213d06687",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 110,
+        "end": 125
+      },
+      "printedPages": {
+        "start": 106,
+        "end": 121
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 86,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "pending_review",
+      "reviewStatus": "needs_review",
+      "issues": 1,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-120701-bc27-standard.json"
+    },
+    {
+      "id": "cur-2026-X8A400-bc27-standard",
+      "college": "机械科学与工程学院",
+      "major": "智能制造工程",
+      "majorCode": null,
+      "programTitle": "智能制造工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/智能制造工程/培养方案/机械科学与工程学院_智能制造工程_2026级本科培养方案.pdf",
+      "sha256": "51cab2bef9a9e535502f836e8dff1c2750fce918bbcb39814b7679fdae433d06",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 5,
+        "end": 22
+      },
+      "printedPages": {
+        "start": 1,
+        "end": 18
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 107,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-X8A400-bc27-standard.json"
+    },
+    {
+      "id": "cur-2026-080803T-bc27-standard",
+      "college": "机械科学与工程学院",
+      "major": "机器人工程",
+      "majorCode": "080803T",
+      "programTitle": "机器人工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程_2026级本科培养方案.pdf",
+      "sha256": "578995f9ddb8a4f51c47e44e93dd0fced0986fcf211b2f97919788fb0a89c9d1",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 59,
+        "end": 73
+      },
+      "printedPages": {
+        "start": 55,
+        "end": 69
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 69,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080803T-bc27-standard.json"
+    },
+    {
+      "id": "cur-2026-080803T-bc27-v02",
+      "college": "机械科学与工程学院",
+      "major": "机器人工程",
+      "majorCode": "080803T",
+      "programTitle": "机器人工程（智能机器人启明实验班）",
+      "direction": "智能机器人启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（智能机器人启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "ed09f3072dd7a19ce73f8e2b2cd02dd3bcd5188f35892af7101199624222df1b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 90,
+        "end": 109
+      },
+      "printedPages": {
+        "start": 86,
+        "end": 105
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 57,
+      "electiveGroups": 4,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080803T-bc27-v02.json"
+    },
+    {
+      "id": "cur-2026-080803T-bc27-v03",
+      "college": "机械科学与工程学院",
+      "major": "机器人工程",
+      "majorCode": "080803T",
+      "programTitle": "机器人工程（科创实验班）",
+      "direction": "科创实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（科创实验班）_2026级本科培养方案.pdf",
+      "sha256": "6578556ea03f2bcf712110f99f4abf2730c4105b90351082c0b4299ee114e5a8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 74,
+        "end": 89
+      },
+      "printedPages": {
+        "start": 70,
+        "end": 85
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 104,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080803T-bc27-v03.json"
+    },
+    {
+      "id": "cur-2026-080202-bc27-standard",
+      "college": "机械科学与工程学院",
+      "major": "机械设计制造及其自动化",
+      "majorCode": "080202",
+      "programTitle": "机械设计制造及其自动化",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化_2026级本科培养方案.pdf",
+      "sha256": "c252c88f5413dc9053af10ff2d926ece6d746d34dae943f3103adf6b95d8740e",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 23,
+        "end": 39
+      },
+      "printedPages": {
+        "start": 19,
+        "end": 35
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 8,
+      "courses": 111,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080202-bc27-standard.json"
+    },
+    {
+      "id": "cur-2026-080202-bc27-v02",
+      "college": "机械科学与工程学院",
+      "major": "机械设计制造及其自动化",
+      "majorCode": "080202",
+      "programTitle": "机械设计制造及其自动化（先进电子制造启明实验班）",
+      "direction": "先进电子制造启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化（先进电子制造启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "d4425659573141d573248c2146ccdb7e99cdadd3025d27097344085e8b660a40",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 40,
+        "end": 58
+      },
+      "printedPages": {
+        "start": 36,
+        "end": 54
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 8,
+      "courses": 53,
+      "electiveGroups": 4,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080202-bc27-v02.json"
+    },
+    {
+      "id": "cur-2026-080202-bc27-v03",
+      "college": "机械科学与工程学院",
+      "major": "机械设计制造及其自动化",
+      "majorCode": "080202",
+      "programTitle": "机械设计制造及其自动化（国际学生）",
+      "direction": "国际学生",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/机械设计制造及其自动化/培养方案/机械科学与工程学院_机械设计制造及其自动化（国际学生）_2026级本科培养方案.pdf",
+      "sha256": "7545526ee985b3a26c7d1ecdcabc9b092504c927aa20da2e8753730a0cf3277a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 140,
+        "end": 155
+      },
+      "printedPages": {
+        "start": 136,
+        "end": 151
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 5,
+      "courses": 48,
+      "electiveGroups": 1,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080202-bc27-v03.json"
+    },
+    {
+      "id": "cur-2026-080301-bc27-standard",
+      "college": "机械科学与工程学院",
+      "major": "测控技术与仪器",
+      "majorCode": "080301",
+      "programTitle": "测控技术与仪器",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/机械科学与工程学院/测控技术与仪器/培养方案/机械科学与工程学院_测控技术与仪器_2026级本科培养方案.pdf",
+      "sha256": "71986ee41ec20fc36beeba01ffe87edf3e22f3fc95a4e595d98b876d57876602",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 126,
+        "end": 139
+      },
+      "printedPages": {
+        "start": 122,
+        "end": 135
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 8,
+      "courses": 74,
+      "electiveGroups": 4,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/机械科学与工程学院/cur-2026-080301-bc27-standard.json"
+    },
+    {
+      "id": "cur-2026-080203-1d40-standard",
+      "college": "材料科学与工程学院",
+      "major": "材料成型及控制工程",
+      "majorCode": "080203",
+      "programTitle": "材料成型及控制工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/材料科学与工程学院/材料成型及控制工程/培养方案/材料科学与工程学院_材料成型及控制工程_2026级本科培养方案.pdf",
+      "sha256": "5d499f7498bd9e4115674c42abcdbe0156e00dc35702aa77092f130dcc219815",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 156,
+        "end": 170
+      },
+      "printedPages": {
+        "start": 152,
+        "end": 166
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 100,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/材料科学与工程学院/cur-2026-080203-1d40-standard.json"
+    },
+    {
+      "id": "cur-2026-080203-1d40-v02",
+      "college": "材料科学与工程学院",
+      "major": "材料成型及控制工程",
+      "majorCode": "080203",
+      "programTitle": "材料成型及控制工程（智能成形启明实验班）",
+      "direction": "智能成形启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/材料科学与工程学院/材料成型及控制工程/培养方案/材料科学与工程学院_材料成型及控制工程（智能成形启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "eb9ba3953e024a5067bd9684ad24e4f19e46e7faae69e30af1cfb8bc6c12884b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 171,
+        "end": 189
+      },
+      "printedPages": {
+        "start": 167,
+        "end": 185
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 7,
+      "courses": 119,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/材料科学与工程学院/cur-2026-080203-1d40-v02.json"
+    },
+    {
+      "id": "cur-2026-080401-1d40-standard",
+      "college": "材料科学与工程学院",
+      "major": "材料科学与工程",
+      "majorCode": "080401",
+      "programTitle": "材料科学与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/材料科学与工程学院/材料科学与工程/培养方案/材料科学与工程学院_材料科学与工程_2026级本科培养方案.pdf",
+      "sha256": "758069fd65613fa122cbd718144f6448c6a3a7c3e97e28971836d1749461a1ee",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 190,
+        "end": 203
+      },
+      "printedPages": {
+        "start": 186,
+        "end": 199
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 78,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/材料科学与工程学院/cur-2026-080401-1d40-standard.json"
+    },
+    {
+      "id": "cur-2026-080709T-1d40-standard",
+      "college": "材料科学与工程学院",
+      "major": "电子封装技术",
+      "majorCode": "080709T",
+      "programTitle": "电子封装技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/材料科学与工程学院/电子封装技术/培养方案/材料科学与工程学院_电子封装技术_2026级本科培养方案.pdf",
+      "sha256": "8a509dd865b05c0a15e9bb7b8958a5a94d3a14bf33cfd73e75db27812554cfff",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 204,
+        "end": 216
+      },
+      "printedPages": {
+        "start": 200,
+        "end": 212
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 7,
+      "courses": 68,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/材料科学与工程学院/cur-2026-080709T-1d40-standard.json"
+    },
+    {
+      "id": "cur-2026-100901K-f93e-standard",
+      "college": "法医学系",
+      "major": "法医学",
+      "majorCode": "100901K",
+      "programTitle": "法医学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "医学学士",
+      "file": "data/hust/法医学系/法医学/培养方案/法医学系_法医学_2026级本科培养方案.pdf",
+      "sha256": "9217970d40ae84cbe127f40a71c903875bbbd389441eeecd6b84a7932718d97b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 322,
+        "end": 338
+      },
+      "printedPages": {
+        "start": 318,
+        "end": 334
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 8,
+      "courses": 72,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/法医学系/cur-2026-100901K-f93e-standard.json"
+    },
+    {
+      "id": "cur-2026-030101K-6d07-standard",
+      "college": "法学院",
+      "major": "法学",
+      "majorCode": "030101K",
+      "programTitle": "法学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "法学学士",
+      "file": "data/hust/法学院/法学/培养方案/法学院_法学_2026级本科培养方案.pdf",
+      "sha256": "d4d207d12b43d94cd9d7c18ec694acd61b29674a585a02cc38d9b3614004bfe9",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 107,
+        "end": 120
+      },
+      "printedPages": {
+        "start": 103,
+        "end": 116
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 81,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/法学院/cur-2026-030101K-6d07-standard.json"
+    },
+    {
+      "id": "cur-2026-070202-7a55-standard",
+      "college": "物理学院",
+      "major": "应用物理学",
+      "majorCode": "070202",
+      "programTitle": "应用物理学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/物理学院/应用物理学/培养方案/物理学院_应用物理学_2026级本科培养方案.pdf",
+      "sha256": "c22b47830f74c3fd98bf13ad855c8c35ed7398c18f2838f320e512255620e635",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 151,
+        "end": 165
+      },
+      "printedPages": {
+        "start": 147,
+        "end": 161
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 96,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/物理学院/cur-2026-070202-7a55-standard.json"
+    },
+    {
+      "id": "cur-2026-070201-7a55-standard",
+      "college": "物理学院",
+      "major": "物理学",
+      "majorCode": "070201",
+      "programTitle": "物理学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/物理学院/物理学/培养方案/物理学院_物理学_2026级本科培养方案.pdf",
+      "sha256": "9a25bce530a071f5b3212af6f262d5294034e3155d44011bed0777021ae5d0bc",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 83,
+        "end": 97
+      },
+      "printedPages": {
+        "start": 79,
+        "end": 93
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 96,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/物理学院/cur-2026-070201-7a55-standard.json"
+    },
+    {
+      "id": "cur-2026-070201-7a55-v02",
+      "college": "物理学院",
+      "major": "物理学",
+      "majorCode": "070201",
+      "programTitle": "物理学（严济慈启明实验班）",
+      "direction": "严济慈启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/物理学院/物理学/培养方案/物理学院_物理学（严济慈启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "393a593712a7c1d96b566f55564815adb5aad05a5fe3ecef330efcc52b09151b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 98,
+        "end": 116
+      },
+      "printedPages": {
+        "start": 94,
+        "end": 112
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 7,
+      "courses": 96,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/物理学院/cur-2026-070201-7a55-v02.json"
+    },
+    {
+      "id": "cur-2026-070201-7a55-v03",
+      "college": "物理学院",
+      "major": "物理学",
+      "majorCode": "070201",
+      "programTitle": "物理学（天眷英才试验班）",
+      "direction": "天眷英才试验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/物理学院/物理学/培养方案/物理学院_物理学（天眷英才试验班）_2026级本科培养方案.pdf",
+      "sha256": "d170532ceb96a7534c1ced7eb28217f1cc68ec6c93c6840b51e59b683c7c7271",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 136,
+        "end": 150
+      },
+      "printedPages": {
+        "start": 132,
+        "end": 146
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 96,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/物理学院/cur-2026-070201-7a55-v03.json"
+    },
+    {
+      "id": "cur-2026-070201-7a55-v04",
+      "college": "物理学院",
+      "major": "物理学",
+      "majorCode": "070201",
+      "programTitle": "物理学（强基计划实验班）",
+      "direction": "强基计划实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/物理学院/物理学/培养方案/物理学院_物理学（强基计划实验班）_2026级本科培养方案.pdf",
+      "sha256": "f50fff894e345613bc359369b1770cd02c98dce669a83b7af4a434bd13368b4f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 117,
+        "end": 135
+      },
+      "printedPages": {
+        "start": 113,
+        "end": 131
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 7,
+      "courses": 96,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/物理学院/cur-2026-070201-7a55-v04.json"
+    },
+    {
+      "id": "cur-2026-081002-6c84-standard",
+      "college": "环境科学与工程学院",
+      "major": "建筑环境与能源应用工程",
+      "majorCode": "081002",
+      "programTitle": "建筑环境与能源应用工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/环境科学与工程学院/建筑环境与能源应用工程/培养方案/环境科学与工程学院_建筑环境与能源应用工程_2026级本科培养方案.pdf",
+      "sha256": "806f2482d573782017090565e4055d824e8e0198e7f4337fe8552aedbd6c71d2",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 194,
+        "end": 208
+      },
+      "printedPages": {
+        "start": 190,
+        "end": 204
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 79,
+      "electiveGroups": 3,
+      "practice": 14,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/环境科学与工程学院/cur-2026-081002-6c84-standard.json"
+    },
+    {
+      "id": "cur-2026-082502-6c84-standard",
+      "college": "环境科学与工程学院",
+      "major": "环境工程",
+      "majorCode": "082502",
+      "programTitle": "环境工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/环境科学与工程学院/环境工程/培养方案/环境科学与工程学院_环境工程_2026级本科培养方案.pdf",
+      "sha256": "312027443886255b5c90325853aae62628282d432c2985ba66b66e8ca6f8f510",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 163,
+        "end": 178
+      },
+      "printedPages": {
+        "start": 159,
+        "end": 174
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 95,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/环境科学与工程学院/cur-2026-082502-6c84-standard.json"
+    },
+    {
+      "id": "cur-2026-XDB7C9-6c84-v01",
+      "college": "环境科学与工程学院",
+      "major": "环境科学与工程类",
+      "majorCode": null,
+      "programTitle": "环境科学与工程类（智慧环境启明实验班）",
+      "direction": "智慧环境启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士、完成硕士、工学硕士",
+      "file": "data/hust/环境科学与工程学院/环境科学与工程类/培养方案/环境科学与工程学院_环境科学与工程类（智慧环境启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "8bcd761815c27debe3ef0ae16452ab99ff993ebad4fb6b74b1b60e9d90ad7ba2",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 209,
+        "end": 238
+      },
+      "printedPages": {
+        "start": 205,
+        "end": 234
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 30
+      },
+      "modules": 7,
+      "courses": 108,
+      "electiveGroups": 4,
+      "practice": 22,
+      "status": "pending_review",
+      "reviewStatus": "needs_review",
+      "issues": 4,
+      "json": "data/academic/curricula/环境科学与工程学院/cur-2026-XDB7C9-6c84-v01.json"
+    },
+    {
+      "id": "cur-2026-081003-6c84-standard",
+      "college": "环境科学与工程学院",
+      "major": "给排水科学与工程",
+      "majorCode": "081003",
+      "programTitle": "给排水科学与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/环境科学与工程学院/给排水科学与工程/培养方案/环境科学与工程学院_给排水科学与工程_2026级本科培养方案.pdf",
+      "sha256": "2109f0bd9d59c0f27c85e2e2220d040703edddfd26765bd629d6649f87b90f51",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 179,
+        "end": 193
+      },
+      "printedPages": {
+        "start": 175,
+        "end": 189
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 84,
+      "electiveGroups": 3,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/环境科学与工程学院/cur-2026-081003-6c84-standard.json"
+    },
+    {
+      "id": "cur-2026-071003-9c04-standard",
+      "college": "生命科学与技术学院",
+      "major": "生物信息学",
+      "majorCode": "071003",
+      "programTitle": "生物信息学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/生命科学与技术学院/生物信息学/培养方案/生命科学与技术学院_生物信息学_2026级本科培养方案.pdf",
+      "sha256": "b46212fedb3d5fc0909c18d48782749b9376dee396dcc08c3217e9ed822d6ac1",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 306,
+        "end": 318
+      },
+      "printedPages": {
+        "start": 302,
+        "end": 314
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 71,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-071003-9c04-standard.json"
+    },
+    {
+      "id": "cur-2026-083002T-9c04-standard",
+      "college": "生命科学与技术学院",
+      "major": "生物制药",
+      "majorCode": "083002T",
+      "programTitle": "生物制药",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/生命科学与技术学院/生物制药/培养方案/生命科学与技术学院_生物制药_2026级本科培养方案.pdf",
+      "sha256": "12dbd20d50255d72e4d4d24296241e19f04a6a20a3244eb7c310f0e1724b74e4",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 394,
+        "end": 409
+      },
+      "printedPages": {
+        "start": 390,
+        "end": 405
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 8,
+      "courses": 87,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-083002T-9c04-standard.json"
+    },
+    {
+      "id": "cur-2026-082601-9c04-standard",
+      "college": "生命科学与技术学院",
+      "major": "生物医学工程",
+      "majorCode": "082601",
+      "programTitle": "生物医学工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/生命科学与技术学院/生物医学工程/培养方案/生命科学与技术学院_生物医学工程_2026级本科培养方案.pdf",
+      "sha256": "bb487dcc40909aff3cfa970c4fb29af403189ba81ede01f1b2aff3b0d6ba4c0f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 237,
+        "end": 252
+      },
+      "printedPages": {
+        "start": 233,
+        "end": 248
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 97,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-082601-9c04-standard.json"
+    },
+    {
+      "id": "cur-2026-082601-9c04-v02",
+      "college": "生命科学与技术学院",
+      "major": "生物医学工程",
+      "majorCode": "082601",
+      "programTitle": "生物医学工程（医工交叉启明实验班）",
+      "direction": "医工交叉启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/生命科学与技术学院/生物医学工程/培养方案/生命科学与技术学院_生物医学工程（医工交叉启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "e907bd8a56d67a2d3f0fae1f6c4677b5bb710ad3a874bbb5498f7d3eaeb63984",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 253,
+        "end": 275
+      },
+      "printedPages": {
+        "start": 249,
+        "end": 271
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 23
+      },
+      "modules": 7,
+      "courses": 127,
+      "electiveGroups": 3,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-082601-9c04-v02.json"
+    },
+    {
+      "id": "cur-2026-082601-9c04-v03",
+      "college": "生命科学与技术学院",
+      "major": "生物医学工程",
+      "majorCode": "082601",
+      "programTitle": "生物医学工程（国际学生）",
+      "direction": "国际学生",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/生命科学与技术学院/生物医学工程/培养方案/生命科学与技术学院_生物医学工程（国际学生）_2026级本科培养方案.pdf",
+      "sha256": "11778570d4299dc94e1c6c34dcf0b845b9ea54272a9eeca8a21d597810fe36d6",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 276,
+        "end": 288
+      },
+      "printedPages": {
+        "start": 272,
+        "end": 284
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 6,
+      "courses": 66,
+      "electiveGroups": 2,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-082601-9c04-v03.json"
+    },
+    {
+      "id": "cur-2026-071002-9c04-standard",
+      "college": "生命科学与技术学院",
+      "major": "生物技术",
+      "majorCode": "071002",
+      "programTitle": "生物技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/生命科学与技术学院/生物技术/培养方案/生命科学与技术学院_生物技术_2026级本科培养方案.pdf",
+      "sha256": "a669f9d8d36634e53c06aa318b83f47877a597ad1a20d6940276ef7531760b17",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 289,
+        "end": 305
+      },
+      "printedPages": {
+        "start": 285,
+        "end": 301
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 9,
+      "courses": 92,
+      "electiveGroups": 4,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-071002-9c04-standard.json"
+    },
+    {
+      "id": "cur-2026-071001-9c04-standard",
+      "college": "生命科学与技术学院",
+      "major": "生物科学",
+      "majorCode": "071001",
+      "programTitle": "生物科学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/生命科学与技术学院/生物科学/培养方案/生命科学与技术学院_生物科学_2026级本科培养方案.pdf",
+      "sha256": "b2688c8e7f9ac1ebf42f6bfeeae8cd06c016fc1aac902198e4a5fdd295025cd9",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 319,
+        "end": 334
+      },
+      "printedPages": {
+        "start": 315,
+        "end": 330
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 94,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-071001-9c04-standard.json"
+    },
+    {
+      "id": "cur-2026-071001-9c04-v02",
+      "college": "生命科学与技术学院",
+      "major": "生物科学",
+      "majorCode": "071001",
+      "programTitle": "生物科学（中外合作办学）",
+      "direction": "中外合作办学",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/生命科学与技术学院/生物科学/培养方案/生命科学与技术学院_生物科学（中外合作办学）_2026级本科培养方案.pdf",
+      "sha256": "40189377a743aa4bdb8e08b304cbb41c091c759d1a04b3b1f6253b25d28e85dd",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 377,
+        "end": 393
+      },
+      "printedPages": {
+        "start": 373,
+        "end": 389
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 8,
+      "courses": 88,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-071001-9c04-v02.json"
+    },
+    {
+      "id": "cur-2026-071001-9c04-v03",
+      "college": "生命科学与技术学院",
+      "major": "生物科学",
+      "majorCode": "071001",
+      "programTitle": "生物科学（强基计划实验班）",
+      "direction": "强基计划实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/生命科学与技术学院/生物科学/培养方案/生命科学与技术学院_生物科学（强基计划实验班）_2026级本科培养方案.pdf",
+      "sha256": "0710c0ff435c9d5c3357c15ec869fea8e1e99c2a27d03542bc17e6ff6c2b407f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 354,
+        "end": 376
+      },
+      "printedPages": {
+        "start": 350,
+        "end": 372
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 23
+      },
+      "modules": 7,
+      "courses": 142,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-071001-9c04-v03.json"
+    },
+    {
+      "id": "cur-2026-071001-9c04-v04",
+      "college": "生命科学与技术学院",
+      "major": "生物科学",
+      "majorCode": "071001",
+      "programTitle": "生物科学（生命科学与技术启明实验班）",
+      "direction": "生命科学与技术启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/生命科学与技术学院/生物科学/培养方案/生命科学与技术学院_生物科学（生命科学与技术启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "508194f7597dde4b4083e69e18cebe063a235baf21b6373c0787864017722eca",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 335,
+        "end": 353
+      },
+      "printedPages": {
+        "start": 331,
+        "end": 349
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 8,
+      "courses": 118,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/生命科学与技术学院/cur-2026-071001-9c04-v04.json"
+    },
+    {
+      "id": "cur-2026-080701-842a-standard",
+      "college": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "majorCode": "080701",
+      "programTitle": "电子信息工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程_2026级本科培养方案.pdf",
+      "sha256": "bf435525b9473aacec1e711a6a53933bf5b843fbd4a0f688357aef0a7e23c67c",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 381,
+        "end": 395
+      },
+      "printedPages": {
+        "start": 377,
+        "end": 391
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 99,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电子信息与通信学院/cur-2026-080701-842a-standard.json"
+    },
+    {
+      "id": "cur-2026-080701-842a-v02",
+      "college": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "majorCode": "080701",
+      "programTitle": "电子信息工程（2+2 种子班）",
+      "direction": "2+2 种子班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（2+2 种子班）_2026级本科培养方案.pdf",
+      "sha256": "04a7c418b65d35b8b76cea772863fa367dfb96097c219673687188894ea6aea7",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 412,
+        "end": 423
+      },
+      "printedPages": {
+        "start": 408,
+        "end": 419
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 7,
+      "courses": 54,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电子信息与通信学院/cur-2026-080701-842a-v02.json"
+    },
+    {
+      "id": "cur-2026-080701-842a-v03",
+      "college": "电子信息与通信学院",
+      "major": "电子信息工程",
+      "majorCode": "080701",
+      "programTitle": "电子信息工程（智能通信启明实验班）",
+      "direction": "智能通信启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电子信息与通信学院/电子信息工程/培养方案/电子信息与通信学院_电子信息工程（智能通信启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "675313487ffff320c41069a09191789ea75f3623f0d8aae173959c3340d7fbb8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 396,
+        "end": 411
+      },
+      "printedPages": {
+        "start": 392,
+        "end": 407
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 86,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电子信息与通信学院/cur-2026-080701-842a-v03.json"
+    },
+    {
+      "id": "cur-2026-080712T-842a-standard",
+      "college": "电子信息与通信学院",
+      "major": "电磁场与无线技术",
+      "majorCode": "080712T",
+      "programTitle": "电磁场与无线技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电子信息与通信学院/电磁场与无线技术/培养方案/电子信息与通信学院_电磁场与无线技术_2026级本科培养方案.pdf",
+      "sha256": "1e5a97629837dc27936191f1b013b00cc35f861ca98e7b2ecaffa618ac652bbf",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 439,
+        "end": 453
+      },
+      "printedPages": {
+        "start": 435,
+        "end": 449
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 87,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电子信息与通信学院/cur-2026-080712T-842a-standard.json"
+    },
+    {
+      "id": "cur-2026-080703-842a-standard",
+      "college": "电子信息与通信学院",
+      "major": "通信工程",
+      "majorCode": "080703",
+      "programTitle": "通信工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电子信息与通信学院/通信工程/培养方案/电子信息与通信学院_通信工程_2026级本科培养方案.pdf",
+      "sha256": "e320a996efc9d00c667592c537759b03d153ee96587a7937df43d8d496139dde",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 424,
+        "end": 438
+      },
+      "printedPages": {
+        "start": 420,
+        "end": 434
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 89,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电子信息与通信学院/cur-2026-080703-842a-standard.json"
+    },
+    {
+      "id": "cur-2026-080601-57c9-standard",
+      "college": "电气与电子工程学院",
+      "major": "电气工程及其自动化",
+      "majorCode": "080601",
+      "programTitle": "电气工程及其自动化",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电气与电子工程学院/电气工程及其自动化/培养方案/电气与电子工程学院_电气工程及其自动化_2026级本科培养方案.pdf",
+      "sha256": "9c5137fac01d3c067c53dfae30a2398f51e4b7ad150407cd237e6a3dee24851e",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 5,
+        "end": 20
+      },
+      "printedPages": {
+        "start": 1,
+        "end": 16
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 8,
+      "courses": 108,
+      "electiveGroups": 4,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电气与电子工程学院/cur-2026-080601-57c9-standard.json"
+    },
+    {
+      "id": "cur-2026-080601-57c9-v02",
+      "college": "电气与电子工程学院",
+      "major": "电气工程及其自动化",
+      "majorCode": "080601",
+      "programTitle": "电气工程及其自动化（智慧能源启明实验班）",
+      "direction": "智慧能源启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士、工学博士",
+      "file": "data/hust/电气与电子工程学院/电气工程及其自动化/培养方案/电气与电子工程学院_电气工程及其自动化（智慧能源启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "acc4f91195b137a97defec12a1b13a7a50102ef384f618ea4c2dda81ab76377d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 43,
+        "end": 62
+      },
+      "printedPages": {
+        "start": 39,
+        "end": 58
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 101,
+      "electiveGroups": 4,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/电气与电子工程学院/cur-2026-080601-57c9-v02.json"
+    },
+    {
+      "id": "cur-2026-080601-57c9-v03",
+      "college": "电气与电子工程学院",
+      "major": "电气工程及其自动化",
+      "majorCode": "080601",
+      "programTitle": "电气工程及其自动化（电气AI 启明实验班）",
+      "direction": "电气AI 启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/电气与电子工程学院/电气工程及其自动化/培养方案/电气与电子工程学院_电气工程及其自动化（电气AI 启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "739ee2b290ea2264a5bcb15f315f90cbd122a8f7b860565345515e43cd1b62aa",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 21,
+        "end": 42
+      },
+      "printedPages": {
+        "start": 17,
+        "end": 38
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 22
+      },
+      "modules": 7,
+      "courses": 107,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/电气与电子工程学院/cur-2026-080601-57c9-v03.json"
+    },
+    {
+      "id": "cur-2026-030301-bd91-standard",
+      "college": "社会学院",
+      "major": "社会学",
+      "majorCode": "030301",
+      "programTitle": "社会学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "法学学士",
+      "file": "data/hust/社会学院/社会学/培养方案/社会学院_社会学_2026级本科培养方案.pdf",
+      "sha256": "0d7ab258f16aaacb2eeb54a0399a49c131b4af0d6ca81529dac20ad2dd4a1be8",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 5,
+        "end": 18
+      },
+      "printedPages": {
+        "start": 1,
+        "end": 14
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 8,
+      "courses": 89,
+      "electiveGroups": 4,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/社会学院/cur-2026-030301-bd91-standard.json"
+    },
+    {
+      "id": "cur-2026-030302-bd91-standard",
+      "college": "社会学院",
+      "major": "社会工作",
+      "majorCode": "030302",
+      "programTitle": "社会工作",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "法学学士",
+      "file": "data/hust/社会学院/社会工作/培养方案/社会学院_社会工作_2026级本科培养方案.pdf",
+      "sha256": "29ad9210fe528bc369d41f8c64a0bf7c2e30907e6ea9a953d5fc6f7935534940",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 19,
+        "end": 30
+      },
+      "printedPages": {
+        "start": 15,
+        "end": 26
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 8,
+      "courses": 74,
+      "electiveGroups": 4,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/社会学院/cur-2026-030302-bd91-standard.json"
+    },
+    {
+      "id": "cur-2026-120203K-32c3-standard",
+      "college": "管理学院",
+      "major": "会计学",
+      "majorCode": "120203K",
+      "programTitle": "会计学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/管理学院/会计学/培养方案/管理学院_会计学_2026级本科培养方案.pdf",
+      "sha256": "87c3d83a79792b7c9233ddfe8fa7ed061dcf3b738bd5788e0d9d4504ee8f1282",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 321,
+        "end": 334
+      },
+      "printedPages": {
+        "start": 317,
+        "end": 330
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 8,
+      "courses": 82,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120203K-32c3-standard.json"
+    },
+    {
+      "id": "cur-2026-120604T-32c3-v01",
+      "college": "管理学院",
+      "major": "供应链管理",
+      "majorCode": "120604T",
+      "programTitle": "供应链管理（工业工程双学位）",
+      "direction": "工业工程双学位",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士、工学学士",
+      "file": "data/hust/管理学院/供应链管理/培养方案/管理学院_供应链管理（工业工程双学位）_2026级本科培养方案.pdf",
+      "sha256": "b8237855d99cf03ee76dc20ac33d08a10114f346ee01bb2b72720956d92b0f3d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 364,
+        "end": 379
+      },
+      "printedPages": {
+        "start": 360,
+        "end": 375
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 80,
+      "electiveGroups": 3,
+      "practice": 14,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120604T-32c3-v01.json"
+    },
+    {
+      "id": "cur-2026-120102-32c3-standard",
+      "college": "管理学院",
+      "major": "信息管理与信息系统",
+      "majorCode": "120102",
+      "programTitle": "信息管理与信息系统",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/管理学院/信息管理与信息系统/培养方案/管理学院_信息管理与信息系统_2026级本科培养方案.pdf",
+      "sha256": "eaffbe3e54cf256545c1d84de46871e576eea78dc47fc3bc75a1d8ceecd6b652",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 335,
+        "end": 349
+      },
+      "printedPages": {
+        "start": 331,
+        "end": 345
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 77,
+      "electiveGroups": 3,
+      "practice": 12,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120102-32c3-standard.json"
+    },
+    {
+      "id": "cur-2026-120108T-32c3-v01",
+      "college": "管理学院",
+      "major": "大数据管理与应用",
+      "majorCode": "120108T",
+      "programTitle": "大数据管理与应用（数智管理优化启明实验班）",
+      "direction": "数智管理优化启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士、年完成本科环节学业可申请学士、年博士开题未通过但完成硕士、年申请硕士",
+      "file": "data/hust/管理学院/大数据管理与应用/培养方案/管理学院_大数据管理与应用（数智管理优化启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "d9c358e62b5980b8ce75255d55ff68b602c1a75e9d7405ecd59af6bcc2892aa5",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 380,
+        "end": 397
+      },
+      "printedPages": {
+        "start": 376,
+        "end": 393
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 63,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120108T-32c3-v01.json"
+    },
+    {
+      "id": "cur-2026-120201K-32c3-standard",
+      "college": "管理学院",
+      "major": "工商管理",
+      "majorCode": "120201K",
+      "programTitle": "工商管理",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/管理学院/工商管理/培养方案/管理学院_工商管理_2026级本科培养方案.pdf",
+      "sha256": "799bfb7d8abe8a6d068cfae94254b86df5ed327b4cc98e43b0cab63d9f10e514",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 294,
+        "end": 307
+      },
+      "printedPages": {
+        "start": 290,
+        "end": 303
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 69,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120201K-32c3-standard.json"
+    },
+    {
+      "id": "cur-2026-120202-32c3-standard",
+      "college": "管理学院",
+      "major": "市场营销",
+      "majorCode": "120202",
+      "programTitle": "市场营销",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/管理学院/市场营销/培养方案/管理学院_市场营销_2026级本科培养方案.pdf",
+      "sha256": "ff41e01af7110dbffd8a822c5a9b7aa08f9bd34c07f5767f9ce6673ae124c515",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 308,
+        "end": 320
+      },
+      "printedPages": {
+        "start": 304,
+        "end": 316
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 7,
+      "courses": 67,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120202-32c3-standard.json"
+    },
+    {
+      "id": "cur-2026-120110T-32c3-standard",
+      "college": "管理学院",
+      "major": "计算金融",
+      "majorCode": "120110T",
+      "programTitle": "计算金融",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士",
+      "file": "data/hust/管理学院/计算金融/培养方案/管理学院_计算金融_2026级本科培养方案.pdf",
+      "sha256": "9af1e34ac8308fbac4a54de8dad7ad4976ca41f2a828cdb3a4293fb4b1ffdae9",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 350,
+        "end": 363
+      },
+      "printedPages": {
+        "start": 346,
+        "end": 359
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 73,
+      "electiveGroups": 3,
+      "practice": 12,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/管理学院/cur-2026-120110T-32c3-standard.json"
+    },
+    {
+      "id": "cur-2026-120205-84a7-v01",
+      "college": "经济学院",
+      "major": "国际商务",
+      "majorCode": "120205",
+      "programTitle": "国际商务（英语辅修学位）",
+      "direction": "英语辅修学位",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "管理学学士、文学学士",
+      "file": "data/hust/经济学院/国际商务/培养方案/经济学院_国际商务（英语辅修学位）_2026级本科培养方案.pdf",
+      "sha256": "80bccfa2d8d803ede9e4fe3aa954be0c38d26a72ef14d95510f34588bb640d66",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 281,
+        "end": 293
+      },
+      "printedPages": {
+        "start": 277,
+        "end": 289
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 74,
+      "electiveGroups": 4,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/经济学院/cur-2026-120205-84a7-v01.json"
+    },
+    {
+      "id": "cur-2026-020401-84a7-standard",
+      "college": "经济学院",
+      "major": "国际经济与贸易",
+      "majorCode": "020401",
+      "programTitle": "国际经济与贸易",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "经济学学士",
+      "file": "data/hust/经济学院/国际经济与贸易/培养方案/经济学院_国际经济与贸易_2026级本科培养方案.pdf",
+      "sha256": "3ebf17e903e8f744de3e9cc177c58d20a1d62d6cb80307488fb15cbeaae8d955",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 268,
+        "end": 280
+      },
+      "printedPages": {
+        "start": 264,
+        "end": 276
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 8,
+      "courses": 69,
+      "electiveGroups": 4,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/经济学院/cur-2026-020401-84a7-standard.json"
+    },
+    {
+      "id": "cur-2026-020109T-84a7-v01",
+      "college": "经济学院",
+      "major": "数字经济",
+      "majorCode": "020109T",
+      "programTitle": "数字经济（人工智能双学位）",
+      "direction": "人工智能双学位",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "经济学学士、工学学士",
+      "file": "data/hust/经济学院/数字经济/培养方案/经济学院_数字经济（人工智能双学位）_2026级本科培养方案.pdf",
+      "sha256": "7ed1bc9d029f39b8f999e3cf6101b5bc79aa2ef5b5ce26a57a87200e401d3816",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 213,
+        "end": 227
+      },
+      "printedPages": {
+        "start": 209,
+        "end": 223
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 82,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/经济学院/cur-2026-020109T-84a7-v01.json"
+    },
+    {
+      "id": "cur-2026-020101-84a7-v01",
+      "college": "经济学院",
+      "major": "经济学",
+      "majorCode": "020101",
+      "programTitle": "经济学（启明实验班）",
+      "direction": "启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "经济学学士、经济学硕士",
+      "file": "data/hust/经济学院/经济学/培养方案/经济学院_经济学（启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "1d706a4f10d6111582f81a93c198ee7ceb28b11cc61ea39b5da278de69d5e1c5",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 228,
+        "end": 243
+      },
+      "printedPages": {
+        "start": 224,
+        "end": 239
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 8,
+      "courses": 70,
+      "electiveGroups": 4,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/经济学院/cur-2026-020101-84a7-v01.json"
+    },
+    {
+      "id": "cur-2026-020301K-84a7-standard",
+      "college": "经济学院",
+      "major": "金融学",
+      "majorCode": "020301K",
+      "programTitle": "金融学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "经济学学士",
+      "file": "data/hust/经济学院/金融学/培养方案/经济学院_金融学_2026级本科培养方案.pdf",
+      "sha256": "fb430a43f893890ef560ef553d6876779e29cc74930b6304b86117fa60d68af2",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 256,
+        "end": 267
+      },
+      "printedPages": {
+        "start": 252,
+        "end": 263
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 7,
+      "courses": 61,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/经济学院/cur-2026-020301K-84a7-standard.json"
+    },
+    {
+      "id": "cur-2026-020302-84a7-standard",
+      "college": "经济学院",
+      "major": "金融工程",
+      "majorCode": "020302",
+      "programTitle": "金融工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "经济学学士",
+      "file": "data/hust/经济学院/金融工程/培养方案/经济学院_金融工程_2026级本科培养方案.pdf",
+      "sha256": "3c3c51581c554120efe1a8dc3026f61ae197cf7e6bcaca6e82d978975bcb4b2a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 244,
+        "end": 255
+      },
+      "printedPages": {
+        "start": 240,
+        "end": 251
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 12
+      },
+      "modules": 7,
+      "courses": 60,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/经济学院/cur-2026-020302-84a7-standard.json"
+    },
+    {
+      "id": "cur-2026-080904K-f845-standard",
+      "college": "网络空间安全学院",
+      "major": "信息安全",
+      "majorCode": "080904K",
+      "programTitle": "信息安全",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/网络空间安全学院/信息安全/培养方案/网络空间安全学院_信息安全_2026级本科培养方案.pdf",
+      "sha256": "d5bbce93cde02c248798888c3fbbe11c0ec2ba1b7f04c93bc6e9bf3fd987dbf5",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 490,
+        "end": 506
+      },
+      "printedPages": {
+        "start": 486,
+        "end": 502
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 97,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/网络空间安全学院/cur-2026-080904K-f845-standard.json"
+    },
+    {
+      "id": "cur-2026-080918TK-f845-standard",
+      "college": "网络空间安全学院",
+      "major": "密码科学与技术",
+      "majorCode": "080918TK",
+      "programTitle": "密码科学与技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/网络空间安全学院/密码科学与技术/培养方案/网络空间安全学院_密码科学与技术_2026级本科培养方案.pdf",
+      "sha256": "e5c1eb76f85708ad18cab232d1bb1ccbf31a18f4c11e2d92cc782ba0844d512f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 507,
+        "end": 523
+      },
+      "printedPages": {
+        "start": 503,
+        "end": 519
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 99,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/网络空间安全学院/cur-2026-080918TK-f845-standard.json"
+    },
+    {
+      "id": "cur-2026-080911TK-f845-standard",
+      "college": "网络空间安全学院",
+      "major": "网络空间安全",
+      "majorCode": "080911TK",
+      "programTitle": "网络空间安全",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/网络空间安全学院/网络空间安全/培养方案/网络空间安全学院_网络空间安全_2026级本科培养方案.pdf",
+      "sha256": "e9d516feec7297ebbefaa49eb231b11578d95948cef78305a4d46901ba7a4d96",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 454,
+        "end": 470
+      },
+      "printedPages": {
+        "start": 450,
+        "end": 466
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 101,
+      "electiveGroups": 3,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/网络空间安全学院/cur-2026-080911TK-f845-standard.json"
+    },
+    {
+      "id": "cur-2026-080911TK-f845-v02",
+      "college": "网络空间安全学院",
+      "major": "网络空间安全",
+      "majorCode": "080911TK",
+      "programTitle": "网络空间安全（网安启明实验班）",
+      "direction": "网安启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士、工学博士",
+      "file": "data/hust/网络空间安全学院/网络空间安全/培养方案/网络空间安全学院_网络空间安全（网安启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "a6ff8174ddd87fc88f43d021677fb126b45bc8d1a09a28714c56f03cca862fb9",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 471,
+        "end": 489
+      },
+      "printedPages": {
+        "start": 467,
+        "end": 485
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 19
+      },
+      "modules": 7,
+      "courses": 98,
+      "electiveGroups": 3,
+      "practice": 13,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/网络空间安全学院/cur-2026-080911TK-f845-v02.json"
+    },
+    {
+      "id": "cur-2026-080504T-f241-standard",
+      "college": "能源与动力工程学院",
+      "major": "储能科学与工程",
+      "majorCode": "080504T",
+      "programTitle": "储能科学与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/能源与动力工程学院/储能科学与工程/培养方案/能源与动力工程学院_储能科学与工程_2026级本科培养方案.pdf",
+      "sha256": "127c7179698ca4fe49771cfc18c00bc77281af438086d98f8bb94827f18150ae",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 282,
+        "end": 297
+      },
+      "printedPages": {
+        "start": 278,
+        "end": 293
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 81,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/能源与动力工程学院/cur-2026-080504T-f241-standard.json"
+    },
+    {
+      "id": "cur-2026-080503T-f241-standard",
+      "college": "能源与动力工程学院",
+      "major": "新能源科学与工程",
+      "majorCode": "080503T",
+      "programTitle": "新能源科学与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/能源与动力工程学院/新能源科学与工程/培养方案/能源与动力工程学院_新能源科学与工程_2026级本科培养方案.pdf",
+      "sha256": "6160d0927a455819654cdee980c0f8926cba5d0f9a22c507c68fb15fb54be6e4",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 254,
+        "end": 268
+      },
+      "printedPages": {
+        "start": 250,
+        "end": 264
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 73,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/能源与动力工程学院/cur-2026-080503T-f241-standard.json"
+    },
+    {
+      "id": "cur-2026-082201-f241-standard",
+      "college": "能源与动力工程学院",
+      "major": "核工程与核技术",
+      "majorCode": "082201",
+      "programTitle": "核工程与核技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/能源与动力工程学院/核工程与核技术/培养方案/能源与动力工程学院_核工程与核技术_2026级本科培养方案.pdf",
+      "sha256": "c3d38236684c746b676663f070fb1b9c5a635527222c5a346dcf62b597300d1e",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 269,
+        "end": 281
+      },
+      "printedPages": {
+        "start": 265,
+        "end": 277
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 7,
+      "courses": 61,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/能源与动力工程学院/cur-2026-082201-f241-standard.json"
+    },
+    {
+      "id": "cur-2026-080501-f241-standard",
+      "college": "能源与动力工程学院",
+      "major": "能源与动力工程",
+      "majorCode": "080501",
+      "programTitle": "能源与动力工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程_2026级本科培养方案.pdf",
+      "sha256": "d5b332da3e7d51c742e85c606e49977caaba96e783a708ac7b68824c684ea8ff",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 217,
+        "end": 233
+      },
+      "printedPages": {
+        "start": 213,
+        "end": 229
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 104,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/能源与动力工程学院/cur-2026-080501-f241-standard.json"
+    },
+    {
+      "id": "cur-2026-080501-f241-v02",
+      "college": "能源与动力工程学院",
+      "major": "能源与动力工程",
+      "majorCode": "080501",
+      "programTitle": "能源与动力工程（碳中和启明实验班）",
+      "direction": "碳中和启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程（碳中和启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "502432c55af118d266879dec8f79c75c01a62b790e691163372db4af3fd52c37",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 234,
+        "end": 253
+      },
+      "printedPages": {
+        "start": 230,
+        "end": 249
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 7,
+      "courses": 105,
+      "electiveGroups": 3,
+      "practice": 6,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/能源与动力工程学院/cur-2026-080501-f241-v02.json"
+    },
+    {
+      "id": "cur-2026-080102-5322-standard",
+      "college": "航空航天学院",
+      "major": "工程力学",
+      "majorCode": "080102",
+      "programTitle": "工程力学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/航空航天学院/工程力学/培养方案/航空航天学院_工程力学_2026级本科培养方案.pdf",
+      "sha256": "34f62b98f9ab61b98d7ed24d37df3c9992952c61197962dc56fe975c614d8b4a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 361,
+        "end": 375
+      },
+      "printedPages": {
+        "start": 357,
+        "end": 371
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 73,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/航空航天学院/cur-2026-080102-5322-standard.json"
+    },
+    {
+      "id": "cur-2026-080102-5322-v02",
+      "college": "航空航天学院",
+      "major": "工程力学",
+      "majorCode": "080102",
+      "programTitle": "工程力学（数智力学启明实验班）",
+      "direction": "数智力学启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/航空航天学院/工程力学/培养方案/航空航天学院_工程力学（数智力学启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "1619fde8af74a9d70ab1c5e4a77ea629007c1268fe98c69417213e955bdd4cd3",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 376,
+        "end": 393
+      },
+      "printedPages": {
+        "start": 372,
+        "end": 389
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 79,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/航空航天学院/cur-2026-080102-5322-v02.json"
+    },
+    {
+      "id": "cur-2026-082002-5322-standard",
+      "college": "航空航天学院",
+      "major": "飞行器设计与工程",
+      "majorCode": "082002",
+      "programTitle": "飞行器设计与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/航空航天学院/飞行器设计与工程/培养方案/航空航天学院_飞行器设计与工程_2026级本科培养方案.pdf",
+      "sha256": "e918dbcb3bab3d39255e6da5f769bf190cacba3b342902cc88dece6c03f842b6",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 347,
+        "end": 360
+      },
+      "printedPages": {
+        "start": 343,
+        "end": 356
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 70,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/航空航天学院/cur-2026-082002-5322-standard.json"
+    },
+    {
+      "id": "cur-2026-081901-2569-standard",
+      "college": "船舶与海洋工程学院",
+      "major": "船舶与海洋工程",
+      "majorCode": "081901",
+      "programTitle": "船舶与海洋工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/船舶与海洋工程学院/船舶与海洋工程/培养方案/船舶与海洋工程学院_船舶与海洋工程_2026级本科培养方案.pdf",
+      "sha256": "52c30046f92a3632447a6051a927b81d4261af9636564f6df9e8f77366b86c81",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 298,
+        "end": 313
+      },
+      "printedPages": {
+        "start": 294,
+        "end": 309
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 79,
+      "electiveGroups": 3,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/船舶与海洋工程学院/cur-2026-081901-2569-standard.json"
+    },
+    {
+      "id": "cur-2026-081901-2569-v02",
+      "college": "船舶与海洋工程学院",
+      "major": "船舶与海洋工程",
+      "majorCode": "081901",
+      "programTitle": "船舶与海洋工程（智慧船海工程启明实验班）",
+      "direction": "智慧船海工程启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/船舶与海洋工程学院/船舶与海洋工程/培养方案/船舶与海洋工程学院_船舶与海洋工程（智慧船海工程启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "89965a3b9430414252698bc7bb1b01b3acf62c501f357f68cdbc01dd630859e0",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 314,
+        "end": 331
+      },
+      "printedPages": {
+        "start": 310,
+        "end": 327
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 78,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/船舶与海洋工程学院/cur-2026-081901-2569-v02.json"
+    },
+    {
+      "id": "cur-2026-081804K-2569-standard",
+      "college": "船舶与海洋工程学院",
+      "major": "轮机工程",
+      "majorCode": "081804K",
+      "programTitle": "轮机工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/船舶与海洋工程学院/轮机工程/培养方案/船舶与海洋工程学院_轮机工程_2026级本科培养方案.pdf",
+      "sha256": "b8ecb2533d1e007ac777a52add3e45d30684e18cb9f6e0fa6a06242c45d9c4d6",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 332,
+        "end": 346
+      },
+      "printedPages": {
+        "start": 328,
+        "end": 342
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 74,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/船舶与海洋工程学院/cur-2026-081804K-2569-standard.json"
+    },
+    {
+      "id": "cur-2026-130204-7b70-standard",
+      "college": "艺术学院",
+      "major": "舞蹈表演",
+      "majorCode": "130204",
+      "programTitle": "舞蹈表演",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "艺术学学士",
+      "file": "data/hust/艺术学院/舞蹈表演/培养方案/艺术学院_舞蹈表演_2026级本科培养方案.pdf",
+      "sha256": "3638c84165e8b95fb4e5f8065730b8760f98791757d6202ef5d9bee4d788050d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 506,
+        "end": 518
+      },
+      "printedPages": {
+        "start": 502,
+        "end": 514
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 7,
+      "courses": 66,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/艺术学院/cur-2026-130204-7b70-standard.json"
+    },
+    {
+      "id": "cur-2026-130201-7b70-standard",
+      "college": "艺术学院",
+      "major": "音乐表演",
+      "majorCode": "130201",
+      "programTitle": "音乐表演",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "艺术学学士",
+      "file": "data/hust/艺术学院/音乐表演/培养方案/艺术学院_音乐表演_2026级本科培养方案.pdf",
+      "sha256": "3dcebb56920d190e77e6871be548abbda13eb85aee77e7b12de3a25f5ff6e95d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 488,
+        "end": 505
+      },
+      "printedPages": {
+        "start": 484,
+        "end": 501
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 100,
+      "electiveGroups": 4,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/艺术学院/cur-2026-130201-7b70-standard.json"
+    },
+    {
+      "id": "cur-2026-100703TK-2550-standard",
+      "college": "药学院",
+      "major": "临床药学",
+      "majorCode": "100703TK",
+      "programTitle": "临床药学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 5,
+      "maxSemester": 10,
+      "degree": "理学学士",
+      "file": "data/hust/药学院/临床药学/培养方案/药学院_临床药学_2026级本科培养方案.pdf",
+      "sha256": "271e94f1bf213f185dca9e991e9d813d2291778e38f892a1e67de5cae077f7ab",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 371,
+        "end": 388
+      },
+      "printedPages": {
+        "start": 367,
+        "end": 384
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 18
+      },
+      "modules": 7,
+      "courses": 134,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 3,
+      "json": "data/academic/curricula/药学院/cur-2026-100703TK-2550-standard.json"
+    },
+    {
+      "id": "cur-2026-100701-2550-standard",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "programTitle": "药学",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/药学院/药学/培养方案/药学院_药学_2026级本科培养方案.pdf",
+      "sha256": "1ed70eafc76d1c9759d79c638b77076888e80f4ff4a88eb39ee9b5439c8079f9",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 410,
+        "end": 425
+      },
+      "printedPages": {
+        "start": 406,
+        "end": 421
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 122,
+      "electiveGroups": 3,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/药学院/cur-2026-100701-2550-standard.json"
+    },
+    {
+      "id": "cur-2026-100701-2550-v02",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "programTitle": "药学（中外合作办学）",
+      "direction": "中外合作办学",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士、同时获得伯明翰大学理学学士",
+      "file": "data/hust/药学院/药学/培养方案/药学院_药学（中外合作办学）_2026级本科培养方案.pdf",
+      "sha256": "e61c76a1611a0e22ecffcb6a7b440acda6ccbc5c8076e03edc4c6b4e1d0c61ee",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 459,
+        "end": 472
+      },
+      "printedPages": {
+        "start": 455,
+        "end": 468
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 98,
+      "electiveGroups": 3,
+      "practice": 2,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/药学院/cur-2026-100701-2550-v02.json"
+    },
+    {
+      "id": "cur-2026-100701-2550-v03",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "programTitle": "药学（智慧管理药学方向）",
+      "direction": "智慧管理药学方向",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/药学院/药学/培养方案/药学院_药学（智慧管理药学方向）_2026级本科培养方案.pdf",
+      "sha256": "a448ed66c869725f8f33c0bae32183427bddfb0903affb2eeee505f9251822fd",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 442,
+        "end": 458
+      },
+      "printedPages": {
+        "start": 438,
+        "end": 454
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 113,
+      "electiveGroups": 3,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/药学院/cur-2026-100701-2550-v03.json"
+    },
+    {
+      "id": "cur-2026-100701-2550-v04",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "programTitle": "药学（生物药学基地）",
+      "direction": "生物药学基地",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/药学院/药学/培养方案/药学院_药学（生物药学基地）_2026级本科培养方案.pdf",
+      "sha256": "5cd9402762d020607acafe6f8568e07ebd05f04d6ebd72cb8a726fd96f929fbc",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 426,
+        "end": 441
+      },
+      "printedPages": {
+        "start": 422,
+        "end": 437
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 125,
+      "electiveGroups": 3,
+      "practice": 4,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/药学院/cur-2026-100701-2550-v04.json"
+    },
+    {
+      "id": "cur-2026-100701-2550-v05",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "programTitle": "药学（留学生班）",
+      "direction": "留学生班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/药学院/药学/培养方案/药学院_药学（留学生班）_2026级本科培养方案.pdf",
+      "sha256": "b0d0a19cb60238be406197d736d76c52724426142b20068ed7db194c39096270",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 473,
+        "end": 482
+      },
+      "printedPages": {
+        "start": 469,
+        "end": 478
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 10
+      },
+      "modules": 5,
+      "courses": 37,
+      "electiveGroups": 1,
+      "practice": 2,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/药学院/cur-2026-100701-2550-v05.json"
+    },
+    {
+      "id": "cur-2026-100701-2550-v06",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "programTitle": "药学（药学科学家启明实验班）",
+      "direction": "药学科学家启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/药学院/药学/培养方案/药学院_药学（药学科学家启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "cc6d72fa6799d2b6a521c3d1d1417d9b3dc1f55e4c0d36e564cb6084d9c8a77f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 389,
+        "end": 409
+      },
+      "printedPages": {
+        "start": 385,
+        "end": 405
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 21
+      },
+      "modules": 7,
+      "courses": 96,
+      "electiveGroups": 3,
+      "practice": 3,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 3,
+      "json": "data/academic/curricula/药学院/cur-2026-100701-2550-v06.json"
+    },
+    {
+      "id": "cur-2026-XD6A9D-c3c6-v01",
+      "college": "计算机科学与技术学院",
+      "major": "数学与应用数学",
+      "majorCode": null,
+      "programTitle": "数学与应用数学（强基计划实验班，智能科学）",
+      "direction": "强基计划实验班，智能科学",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/计算机科学与技术学院/数学与应用数学/培养方案/计算机科学与技术学院_数学与应用数学（强基计划实验班，智能科学）_2026级本科培养方案.pdf",
+      "sha256": "0eae91665a6e2d0c72807795d243fcdc7385ce79dc9376242cbf2ec327c4c050",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 126,
+        "end": 142
+      },
+      "printedPages": {
+        "start": 122,
+        "end": 138
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 7,
+      "courses": 91,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/计算机科学与技术学院/cur-2026-XD6A9D-c3c6-v01.json"
+    },
+    {
+      "id": "cur-2026-080910T-c3c6-standard",
+      "college": "计算机科学与技术学院",
+      "major": "数据科学与大数据技术",
+      "majorCode": "080910T",
+      "programTitle": "数据科学与大数据技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/计算机科学与技术学院/数据科学与大数据技术/培养方案/计算机科学与技术学院_数据科学与大数据技术_2026级本科培养方案.pdf",
+      "sha256": "acaf2db828840dbc0834a6021b31ce31e2e9848aa91fd69196e7060d26cfe261",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 95,
+        "end": 109
+      },
+      "printedPages": {
+        "start": 91,
+        "end": 105
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 92,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/计算机科学与技术学院/cur-2026-080910T-c3c6-standard.json"
+    },
+    {
+      "id": "cur-2026-080907T-c3c6-standard",
+      "college": "计算机科学与技术学院",
+      "major": "智能科学与技术",
+      "majorCode": "080907T",
+      "programTitle": "智能科学与技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/计算机科学与技术学院/智能科学与技术/培养方案/计算机科学与技术学院_智能科学与技术_2026级本科培养方案.pdf",
+      "sha256": "14471f28eadc757fe8286481541aec93be6193acc35b1c5f7d32f88e8d8f9663",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 110,
+        "end": 125
+      },
+      "printedPages": {
+        "start": 106,
+        "end": 121
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 95,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/计算机科学与技术学院/cur-2026-080907T-c3c6-standard.json"
+    },
+    {
+      "id": "cur-2026-080901-c3c6-standard",
+      "college": "计算机科学与技术学院",
+      "major": "计算机科学与技术",
+      "majorCode": "080901",
+      "programTitle": "计算机科学与技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/计算机科学与技术学院/计算机科学与技术/培养方案/计算机科学与技术学院_计算机科学与技术_2026级本科培养方案.pdf",
+      "sha256": "f4cac89477c80b5665eee0d8729b259dcc9e35bf2244a3f211920860de4767dc",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 63,
+        "end": 78
+      },
+      "printedPages": {
+        "start": 59,
+        "end": 74
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 94,
+      "electiveGroups": 3,
+      "practice": 7,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/计算机科学与技术学院/cur-2026-080901-c3c6-standard.json"
+    },
+    {
+      "id": "cur-2026-080901-c3c6-v02",
+      "college": "计算机科学与技术学院",
+      "major": "计算机科学与技术",
+      "majorCode": "080901",
+      "programTitle": "计算机科学与技术（图灵启明实验班）",
+      "direction": "图灵启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/计算机科学与技术学院/计算机科学与技术/培养方案/计算机科学与技术学院_计算机科学与技术（图灵启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "b2b64dbf1fad1e2bdadc5a8bb85fc05b30fb941b53664b608057b9b607582b17",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 79,
+        "end": 94
+      },
+      "printedPages": {
+        "start": 75,
+        "end": 90
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 16
+      },
+      "modules": 7,
+      "courses": 88,
+      "electiveGroups": 3,
+      "practice": 8,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/计算机科学与技术学院/cur-2026-080901-c3c6-v02.json"
+    },
+    {
+      "id": "cur-2026-130504-7608-standard",
+      "college": "设计学院",
+      "major": "产品设计",
+      "majorCode": "130504",
+      "programTitle": "产品设计",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "艺术学学士",
+      "file": "data/hust/设计学院/产品设计/培养方案/设计学院_产品设计_2026级本科培养方案.pdf",
+      "sha256": "6b4aa2e2d0dbf4618567ff0b888d29fa9c0a947c4a544ff4084a2bdd6d1b580f",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 547,
+        "end": 561
+      },
+      "printedPages": {
+        "start": 543,
+        "end": 557
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 68,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/设计学院/cur-2026-130504-7608-standard.json"
+    },
+    {
+      "id": "cur-2026-130508-7608-standard",
+      "college": "设计学院",
+      "major": "数字媒体艺术",
+      "majorCode": "130508",
+      "programTitle": "数字媒体艺术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "艺术学学士",
+      "file": "data/hust/设计学院/数字媒体艺术/培养方案/设计学院_数字媒体艺术_2026级本科培养方案.pdf",
+      "sha256": "da0c869c159aee0286a95badc6be399306e30283c1d4fcd9ff3f7eacbdedc72d",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 519,
+        "end": 532
+      },
+      "printedPages": {
+        "start": 515,
+        "end": 528
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 68,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/设计学院/cur-2026-130508-7608-standard.json"
+    },
+    {
+      "id": "cur-2026-130503-7608-standard",
+      "college": "设计学院",
+      "major": "环境设计",
+      "majorCode": "130503",
+      "programTitle": "环境设计",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "艺术学学士",
+      "file": "data/hust/设计学院/环境设计/培养方案/设计学院_环境设计_2026级本科培养方案.pdf",
+      "sha256": "a8199d4e0aef711913510dcf9bad0ec1194ee7030e1aa32272d0ad5b2bd9b97a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 533,
+        "end": 546
+      },
+      "printedPages": {
+        "start": 529,
+        "end": 542
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 69,
+      "electiveGroups": 3,
+      "practice": 5,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/设计学院/cur-2026-130503-7608-standard.json"
+    },
+    {
+      "id": "cur-2026-080902-2620-standard",
+      "college": "软件学院",
+      "major": "软件工程",
+      "majorCode": "080902",
+      "programTitle": "软件工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/软件学院/软件工程/培养方案/软件学院_软件工程_2026级本科培养方案.pdf",
+      "sha256": "31c0adfc9a7cbe93430ff170f6b3c9bc0d336083c44cd99e458d3a57abd96a9a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 524,
+        "end": 538
+      },
+      "printedPages": {
+        "start": 520,
+        "end": 534
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 66,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/软件学院/cur-2026-080902-2620-standard.json"
+    },
+    {
+      "id": "cur-2026-080902-2620-v02",
+      "college": "软件学院",
+      "major": "软件工程",
+      "majorCode": "080902",
+      "programTitle": "软件工程（AI 大模型试验班）",
+      "direction": "AI 大模型试验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/软件学院/软件工程/培养方案/软件学院_软件工程（AI 大模型试验班）_2026级本科培养方案.pdf",
+      "sha256": "2361f3ece2943f52dd4b18527ce71c7df474dc144ed95d62bd6bc3d266098365",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 539,
+        "end": 553
+      },
+      "printedPages": {
+        "start": 535,
+        "end": 549
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 63,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/软件学院/cur-2026-080902-2620-v02.json"
+    },
+    {
+      "id": "cur-2026-080902-2620-v03",
+      "college": "软件学院",
+      "major": "软件工程",
+      "majorCode": "080902",
+      "programTitle": "软件工程（人工智能方向-国际学生英文班）",
+      "direction": "人工智能方向-国际学生英文班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/软件学院/软件工程/培养方案/软件学院_软件工程（人工智能方向-国际学生英文班）_2026级本科培养方案.pdf",
+      "sha256": "ba40ef8c98a2338ceda5c83ceab06214353b010de45248fd1cf7db026ead5b4b",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 567,
+        "end": 583
+      },
+      "printedPages": {
+        "start": 563,
+        "end": 579
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 17
+      },
+      "modules": 5,
+      "courses": 46,
+      "electiveGroups": 1,
+      "practice": 11,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/软件学院/cur-2026-080902-2620-v03.json"
+    },
+    {
+      "id": "cur-2026-080902-2620-v04",
+      "college": "软件学院",
+      "major": "软件工程",
+      "majorCode": "080902",
+      "programTitle": "软件工程（国际学生）",
+      "direction": "国际学生",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/软件学院/软件工程/培养方案/软件学院_软件工程（国际学生）_2026级本科培养方案.pdf",
+      "sha256": "f00e389937eba1438a821d9531566d480c9e289d60b35cbbdbf385438fbcddea",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 554,
+        "end": 566
+      },
+      "printedPages": {
+        "start": 550,
+        "end": 562
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 13
+      },
+      "modules": 6,
+      "courses": 55,
+      "electiveGroups": 2,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/软件学院/cur-2026-080902-2620-v04.json"
+    },
+    {
+      "id": "cur-2026-080704-5671-standard",
+      "college": "集成电路学院",
+      "major": "微电子科学与工程",
+      "majorCode": "080704",
+      "programTitle": "微电子科学与工程",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/集成电路学院/微电子科学与工程/培养方案/集成电路学院_微电子科学与工程_2026级本科培养方案.pdf",
+      "sha256": "7654ad5d264741d548a4009ba05ada0c5c7275b06e110a79bb6d6ea969426747",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 257,
+        "end": 270
+      },
+      "printedPages": {
+        "start": 253,
+        "end": 266
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 14
+      },
+      "modules": 7,
+      "courses": 72,
+      "electiveGroups": 3,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/集成电路学院/cur-2026-080704-5671-standard.json"
+    },
+    {
+      "id": "cur-2026-X0D4F2-5671-v01",
+      "college": "集成电路学院",
+      "major": "物理学",
+      "majorCode": null,
+      "programTitle": "物理学（强基计划实验班，电子科学）",
+      "direction": "强基计划实验班，电子科学",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "理学学士",
+      "file": "data/hust/集成电路学院/物理学/培养方案/集成电路学院_物理学（强基计划实验班，电子科学）_2026级本科培养方案.pdf",
+      "sha256": "b239e947198cf4684f67f1ba1f41fbcee3ff104ccd654068961a9683f867c3ba",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 271,
+        "end": 293
+      },
+      "printedPages": {
+        "start": 267,
+        "end": 289
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 23
+      },
+      "modules": 8,
+      "courses": 105,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 1,
+      "json": "data/academic/curricula/集成电路学院/cur-2026-X0D4F2-5671-v01.json"
+    },
+    {
+      "id": "cur-2026-X1CDD3-5671-v01",
+      "college": "集成电路学院",
+      "major": "电子信息类",
+      "majorCode": null,
+      "programTitle": "电子信息类（集成电路启明实验班）",
+      "direction": "集成电路启明实验班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士、可计入工学博士、或工学硕士、学期进入学术型博士、学期末进行博士、完成学士、可申请工学学士、相应本科专业的学士、规定的学习年限内因故无法完成博士、中无法通过考核而不能继续作为博士、可申请转为硕士",
+      "file": "data/hust/集成电路学院/电子信息类/培养方案/集成电路学院_电子信息类（集成电路启明实验班）_2026级本科培养方案.pdf",
+      "sha256": "126362436e5e6724c7aac45dfc860a820e74e8a8bdd1b61fb3be838aad9c0a27",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 237,
+        "end": 256
+      },
+      "printedPages": {
+        "start": 233,
+        "end": 252
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 20
+      },
+      "modules": 8,
+      "courses": 102,
+      "electiveGroups": 4,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 2,
+      "json": "data/academic/curricula/集成电路学院/cur-2026-X1CDD3-5671-v01.json"
+    },
+    {
+      "id": "cur-2026-080702-5671-standard",
+      "college": "集成电路学院",
+      "major": "电子科学与技术",
+      "majorCode": "080702",
+      "programTitle": "电子科学与技术",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/集成电路学院/电子科学与技术/培养方案/集成电路学院_电子科学与技术_2026级本科培养方案.pdf",
+      "sha256": "13652b3993c7253ef0c97aa77f58edeb5770baab1e90eaa1e313eaa2cdaaaa1a",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 207,
+        "end": 221
+      },
+      "printedPages": {
+        "start": 203,
+        "end": 217
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 8,
+      "courses": 85,
+      "electiveGroups": 4,
+      "practice": 9,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/集成电路学院/cur-2026-080702-5671-standard.json"
+    },
+    {
+      "id": "cur-2026-080710T-5671-standard",
+      "college": "集成电路学院",
+      "major": "集成电路设计与集成系统",
+      "majorCode": "080710T",
+      "programTitle": "集成电路设计与集成系统",
+      "direction": "普通班",
+      "cohort": 2026,
+      "durationYears": 4,
+      "maxSemester": 8,
+      "degree": "工学学士",
+      "file": "data/hust/集成电路学院/集成电路设计与集成系统/培养方案/集成电路学院_集成电路设计与集成系统_2026级本科培养方案.pdf",
+      "sha256": "7192875b05fe5c3d9f2f187e0bc79839ea2732a0c2a2deae70de4250e2f75ce1",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "sourcePdfPages": {
+        "start": 222,
+        "end": 236
+      },
+      "printedPages": {
+        "start": 218,
+        "end": 232
+      },
+      "localPdfPages": {
+        "start": 1,
+        "end": 15
+      },
+      "modules": 7,
+      "courses": 80,
+      "electiveGroups": 3,
+      "practice": 10,
+      "status": "published",
+      "reviewStatus": "machine_verified",
+      "issues": 0,
+      "json": "data/academic/curricula/集成电路学院/cur-2026-080710T-5671-standard.json"
+    }
+  ]
+}

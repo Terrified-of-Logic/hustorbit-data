@@ -1,0 +1,4607 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-X2B0DE-a4ae-v01",
+      "college": "未来技术学院",
+      "major": "交叉工程",
+      "majorCode": null,
+      "majorCodeStatus": "not_published",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "未来技术实验班",
+      "programTitle": "交叉工程（未来技术实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/未来技术学院/交叉工程/培养方案/未来技术学院_交叉工程（未来技术实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–34；印刷页 580–613；原分册 PDF 584–617",
+        "sha256": "8a845f2a3e2cc4c29bab124f2a5f10ee413375e339a123518f92b9316eaf3aec"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 584,
+          "end": 617
+        },
+        "printedPages": {
+          "start": 580,
+          "end": 613
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 34
+        },
+        "sha256": "8a845f2a3e2cc4c29bab124f2a5f10ee413375e339a123518f92b9316eaf3aec",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "printed": [
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595,
+            596,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613
+          ],
+          "volume": [
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595,
+            596,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            605,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 4,
+          "printed": 583,
+          "volume": 587
+        },
+        "credits": {
+          "local": 4,
+          "printed": 583,
+          "volume": 587
+        },
+        "extracurricular": {
+          "local": 5,
+          "printed": 584,
+          "volume": 588
+        },
+        "planTable": {
+          "local": 8,
+          "printed": 587,
+          "volume": 591
+        },
+        "semesterTable": {
+          "local": 15,
+          "printed": 594,
+          "volume": 598
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 157.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 4,
+          "printed": 583,
+          "volume": 587
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 157.0,
+            "practiceCredits": 42.875,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 516.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 48.5,
+                "hours": 784.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 28.5,
+                "hours": 480.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 15.0,
+                "hours": 240.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.0,
+                "hours": null
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "选修",
+                "credits": 6.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 157.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "RMWZ0003",
+              "name": "军事理论",
+              "credits": 0.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "RMWZ0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "36"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 587；原分册 PDF 591",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              587
+            ],
+            "volume": [
+              591
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 8；印刷页 587；原分册 PDF 591",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              587
+            ],
+            "volume": [
+              591
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 48.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 48.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "OEI0591",
+              "name": "科技阅读与写作",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0552",
+              "name": "微积分（A）（上）",
+              "credits": 6.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "MAT0722",
+              "name": "线性代数（A）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0592",
+              "name": "概率论与数理统计（A）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "QMXY0001",
+              "name": "工程导论",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "QMXY0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 587,
+                "volume": 591
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MESE0017",
+              "name": "机械设计理论与方法（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0532",
+              "name": "微积分（A）（下）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CST2141",
+              "name": "计算机组成原理",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST2141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST2151",
+              "name": "计算机组成原理实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST2151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0701",
+              "name": "数理方程与特殊函数",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SFT0000",
+              "name": "线性电路理论与实验",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 587–588；原分册 PDF 591–592",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              587,
+              588
+            ],
+            "volume": [
+              591,
+              592
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 28.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 28.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFT0015",
+              "name": "软件技术基础",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "SFT0001",
+              "name": "普通化学",
+              "credits": 3.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFT0102",
+              "name": "算法设计与分析",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SFT0002",
+              "name": "信号与线性系统",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0004",
+              "name": "工科理论物理学（一）",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "OEI0117",
+              "name": "工程光学",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0117",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "OEI0118",
+              "name": "工程光学实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "OEI0118",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFT0005",
+              "name": "工科理论物理学（二）",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MESE5662",
+              "name": "机器人学",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE5662",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 588；原分册 PDF 592",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              588
+            ],
+            "volume": [
+              592
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 15.0,
+          "electiveMinCredits": 15.0,
+          "totalMinCredits": 15.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EEE0721",
+              "name": "电路理论（五）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EEE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 588,
+                "volume": 592
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MESE5821",
+              "name": "学科（专业）概论",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5821",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AE0662",
+              "name": "材料力学",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AE0662",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "OEI0002",
+              "name": "单片机原理及应用",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0026",
+              "name": "电动力学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0018",
+              "name": "机械工程智能系统（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE2402",
+              "name": "机械设计理论与方法（二）",
+              "credits": 5.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE2402",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "SFT0091",
+              "name": "基础生命科学（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0014",
+              "name": "单片机与嵌入式系统",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SFT0061",
+              "name": "电子器件与电路",
+              "credits": 4.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "ENS2031",
+              "name": "定量生理学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ENS2031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE2382",
+              "name": "机电控制与检测（二）",
+              "credits": 5.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE2382",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "MESE6091",
+              "name": "机器人学的几何基础",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0019",
+              "name": "机械工程智能系统（二）",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0101",
+              "name": "基础生命科学（二）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BIO2081",
+              "name": "解剖与生理学",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BIO2091",
+              "name": "解剖与生理学实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0121",
+              "name": "模式识别与机器学习",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "ENS2021",
+              "name": "生物医学数字信号处理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ENS2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT5664",
+              "name": "数字信号处理",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5664",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0134",
+              "name": "AI光电融合计算原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0134",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0010",
+              "name": "光电探测与信号处理",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "OEI2171",
+              "name": "光纤光学",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI2171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SFT0141",
+              "name": "光学原理",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "MESE6342",
+              "name": "机电控制与检测（三）",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6342",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE1241",
+              "name": "机器人仿真与编程",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE1241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SFT0103",
+              "name": "机器学习进阶",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0103",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MESE0020",
+              "name": "机械工程智能系统（三）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0013",
+              "name": "激光原理与技术",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MESE1221",
+              "name": "计算机视觉",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE1221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AUT6082",
+              "name": "脑与认知科学导论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6082",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5501",
+              "name": "人机交互技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2261",
+              "name": "生物医学传感检测与仪器",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "BIO2271",
+              "name": "生物医学传感检测与仪器实验",
+              "credits": 0.75,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO2291",
+              "name": "生物医学数字信号处理实验",
+              "credits": 0.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 589,
+                "volume": 593
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT6331",
+              "name": "视觉认知工程",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5951",
+              "name": "数据科学基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5951",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5641",
+              "name": "数字图像处理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0100",
+              "name": "医学人工智能+",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0100",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "AUT6231",
+              "name": "智能芯片设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT2222",
+              "name": "自动控制原理（一）",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT2222",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "SFT0131",
+              "name": "最优化理论与方法",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BIO5061",
+              "name": "超声概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0060",
+              "name": "多体系统动力学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0060",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5201",
+              "name": "飞行器制导控制基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0076",
+              "name": "高级机器学习理论/技术（学专分离）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0076",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0054",
+              "name": "工程测试与信号分析",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0063",
+              "name": "管理学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0063",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0019",
+              "name": "光波导技术",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0064",
+              "name": "光电检测技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0064",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0024",
+              "name": "光电器件化学基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0023",
+              "name": "光电器件物理基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0037",
+              "name": "光电信号处理",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "OEI5351",
+              "name": "光电子器件导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0101",
+              "name": "光电子器件工艺原理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI5361",
+              "name": "光网络技术",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI0091",
+              "name": "光学薄膜设计与应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0022",
+              "name": "光子学与光电子学",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0036",
+              "name": "硅基光子学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0056",
+              "name": "机电一体化控制技术与系统",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0056",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0049",
+              "name": "机械振动学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0049",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0020",
+              "name": "激光光学",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0018",
+              "name": "计算电磁学",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AUT0531",
+              "name": "计算方法（二）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5351",
+              "name": "计算机视觉",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0057",
+              "name": "计算机图形学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0057",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0058",
+              "name": "计算几何与算法设计",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0058",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0047",
+              "name": "计算力学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0047",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0086",
+              "name": "计算神经科学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0086",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 11,
+                "printed": 590,
+                "volume": 594
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0062",
+              "name": "精密测量原理和技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0087",
+              "name": "矩阵论",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0087",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0080",
+              "name": "决策支持系统",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0080",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0077",
+              "name": "模式识别理论/技术（学专分离）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0077",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0070",
+              "name": "纳米科学导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0070",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0033",
+              "name": "平面光学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6101",
+              "name": "群体智能",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0059",
+              "name": "软件工程与面向对象技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0059",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0067",
+              "name": "生产计划与控制",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0067",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0096",
+              "name": "生物信息学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0096",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0095",
+              "name": "生物医学工程进展",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0095",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0084",
+              "name": "数据统计与监测",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0084",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0090",
+              "name": "数理统计",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0090",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0044",
+              "name": "数值方法",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0044",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0048",
+              "name": "数字信号分析理论与实践",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0088",
+              "name": "随机过程",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0088",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0079",
+              "name": "随机运筹学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0079",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0053",
+              "name": "微纳制造技术基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0053",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0078",
+              "name": "系统辨识",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0078",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5841",
+              "name": "细胞力学与生物力医学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0045",
+              "name": "现代控制工程",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0045",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0055",
+              "name": "现代数控技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0082",
+              "name": "现代数字图像处理理论/技术（学专分离）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0082",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0092",
+              "name": "现代医学图像处理",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0092",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0052",
+              "name": "现代制造过程技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0072",
+              "name": "现代最优化理论与方法",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0097",
+              "name": "相干光通信技术",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0097",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0035",
+              "name": "信息光电子器件",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0043",
+              "name": "学术规范与论文写作",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SFT0093",
+              "name": "医学影像学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0093",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0065",
+              "name": "仪器智能",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0065",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0046",
+              "name": "有限元分析及应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0046",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0050",
+              "name": "运筹学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT6191",
+              "name": "智能机器人",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 12,
+                "printed": 591,
+                "volume": 595
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "AUT5871",
+              "name": "智能计算（一）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0083",
+              "name": "自适应与学习系统",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0083",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5681",
+              "name": "组织工程导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0094",
+              "name": "组织光学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0094",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0034",
+              "name": "MEMS设计与集成技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5051",
+              "name": "PET概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0040",
+              "name": "储能原理与技术",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0026",
+              "name": "非线性光学",
+              "credits": 3.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0025",
+              "name": "光电测试方法",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0027",
+              "name": "光电成像原理与技术",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0038",
+              "name": "光谱学技术",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0066",
+              "name": "机械创新设计",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0066",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0089",
+              "name": "数值分析",
+              "credits": 3.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0089",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0042",
+              "name": "太阳能电池",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0073",
+              "name": "凸优化理论及算法",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0069",
+              "name": "图像分析",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0069",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0039",
+              "name": "先进光纤通信系统",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0029",
+              "name": "现代激光物理与技术",
+              "credits": 3.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFT0028",
+              "name": "现代实用光学系统",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFT0085",
+              "name": "智能计算系统",
+              "credits": 2.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0085",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9–13；印刷页 588–592；原分册 PDF 592–596",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "printed": [
+              588,
+              589,
+              590,
+              591,
+              592
+            ],
+            "volume": [
+              592,
+              593,
+              594,
+              595,
+              596
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFT0007",
+              "name": "创客训练营",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SFT0006",
+              "name": "未来产业认知实践",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SFT0211",
+              "name": "科研认知实践",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 13,
+                "printed": 592,
+                "volume": 596
+              },
+              "hours": [
+                "18w"
+              ]
+            },
+            {
+              "code": "SFT0104",
+              "name": "本科毕业设计（论文）",
+              "credits": 14.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFT0104",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "21w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 13–14；印刷页 592–593；原分册 PDF 596–597",
+          "sourcePageRefs": {
+            "local": [
+              13,
+              14
+            ],
+            "printed": [
+              592,
+              593
+            ],
+            "volume": [
+              596,
+              597
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "requirementType": "elective",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 6.0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SFT0008",
+              "name": "串编课程综合实践",
+              "credits": 6.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "36w"
+              ]
+            },
+            {
+              "code": "SFT0181",
+              "name": "创新项目实践",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "6w"
+              ]
+            },
+            {
+              "code": "SFT0191",
+              "name": "企业项目实践",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "SFT0171",
+              "name": "专业方向课程设计",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SFT0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "2w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 14；印刷页 593；原分册 PDF 597",
+          "sourcePageRefs": {
+            "local": [
+              14
+            ],
+            "printed": [
+              593
+            ],
+            "volume": [
+              597
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MESE1291",
+              "name": "机械工程学科导论",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE1291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "18"
+              ]
+            },
+            {
+              "code": "EEE0007",
+              "name": "电路测试基础实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EEE0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EEE0671",
+              "name": "电路测试实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EEE0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EEE0701",
+              "name": "电路理论",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EEE0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "BIO0541",
+              "name": "基础化学",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "AE0611",
+              "name": "理论力学（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EIC0801",
+              "name": "模拟电子技术实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0591",
+              "name": "模拟电子技术（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "AUT0005",
+              "name": "人工智能数学基础",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC0751",
+              "name": "数字电路与逻辑设计",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MESE1131",
+              "name": "机电控制与检测（一）",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE1131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT6282",
+              "name": "计算机组成与嵌入式系统",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6282",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "AUT2101",
+              "name": "控制原理",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EIC0811",
+              "name": "数字逻辑与系统设计基础",
+              "credits": 4.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC0811",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "AUT0571",
+              "name": "信号分析",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EIC5031",
+              "name": "传感器技术及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EIC5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AUT5381",
+              "name": "计算机网络",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT5381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NAO0571",
+              "name": "流体力学（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "NAO0571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE5642",
+              "name": "柔性电子制造技术基础",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5642",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "OEI0120",
+              "name": "半导体光电子学",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI0120",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 14,
+                "printed": 593,
+                "volume": 597
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 14；印刷页 593；原分册 PDF 597",
+          "sourcePageRefs": {
+            "local": [
+              14
+            ],
+            "printed": [
+              593
+            ],
+            "volume": [
+              597
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 15.0,
+          "options": [
+            "EEE0721",
+            "MESE5821",
+            "AE0662",
+            "OEI0002",
+            "OEI0026",
+            "MESE0018",
+            "MESE2402",
+            "SFT0091",
+            "SFT0014",
+            "SFT0061",
+            "ENS2031",
+            "MESE2382",
+            "MESE6091",
+            "MESE0019",
+            "SFT0101",
+            "BIO2081",
+            "BIO2091",
+            "SFT0121",
+            "ENS2021",
+            "AUT5664",
+            "OEI0134",
+            "SFT0010",
+            "OEI2171",
+            "SFT0141",
+            "MESE6342",
+            "MESE1241",
+            "SFT0103",
+            "MESE0020",
+            "SFT0013",
+            "MESE1221",
+            "AUT6082",
+            "AUT5501",
+            "BIO2261",
+            "BIO2271",
+            "BIO2291",
+            "AUT6331",
+            "AUT5951",
+            "AUT5641",
+            "SFT0100",
+            "AUT6231",
+            "AUT2222",
+            "SFT0131",
+            "BIO5061",
+            "SFT0060",
+            "AUT5201",
+            "SFT0076",
+            "SFT0054",
+            "SFT0063",
+            "SFT0019",
+            "SFT0064",
+            "SFT0024",
+            "SFT0023",
+            "SFT0037",
+            "OEI5351",
+            "OEI0101",
+            "OEI5361",
+            "OEI0091",
+            "SFT0022",
+            "SFT0036",
+            "SFT0056",
+            "SFT0049",
+            "SFT0020",
+            "SFT0018",
+            "AUT0531",
+            "AUT5351",
+            "SFT0057",
+            "SFT0058",
+            "SFT0047",
+            "SFT0086",
+            "SFT0062",
+            "SFT0087",
+            "SFT0080",
+            "SFT0077",
+            "SFT0070",
+            "SFT0033",
+            "AUT6101",
+            "SFT0059",
+            "SFT0067",
+            "SFT0096",
+            "SFT0095",
+            "SFT0084",
+            "SFT0090",
+            "SFT0044",
+            "SFT0048",
+            "SFT0088",
+            "SFT0079",
+            "SFT0053",
+            "SFT0078",
+            "BIO5841",
+            "SFT0045",
+            "SFT0055",
+            "SFT0082",
+            "SFT0092",
+            "SFT0052",
+            "SFT0072",
+            "SFT0097",
+            "SFT0035",
+            "SFT0043",
+            "SFT0093",
+            "SFT0065",
+            "SFT0046",
+            "SFT0050",
+            "AUT6191",
+            "AUT5871",
+            "SFT0083",
+            "BIO5681",
+            "SFT0094",
+            "SFT0034",
+            "BIO5051",
+            "SFT0040",
+            "SFT0026",
+            "SFT0025",
+            "SFT0027",
+            "SFT0038",
+            "SFT0066",
+            "SFT0089",
+            "SFT0042",
+            "SFT0073",
+            "SFT0069",
+            "SFT0039",
+            "SFT0029",
+            "SFT0028",
+            "SFT0085"
+          ],
+          "optionKeys": [
+            "EEE0721",
+            "MESE5821",
+            "AE0662",
+            "OEI0002",
+            "OEI0026",
+            "MESE0018",
+            "MESE2402",
+            "SFT0091",
+            "SFT0014",
+            "SFT0061",
+            "ENS2031",
+            "MESE2382",
+            "MESE6091",
+            "MESE0019",
+            "SFT0101",
+            "BIO2081",
+            "BIO2091",
+            "SFT0121",
+            "ENS2021",
+            "AUT5664",
+            "OEI0134",
+            "SFT0010",
+            "OEI2171",
+            "SFT0141",
+            "MESE6342",
+            "MESE1241",
+            "SFT0103",
+            "MESE0020",
+            "SFT0013",
+            "MESE1221",
+            "AUT6082",
+            "AUT5501",
+            "BIO2261",
+            "BIO2271",
+            "BIO2291",
+            "AUT6331",
+            "AUT5951",
+            "AUT5641",
+            "SFT0100",
+            "AUT6231",
+            "AUT2222",
+            "SFT0131",
+            "BIO5061",
+            "SFT0060",
+            "AUT5201",
+            "SFT0076",
+            "SFT0054",
+            "SFT0063",
+            "SFT0019",
+            "SFT0064",
+            "SFT0024",
+            "SFT0023",
+            "SFT0037",
+            "OEI5351",
+            "OEI0101",
+            "OEI5361",
+            "OEI0091",
+            "SFT0022",
+            "SFT0036",
+            "SFT0056",
+            "SFT0049",
+            "SFT0020",
+            "SFT0018",
+            "AUT0531",
+            "AUT5351",
+            "SFT0057",
+            "SFT0058",
+            "SFT0047",
+            "SFT0086",
+            "SFT0062",
+            "SFT0087",
+            "SFT0080",
+            "SFT0077",
+            "SFT0070",
+            "SFT0033",
+            "AUT6101",
+            "SFT0059",
+            "SFT0067",
+            "SFT0096",
+            "SFT0095",
+            "SFT0084",
+            "SFT0090",
+            "SFT0044",
+            "SFT0048",
+            "SFT0088",
+            "SFT0079",
+            "SFT0053",
+            "SFT0078",
+            "BIO5841",
+            "SFT0045",
+            "SFT0055",
+            "SFT0082",
+            "SFT0092",
+            "SFT0052",
+            "SFT0072",
+            "SFT0097",
+            "SFT0035",
+            "SFT0043",
+            "SFT0093",
+            "SFT0065",
+            "SFT0046",
+            "SFT0050",
+            "AUT6191",
+            "AUT5871",
+            "SFT0083",
+            "BIO5681",
+            "SFT0094",
+            "SFT0034",
+            "BIO5051",
+            "SFT0040",
+            "SFT0026",
+            "SFT0025",
+            "SFT0027",
+            "SFT0038",
+            "SFT0066",
+            "SFT0089",
+            "SFT0042",
+            "SFT0073",
+            "SFT0069",
+            "SFT0039",
+            "SFT0029",
+            "SFT0028",
+            "SFT0085"
+          ],
+          "sourcePages": "拆分 PDF 9–13；印刷页 588–592；原分册 PDF 592–596",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "printed": [
+              588,
+              589,
+              590,
+              591,
+              592
+            ],
+            "volume": [
+              592,
+              593,
+              594,
+              595,
+              596
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "minCredits": 6.0,
+          "options": [
+            "SFT0008",
+            "SFT0181",
+            "SFT0191",
+            "SFT0171"
+          ],
+          "optionKeys": [
+            "SFT0008",
+            "SFT0181",
+            "SFT0191",
+            "SFT0171"
+          ],
+          "sourcePages": "拆分 PDF 14；印刷页 593；原分册 PDF 597",
+          "sourcePageRefs": {
+            "local": [
+              14
+            ],
+            "printed": [
+              593
+            ],
+            "volume": [
+              597
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "MESE1291",
+            "EEE0007",
+            "EEE0671",
+            "EEE0701",
+            "BIO0541",
+            "AE0611",
+            "EIC0801",
+            "EIC0591",
+            "AUT0005",
+            "EIC0751",
+            "MESE1131",
+            "AUT6282",
+            "AUT2101",
+            "EIC0811",
+            "AUT0571",
+            "EIC5031",
+            "AUT5381",
+            "NAO0571",
+            "MESE5642",
+            "OEI0120"
+          ],
+          "optionKeys": [
+            "MESE1291",
+            "EEE0007",
+            "EEE0671",
+            "EEE0701",
+            "BIO0541",
+            "AE0611",
+            "EIC0801",
+            "EIC0591",
+            "AUT0005",
+            "EIC0751",
+            "MESE1131",
+            "AUT6282",
+            "AUT2101",
+            "EIC0811",
+            "AUT0571",
+            "EIC5031",
+            "AUT5381",
+            "NAO0571",
+            "MESE5642",
+            "OEI0120"
+          ],
+          "sourcePages": "拆分 PDF 14；印刷页 593；原分册 PDF 597",
+          "sourcePageRefs": {
+            "local": [
+              14
+            ],
+            "printed": [
+              593
+            ],
+            "volume": [
+              597
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "创客训练营",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "SFT0007",
+          "courseKey": "SFT0007",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 13,
+            "printed": 592,
+            "volume": 596
+          }
+        },
+        {
+          "name": "未来产业认知实践",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "SFT0006",
+          "courseKey": "SFT0006",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 13,
+            "printed": 592,
+            "volume": 596
+          }
+        },
+        {
+          "name": "科研认知实践",
+          "credits": 3.0,
+          "semester": 3,
+          "code": "SFT0211",
+          "courseKey": "SFT0211",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 13,
+            "printed": 592,
+            "volume": 596
+          }
+        },
+        {
+          "name": "本科毕业设计（论文）",
+          "credits": 14.0,
+          "semester": 7,
+          "code": "SFT0104",
+          "courseKey": "SFT0104",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 14,
+            "printed": 593,
+            "volume": 597
+          }
+        },
+        {
+          "name": "串编课程综合实践",
+          "credits": 6.0,
+          "semester": 5,
+          "code": "SFT0008",
+          "courseKey": "SFT0008",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 14,
+            "printed": 593,
+            "volume": 597
+          }
+        },
+        {
+          "name": "创新项目实践",
+          "credits": 3.0,
+          "semester": 5,
+          "code": "SFT0181",
+          "courseKey": "SFT0181",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 14,
+            "printed": 593,
+            "volume": 597
+          }
+        },
+        {
+          "name": "企业项目实践",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "SFT0191",
+          "courseKey": "SFT0191",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 14,
+            "printed": 593,
+            "volume": 597
+          }
+        },
+        {
+          "name": "专业方向课程设计",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "SFT0171",
+          "courseKey": "SFT0171",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 14,
+            "printed": 593,
+            "volume": 597
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 587,
+            "volume": 591
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "素质教育基础课程（选修）要求共10学分：（1）思政选择性必修2学分；（2）素质教育基础选修课程8学4分，含美育类课程2学分，一般“人文与艺术”模块所选修10160有课程均可认定为美育）（3）实验班建议选修《大学生批判性思维》《创新管理》课程（1-8学期）必修要求合计4144选修最低要求建议10160修读要求总计14304",
+          "sourcePageRefs": {
+            "local": 15,
+            "printed": 594,
+            "volume": 598
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动         人文实践类、公益类活动                      选修课程                            1-3",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "text": "英语及计算机考试                语言类技能评估                     选修课程                            1-3",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "text": "竞赛                 科创竞赛                      选修课程                            1-6",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "text": "论文                 学术研究                      选修课程                            1-5",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          },
+          {
+            "text": "专利                 产业应用                      选修课程                            1-5",
+            "sourcePageRefs": {
+              "local": 5,
+              "printed": 584,
+              "volume": 588
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 5",
+        "sourcePageRefs": {
+          "local": [
+            5
+          ],
+          "printed": [
+            584
+          ],
+          "volume": [
+            588
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 189,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 1
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": [
+          {
+            "code": "semester_plan_extra",
+            "message": "学期计划中有 1 个课程代码未出现在模块课程表；可能是未列出的选修/研究生课程。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 15,
+              "printed": 594,
+              "volume": 598
+            }
+          },
+          {
+            "code": "major_code_missing",
+            "message": "专业目录中未匹配到官方专业代码；majorCode 置空。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 1,
+              "printed": 580,
+              "volume": 584
+            }
+          }
+        ]
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

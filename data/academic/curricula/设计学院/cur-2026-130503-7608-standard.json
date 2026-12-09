@@ -1,0 +1,2178 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-130503-7608-standard",
+      "college": "设计学院",
+      "major": "环境设计",
+      "majorCode": "130503",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "环境设计",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "艺术学学士",
+      "degrees": [
+        "艺术学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/设计学院/环境设计/培养方案/设计学院_环境设计_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–14；印刷页 529–542；原分册 PDF 533–546",
+        "sha256": "a8199d4e0aef711913510dcf9bad0ec1194ee7030e1aa32272d0ad5b2bd9b97a"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 533,
+          "end": 546
+        },
+        "printedPages": {
+          "start": 529,
+          "end": 542
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 14
+        },
+        "sha256": "a8199d4e0aef711913510dcf9bad0ec1194ee7030e1aa32272d0ad5b2bd9b97a",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "printed": [
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542
+          ],
+          "volume": [
+            533,
+            534,
+            535,
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 530,
+          "volume": 534
+        },
+        "credits": {
+          "local": 2,
+          "printed": 530,
+          "volume": 534
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 530,
+          "volume": 534
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 532,
+          "volume": 536
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 536,
+          "volume": 540
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 143.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 530,
+          "volume": 534
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 143.0,
+            "practiceCredits": 52.0,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 39.5,
+                "hours": 632.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 29.0,
+                "hours": 464.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 13.0,
+                "hours": 208.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.5,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 6.0,
+                "hours": 96.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 143.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 532,
+                "volume": 536
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 532–533；原分册 PDF 536–537",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              532,
+              533
+            ],
+            "volume": [
+              536,
+              537
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 532；原分册 PDF 536",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              532
+            ],
+            "volume": [
+              536
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 39.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 39.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SOD0005",
+              "name": "绘画造型一：本源与观念",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SOD0006",
+              "name": "跨院系交叉系列课程（1）Python语言",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SOD0003",
+              "name": "设计史（B）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0007",
+              "name": "绘画造型二：色彩与文化",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0015",
+              "name": "科学与科幻：B计划",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0018",
+              "name": "设计形态：环境认知与空间设计基础",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SOD0008",
+              "name": "造物研究一：考工与当代传心",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0009",
+              "name": "职业发展与社会适应",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SOD0013",
+              "name": "交互软硬件技术",
+              "credits": 6.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SOD0012",
+              "name": "跨院系交叉系列课程（2）：医学、机械与人工智能",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SOD0022",
+              "name": "设计工程学（B）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SOD0010",
+              "name": "造物研究二：未来推演与实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 533,
+                "volume": 537
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0028",
+              "name": "服务设计：商业空间系统与体验流程",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SOD0025",
+              "name": "人因工程学：环境感知",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 533–534；原分册 PDF 537–538",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              533,
+              534
+            ],
+            "volume": [
+              537,
+              538
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 29.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 29.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SOD0036",
+              "name": "居住空间环境设计",
+              "credits": 6.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SOD0038",
+              "name": "商业空间设计",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SOD0037",
+              "name": "未来酒店空间创新设计",
+              "credits": 5.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "SOD0039",
+              "name": "艺术介入城市空间设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0042",
+              "name": "城乡人居环境可持续综合设计",
+              "credits": 6.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SOD0040",
+              "name": "叙事环境与数字文化转译",
+              "credits": 6.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "96"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 534；原分册 PDF 538",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              534
+            ],
+            "volume": [
+              538
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 13.0,
+          "electiveMinCredits": 13.0,
+          "totalMinCredits": 13.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SOD0086",
+              "name": "-数字化原型技术三维数字造型",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0086",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SOD0085",
+              "name": "-数字化原型技术数字视频、声音与二维数字造型",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0085",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SOD0058",
+              "name": "智能视听技术",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0058",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0056",
+              "name": "参数化设计",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0056",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0064",
+              "name": "创意策划与影视决策",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0064",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0055",
+              "name": "高等数学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0063",
+              "name": "花艺设计与创意",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0063",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SOD0057",
+              "name": "计算设计",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0057",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0066",
+              "name": "空间装置艺术设计",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0066",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SOD0062",
+              "name": "拼贴艺术",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0065",
+              "name": "无障碍设计",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0065",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 534,
+                "volume": 538
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SOD0070",
+              "name": "版式设计与印刷",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0070",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0075",
+              "name": "包容性设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0075",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0068",
+              "name": "城市可持续设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0068",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0069",
+              "name": "家具设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0069",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0071",
+              "name": "设计研究与写作",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SOD0073",
+              "name": "摄影与数字影像",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0074",
+              "name": "园林植物学",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0074",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "SOD0060",
+              "name": "AI与绘画艺术创作",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0060",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0076",
+              "name": "AI智能体设计与创意应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0076",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0081",
+              "name": "创新产业政策发展",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "SOD0082",
+              "name": "雕塑艺术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0082",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0078",
+              "name": "公共设施设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0078",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0083",
+              "name": "媒介材料研究",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0083",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0079",
+              "name": "品牌营销设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0079",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0077",
+              "name": "数据与信息可视化",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0077",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0061",
+              "name": "智能可穿戴设计",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0084",
+              "name": "AI+数智医疗创新",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0084",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 534–535；原分册 PDF 538–539",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              534,
+              535
+            ],
+            "volume": [
+              538,
+              539
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SOD0048",
+              "name": "艺术考察：跨文化在地实践",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SOD0049",
+              "name": "创新创业实践",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0049",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SOD0050",
+              "name": "专业设计认识实习",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "SOD0052",
+              "name": "毕业设计（论文）",
+              "credits": 16.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "32w"
+              ]
+            },
+            {
+              "code": "SOD0051",
+              "name": "毕业实习",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 535,
+                "volume": 539
+              },
+              "hours": [
+                "4w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 535；原分册 PDF 539",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              535
+            ],
+            "volume": [
+              539
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 6.0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SOD0059",
+              "name": "野外研究",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0059",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 536,
+                "volume": 540
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0067",
+              "name": "材料与施工",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0067",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 536,
+                "volume": 540
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0072",
+              "name": "陈设与空间语境",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 536,
+                "volume": 540
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0080",
+              "name": "设计组织与协作",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "SOD0080",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 536,
+                "volume": 540
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 536；原分册 PDF 540",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              536
+            ],
+            "volume": [
+              540
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 13.0,
+          "options": [
+            "SOD0086",
+            "SOD0085",
+            "SOD0058",
+            "SOD0056",
+            "SOD0064",
+            "SOD0055",
+            "SOD0063",
+            "SOD0057",
+            "SOD0066",
+            "SOD0062",
+            "SOD0065",
+            "SOD0070",
+            "SOD0075",
+            "SOD0068",
+            "SOD0069",
+            "SOD0071",
+            "SOD0073",
+            "SOD0074",
+            "SOD0060",
+            "SOD0076",
+            "SOD0081",
+            "SOD0082",
+            "SOD0078",
+            "SOD0083",
+            "SOD0079",
+            "SOD0077",
+            "SOD0061",
+            "SOD0084"
+          ],
+          "optionKeys": [
+            "SOD0086",
+            "SOD0085",
+            "SOD0058",
+            "SOD0056",
+            "SOD0064",
+            "SOD0055",
+            "SOD0063",
+            "SOD0057",
+            "SOD0066",
+            "SOD0062",
+            "SOD0065",
+            "SOD0070",
+            "SOD0075",
+            "SOD0068",
+            "SOD0069",
+            "SOD0071",
+            "SOD0073",
+            "SOD0074",
+            "SOD0060",
+            "SOD0076",
+            "SOD0081",
+            "SOD0082",
+            "SOD0078",
+            "SOD0083",
+            "SOD0079",
+            "SOD0077",
+            "SOD0061",
+            "SOD0084"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 534–535；原分册 PDF 538–539",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              534,
+              535
+            ],
+            "volume": [
+              538,
+              539
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 6.0,
+          "options": [
+            "SOD0059",
+            "SOD0067",
+            "SOD0072",
+            "SOD0080"
+          ],
+          "optionKeys": [
+            "SOD0059",
+            "SOD0067",
+            "SOD0072",
+            "SOD0080"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 536；原分册 PDF 540",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              536
+            ],
+            "volume": [
+              540
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "艺术考察：跨文化在地实践",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "SOD0048",
+          "courseKey": "SOD0048",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 535,
+            "volume": 539
+          }
+        },
+        {
+          "name": "创新创业实践",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "SOD0049",
+          "courseKey": "SOD0049",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 535,
+            "volume": 539
+          }
+        },
+        {
+          "name": "专业设计认识实习",
+          "credits": 0.5,
+          "semester": 5,
+          "code": "SOD0050",
+          "courseKey": "SOD0050",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 535,
+            "volume": 539
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 16.0,
+          "semester": 7,
+          "code": "SOD0052",
+          "courseKey": "SOD0052",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 535,
+            "volume": 539
+          }
+        },
+        {
+          "name": "毕业实习",
+          "credits": 2.0,
+          "semester": 7,
+          "code": "SOD0051",
+          "courseKey": "SOD0051",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 535,
+            "volume": 539
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 532,
+            "volume": 536
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 530,
+              "volume": 534
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 530,
+              "volume": 534
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 530,
+              "volume": 534
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 530,
+              "volume": 534
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 530,
+              "volume": 534
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 530,
+              "volume": 534
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动            社会实践活动             提交社会调查报告，通过答辩者             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实践",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "社会实践活动           实践活动积极分子           活动积极分子者，集体被校团委或团省           2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "委评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国大学英语六级考试            考试成绩达到学校要求者               2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试           托福考试                  达 90 分以上者              3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试           雅思考试                  达 6.5 分以上者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试           GRE 考试                达 310 分以上者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试        全国计算机等级考试               获二级以上证书者                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试     全国计算机软件资格、水平考试              获程序员证书者                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试     全国计算机软件资格、水平考试            获高级程序员证书者                3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "英语及计算机考试     全国计算机软件资格、水平考试            获系统分析员证书者                4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "其它               讲座               业界课程，提交报告                1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "其它               讲座              大师讲堂课程，提交报告               1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "其它               讲座               课外工作坊，提交报告               1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               校级                      获一等奖者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               校级                      获二等奖者             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               校级                      获三等奖者             1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               省级                      获一等奖者             4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               省级                      获二等奖者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               省级                      获三等奖者             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               全国                      获一等奖者             6",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               全国                      获二等奖者             4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "竞赛               全国                      获三等奖者             3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "论文         在全国性刊物发表论文                     每篇              2-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "科研      视参与科研项目时间与科研能力                    每项              1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          },
+          {
+            "text": "创新实践          视创新情况                       每项              1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 531,
+              "volume": 535
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            530,
+            531
+          ],
+          "volume": [
+            534,
+            535
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 69,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

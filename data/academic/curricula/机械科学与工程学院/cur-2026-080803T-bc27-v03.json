@@ -1,0 +1,2887 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080803T-bc27-v03",
+      "college": "机械科学与工程学院",
+      "major": "机器人工程",
+      "majorCode": "080803T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "科创实验班",
+      "programTitle": "机器人工程（科创实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/机械科学与工程学院/机器人工程/培养方案/机械科学与工程学院_机器人工程（科创实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 70–85；原分册 PDF 74–89",
+        "sha256": "6578556ea03f2bcf712110f99f4abf2730c4105b90351082c0b4299ee114e5a8"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 74,
+          "end": 89
+        },
+        "printedPages": {
+          "start": 70,
+          "end": 85
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "6578556ea03f2bcf712110f99f4abf2730c4105b90351082c0b4299ee114e5a8",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85
+          ],
+          "volume": [
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 71,
+          "volume": 75
+        },
+        "credits": {
+          "local": 2,
+          "printed": 71,
+          "volume": 75
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 71,
+          "volume": 75
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 74,
+          "volume": 78
+        },
+        "semesterTable": {
+          "local": 10,
+          "printed": 79,
+          "volume": 83
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 158.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 71,
+          "volume": 75
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 158.0,
+            "practiceCredits": 42.5,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 22.5,
+                "hours": 440.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 49.0,
+                "hours": 784.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 28.5,
+                "hours": 456.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 23.5,
+                "hours": 376.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.5,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 158.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 22.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 22.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SSE0022",
+              "name": "人工智能概论（B）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SSE0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 74,
+                "volume": 78
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 74–75；原分册 PDF 78–79",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              74,
+              75
+            ],
+            "volume": [
+              78,
+              79
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 74；原分册 PDF 78",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              74
+            ],
+            "volume": [
+              78
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 49.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 49.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "NCC0001",
+              "name": "计算机及程序设计基础（C++)",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0061",
+              "name": "线性代数与数值代数",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MESE0017",
+              "name": "机械设计理论与方法（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MESE0231",
+              "name": "数据科学与机器学习（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0701",
+              "name": "电路理论",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AE0611",
+              "name": "理论力学（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "AE0662",
+              "name": "材料力学",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0662",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MESE1131",
+              "name": "机电控制与检测（一）",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 75；原分册 PDF 79",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              75
+            ],
+            "volume": [
+              79
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 28.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 28.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MESE0251",
+              "name": "设计与科学",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0013",
+              "name": "定量工程设计方法",
+              "credits": 3.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 75,
+                "volume": 79
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MESE0281",
+              "name": "科技创业-创业概论",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0391",
+              "name": "机器人（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE2402",
+              "name": "机械设计理论与方法（二）",
+              "credits": 5.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE2402",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "MESE0014",
+              "name": "设计思维",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0441",
+              "name": "产品设计",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0441",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MESE2382",
+              "name": "机电控制与检测（二）",
+              "credits": 5.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE2382",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "MESE0401",
+              "name": "机器人（二）",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 75–76；原分册 PDF 79–80",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              75,
+              76
+            ],
+            "volume": [
+              79,
+              80
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 23.5,
+          "electiveMinCredits": 23.5,
+          "totalMinCredits": 23.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MESE5151",
+              "name": "高级人机交互及界面设计",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO5161",
+              "name": "化学与生物传感器",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE6351",
+              "name": "机械系统动力学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0461",
+              "name": "人形机器人",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0461",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE5732",
+              "name": "数控技术",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5732",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE5832",
+              "name": "液压与气压传动",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5832",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "OEI5701",
+              "name": "医学影像系统原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "OEI5701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0054",
+              "name": "智能系统技术与医工交叉前沿",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE5091",
+              "name": "电液控制工程",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0075",
+              "name": "电子互连技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0075",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5101",
+              "name": "电子气动技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5191",
+              "name": "功能材料基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5221",
+              "name": "机电产品数字化设计制造与管理",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6141",
+              "name": "机器人智能决策",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5291",
+              "name": "机械振动学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0037",
+              "name": "基于物理场的机器感知与控制",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5331",
+              "name": "计算机辅助制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5341",
+              "name": "计算机控制系统",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5381",
+              "name": "交流伺服运动控制系统",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5431",
+              "name": "纳米技术导论",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 76,
+                "volume": 80
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5451",
+              "name": "气动控制技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5451",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5461",
+              "name": "汽车电子技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5461",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5471",
+              "name": "汽车动力学基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5481",
+              "name": "汽车构造",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5481",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5491",
+              "name": "汽车机电液控制技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5491",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5501",
+              "name": "汽车总体设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5641",
+              "name": "柔性电子制造技术基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5651",
+              "name": "柔性制造自动化概论",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6151",
+              "name": "软体机器人",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0036",
+              "name": "PLC软机器人控制实验",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5671",
+              "name": "实时控制软件技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6391",
+              "name": "数字孪生与边缘计算技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5751",
+              "name": "水液压传动技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5761",
+              "name": "特种加工",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5781",
+              "name": "微电子制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5781",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5531",
+              "name": "微机电系统技术基础与应用",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5541",
+              "name": "微系统封装技术基础",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5561",
+              "name": "无损检测",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5801",
+              "name": "误差理论与数据处理",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5621",
+              "name": "先进制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5911",
+              "name": "现代实验方法与数据处理",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5911",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6571",
+              "name": "现代数控编程与机器人加工技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5841",
+              "name": "液压元件与系统",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6121",
+              "name": "医疗康复机器人",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5852",
+              "name": "仪器智能技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5852",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6131",
+              "name": "移动机器人技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5871",
+              "name": "有限元分析与应用",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0191",
+              "name": "增材制造工艺及应用",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6371",
+              "name": "知识工程与应用",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5592",
+              "name": "质量工程",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6531",
+              "name": "智慧医疗导论",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MESE5521",
+              "name": "智能测控系统",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6361",
+              "name": "智能服务",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5011",
+              "name": "Python程序设计",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 77,
+                "volume": 81
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE0271",
+              "name": "数学建模与实战",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0431",
+              "name": "软件设计与开发",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MESE0261",
+              "name": "数据科学与机器学习（二）",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE0381",
+              "name": "数值分析与计算方法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0055",
+              "name": "产品制造",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MESE0411",
+              "name": "机器人（三）",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–9；印刷页 76–78；原分册 PDF 80–82",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8,
+              9
+            ],
+            "printed": [
+              76,
+              77,
+              78
+            ],
+            "volume": [
+              80,
+              81,
+              82
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ENG3511",
+              "name": "工程训练（一）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MESE0491",
+              "name": "个性化实践（一）（科创训练营）",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0491",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "MESE0311",
+              "name": "机械设计创新训练（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MESE0501",
+              "name": "个性化实践（二）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0501",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MESE1201",
+              "name": "个性化实践（三）",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "hours": [
+                "8w"
+              ]
+            },
+            {
+              "code": "MESE0351",
+              "name": "产品设计与创业项目（毕业设计）",
+              "credits": 9.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "18w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 78；原分册 PDF 82",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              78
+            ],
+            "volume": [
+              82
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MESE0039",
+              "name": "创新创业实践",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MESE0038",
+              "name": "校际与国际交流",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MESE0040",
+              "name": "智能机电系统设计实践",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 78,
+                "volume": 82
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "4w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 78；原分册 PDF 82",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              78
+            ],
+            "volume": [
+              82
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 23.5,
+          "options": [
+            "MESE5151",
+            "BIO5161",
+            "MESE6351",
+            "MESE0461",
+            "MESE5732",
+            "MESE5832",
+            "OEI5701",
+            "MESE0054",
+            "MESE5091",
+            "MESE0075",
+            "MESE5101",
+            "MESE5191",
+            "MESE5221",
+            "MESE6141",
+            "MESE5291",
+            "MESE0037",
+            "MESE5331",
+            "MESE5341",
+            "MESE5381",
+            "MESE5431",
+            "MESE5451",
+            "MESE5461",
+            "MESE5471",
+            "MESE5481",
+            "MESE5491",
+            "MESE5501",
+            "MESE5641",
+            "MESE5651",
+            "MESE6151",
+            "MESE0036",
+            "MESE5671",
+            "MESE6391",
+            "MESE5751",
+            "MESE5761",
+            "MESE5781",
+            "MESE5531",
+            "MESE5541",
+            "MESE5561",
+            "MESE5801",
+            "MESE5621",
+            "MESE5911",
+            "MESE6571",
+            "MESE5841",
+            "MESE6121",
+            "MESE5852",
+            "MESE6131",
+            "MESE5871",
+            "MESE0191",
+            "MESE6371",
+            "MESE5592",
+            "MESE6531",
+            "MESE5521",
+            "MESE6361",
+            "MESE5011",
+            "MAT0561",
+            "MESE0271",
+            "MESE0431",
+            "MESE0261",
+            "MESE0381",
+            "MESE0055",
+            "MESE0411"
+          ],
+          "optionKeys": [
+            "MESE5151",
+            "BIO5161",
+            "MESE6351",
+            "MESE0461",
+            "MESE5732",
+            "MESE5832",
+            "OEI5701",
+            "MESE0054",
+            "MESE5091",
+            "MESE0075",
+            "MESE5101",
+            "MESE5191",
+            "MESE5221",
+            "MESE6141",
+            "MESE5291",
+            "MESE0037",
+            "MESE5331",
+            "MESE5341",
+            "MESE5381",
+            "MESE5431",
+            "MESE5451",
+            "MESE5461",
+            "MESE5471",
+            "MESE5481",
+            "MESE5491",
+            "MESE5501",
+            "MESE5641",
+            "MESE5651",
+            "MESE6151",
+            "MESE0036",
+            "MESE5671",
+            "MESE6391",
+            "MESE5751",
+            "MESE5761",
+            "MESE5781",
+            "MESE5531",
+            "MESE5541",
+            "MESE5561",
+            "MESE5801",
+            "MESE5621",
+            "MESE5911",
+            "MESE6571",
+            "MESE5841",
+            "MESE6121",
+            "MESE5852",
+            "MESE6131",
+            "MESE5871",
+            "MESE0191",
+            "MESE6371",
+            "MESE5592",
+            "MESE6531",
+            "MESE5521",
+            "MESE6361",
+            "MESE5011",
+            "MAT0561",
+            "MESE0271",
+            "MESE0431",
+            "MESE0261",
+            "MESE0381",
+            "MESE0055",
+            "MESE0411"
+          ],
+          "sourcePages": "拆分 PDF 7–9；印刷页 76–78；原分册 PDF 80–82",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8,
+              9
+            ],
+            "printed": [
+              76,
+              77,
+              78
+            ],
+            "volume": [
+              80,
+              81,
+              82
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "MESE0039",
+            "MESE0038",
+            "MESE0040"
+          ],
+          "optionKeys": [
+            "MESE0039",
+            "MESE0038",
+            "MESE0040"
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 78；原分册 PDF 82",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              78
+            ],
+            "volume": [
+              82
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "工程训练（一）",
+          "credits": 2.0,
+          "semester": 2,
+          "code": "ENG3511",
+          "courseKey": "ENG3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 78,
+            "volume": 82
+          }
+        },
+        {
+          "name": "个性化实践（一）（科创训练营）",
+          "credits": 1.5,
+          "semester": 4,
+          "code": "MESE0491",
+          "courseKey": "MESE0491",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 78,
+            "volume": 82
+          }
+        },
+        {
+          "name": "机械设计创新训练（二）",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "MESE0311",
+          "courseKey": "MESE0311",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 78,
+            "volume": 82
+          }
+        },
+        {
+          "name": "个性化实践（二）",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MESE0501",
+          "courseKey": "MESE0501",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 78,
+            "volume": 82
+          }
+        },
+        {
+          "name": "个性化实践（三）",
+          "credits": 4.0,
+          "semester": 6,
+          "code": "MESE1201",
+          "courseKey": "MESE1201",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 78,
+            "volume": 82
+          }
+        },
+        {
+          "name": "产品设计与创业项目（毕业设计）",
+          "credits": 9.0,
+          "semester": 7,
+          "code": "MESE0351",
+          "courseKey": "MESE0351",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 78,
+            "volume": 82
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 74,
+            "volume": 78
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "课内学时学分序号课程名称课程代码课程性质其中，课外学期总学分总学时实验实学时践学时选修最低要求建议464修读要求总计464个性化发展课程包括本研衔接类课程、跨专业学习课程（含微专业课程）、校际与国际交流项目、创新创业实践、智能机电系统设计实践，自主选择相关课程/项目，修满4学分，具体要求参照学分认定细则。",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 79,
+            "volume": 83
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 71,
+              "volume": 75
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 71,
+              "volume": 75
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 71,
+              "volume": 75
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "思想成长、社会实践、志愿公益、",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "第二课堂                                     160＞已修第二课堂学时≥80            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "创新创业、文艺体育等类别",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "思想成长、社会实践、志愿公益、",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "第二课堂                                      已修第二课堂学时≥160              4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "创新创业、文艺体育等类别",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试           全国大学英语六级考试                          获六级证书者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试                 托福考试                          达 90 分以上者          3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试                 雅思考试                          达 6.5 分以上者         3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试                 GRE 考试                        达 300 分以上者         3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试               全国计算机等级考试                      获二级以上证书者            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国计算机软件资格、水平考试                        获程序员证书者            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国计算机软件资格、水平考试                     获高级程序员证书者             3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国计算机软件资格、水平考试                     获系统分析员证书者             4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 校级                            获一等奖者             3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 校级                            获二等奖者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 校级                            获三等奖者             1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 省级                            获一等奖者             4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 省级                            获二等奖者             3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 省级                            获三等奖者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 全国                            获一等奖者             6.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 全国                            获二等奖者             4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "竞赛                 全国                            获三等奖者             3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          },
+          {
+            "text": "论文         在国际或全国性刊物发表论文                          每篇论文           46056.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 72,
+              "volume": 76
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            71,
+            72
+          ],
+          "volume": [
+            75,
+            76
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 104,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

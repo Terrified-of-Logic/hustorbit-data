@@ -1,0 +1,2774 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-130201-7b70-standard",
+      "college": "艺术学院",
+      "major": "音乐表演",
+      "majorCode": "130201",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "音乐表演",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "艺术学学士",
+      "degrees": [
+        "艺术学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/艺术学院/音乐表演/培养方案/艺术学院_音乐表演_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–18；印刷页 484–501；原分册 PDF 488–505",
+        "sha256": "3dcebb56920d190e77e6871be548abbda13eb85aee77e7b12de3a25f5ff6e95d"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 488,
+          "end": 505
+        },
+        "printedPages": {
+          "start": 484,
+          "end": 501
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 18
+        },
+        "sha256": "3dcebb56920d190e77e6871be548abbda13eb85aee77e7b12de3a25f5ff6e95d",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "printed": [
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501
+          ],
+          "volume": [
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 485,
+          "volume": 489
+        },
+        "credits": {
+          "local": 2,
+          "printed": 485,
+          "volume": 489
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 485,
+          "volume": 489
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 488,
+          "volume": 492
+        },
+        "semesterTable": {
+          "local": 10,
+          "printed": 493,
+          "volume": 497
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 141.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 485,
+          "volume": 489
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 141.0,
+            "practiceCredits": 56.0,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 42.0,
+                "hours": 704.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "选修",
+                "credits": 26.0,
+                "hours": 496.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 20.0,
+                "hours": 320.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 14.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "必修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 141.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 489；原分册 PDF 493",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              489
+            ],
+            "volume": [
+              493
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 488；原分册 PDF 492",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              488
+            ],
+            "volume": [
+              492
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 42.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 42.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ART0521",
+              "name": "钢琴基础（一）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0096",
+              "name": "乐理与视唱练耳（一）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0096",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "ART0531",
+              "name": "钢琴基础（二）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0581",
+              "name": "和声（一）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0097",
+              "name": "乐理与视唱练耳（二）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0097",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "ART0511",
+              "name": "艺术概论",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0671",
+              "name": "和声（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0098",
+              "name": "乐理与视唱练耳（三）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0098",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "ART0261",
+              "name": "音乐工学（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0641",
+              "name": "中国音乐史（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0099",
+              "name": "乐理与视唱练耳（四）",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0099",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 489,
+                "volume": 493
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "ART0701",
+              "name": "曲式与作品分析（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0271",
+              "name": "音乐工学（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0651",
+              "name": "中国音乐史（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0691",
+              "name": "曲式与作品分析（二）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0611",
+              "name": "西方音乐史（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0661",
+              "name": "论文写作",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0661",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0621",
+              "name": "西方音乐史（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 489–490；原分册 PDF 493–494",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              489,
+              490
+            ],
+            "volume": [
+              493,
+              494
+            ]
+          }
+        },
+        {
+          "id": "core-electives",
+          "name": "专业核心选修",
+          "requirementType": "elective",
+          "requiredCredits": 26.0,
+          "electiveMinCredits": 26.0,
+          "totalMinCredits": 26.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ART0106",
+              "name": "钢琴文献导读与实训（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0106",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0107",
+              "name": "钢琴文献导读与实训（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0107",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0108",
+              "name": "钢琴文献导读与实训（三）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0108",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0109",
+              "name": "钢琴文献导读与实训（四）",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0109",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0100",
+              "name": "萨克斯重奏训练（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0100",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0101",
+              "name": "萨克斯重奏训练（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0102",
+              "name": "萨克斯重奏训练（三）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0103",
+              "name": "萨克斯重奏训练（四）",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0103",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0026",
+              "name": "乐队训练与表演（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0017",
+              "name": "器乐演奏（一）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2181",
+              "name": "室内乐（一）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0027",
+              "name": "乐队训练与表演（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0018",
+              "name": "器乐演奏（二）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2191",
+              "name": "室内乐（二）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0028",
+              "name": "乐队训练与表演（三）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0019",
+              "name": "器乐演奏（三）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2201",
+              "name": "室内乐（三）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 490,
+                "volume": 494
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0029",
+              "name": "乐队训练与表演（四）",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0020",
+              "name": "器乐演奏（四）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2211",
+              "name": "室内乐（四）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0022",
+              "name": "器乐演奏（五）",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0023",
+              "name": "器乐演奏（六）",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0024",
+              "name": "器乐演奏（七）",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0025",
+              "name": "器乐演奏（八）",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0008",
+              "name": "声乐演唱（一）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2301",
+              "name": "形体训练（一）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART2011",
+              "name": "正音与台词",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0009",
+              "name": "声乐演唱（二）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2311",
+              "name": "形体训练（二）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0035",
+              "name": "合唱（一）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "ART0010",
+              "name": "声乐演唱（三）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART2361",
+              "name": "舞台表演课",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0036",
+              "name": "合唱（二）",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "ART0012",
+              "name": "声乐演唱（四）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0037",
+              "name": "合唱（三）",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "ART0013",
+              "name": "声乐演唱（五）",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0038",
+              "name": "合唱（四）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "ART0014",
+              "name": "声乐演唱（六）",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0015",
+              "name": "声乐演唱（七）",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "ART0016",
+              "name": "声乐演唱（八）",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 490–491；原分册 PDF 494–495",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              490,
+              491
+            ],
+            "volume": [
+              494,
+              495
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 20.0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ART0112",
+              "name": "器乐（中提琴）演奏（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0112",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 491,
+                "volume": 495
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0113",
+              "name": "器乐（中提琴）演奏（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0113",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0110",
+              "name": "钢琴文献导读与实训（五）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0110",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0030",
+              "name": "乐队训练与表演（五）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0104",
+              "name": "萨克斯重奏训练（五）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0104",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0281",
+              "name": "室内乐（五）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0114",
+              "name": "弦乐教学法（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0114",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0111",
+              "name": "钢琴文献导读与实训（六）",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0032",
+              "name": "乐队训练与表演（六）",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0105",
+              "name": "萨克斯重奏训练（六）",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0105",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "ART0291",
+              "name": "室内乐（六）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0115",
+              "name": "弦乐教学法（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0115",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART2021",
+              "name": "歌唱语言课（一）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART2031",
+              "name": "歌唱语言课（二）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART2031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0117",
+              "name": "传统戏曲唱腔（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0117",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0118",
+              "name": "传统戏曲唱腔（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0118",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0631",
+              "name": "中国传统音乐（一）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0631",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0231",
+              "name": "音乐经典赏析",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0371",
+              "name": "中国传统音乐（二）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0591",
+              "name": "计算机音乐（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0095",
+              "name": "人工智能与艺术创新",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0095",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0241",
+              "name": "音乐美学概论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0601",
+              "name": "计算机音乐（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0391",
+              "name": "音乐英语",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "ART0391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 491–492；原分册 PDF 495–496",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              491,
+              492
+            ],
+            "volume": [
+              495,
+              496
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 14.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 14.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ART0042",
+              "name": "专业小组课",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "ART0003",
+              "name": "毕业实习",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 492,
+                "volume": 496
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "ART0001",
+              "name": "毕业设计（论文）",
+              "credits": 4.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 493,
+                "volume": 497
+              },
+              "hours": [
+                "8w"
+              ]
+            },
+            {
+              "code": "ART3581",
+              "name": "毕业音乐会",
+              "credits": 4.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART3581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 493,
+                "volume": 497
+              },
+              "hours": [
+                "8w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9–10；印刷页 492–493；原分册 PDF 496–497",
+          "sourcePageRefs": {
+            "local": [
+              9,
+              10
+            ],
+            "printed": [
+              492,
+              493
+            ],
+            "volume": [
+              496,
+              497
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ART0077",
+              "name": "文化艺术创新专题导论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0077",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 493,
+                "volume": 497
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ART0116",
+              "name": "艺术创新能力培养与实践",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ART0116",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 10,
+                "printed": 493,
+                "volume": 497
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 493；原分册 PDF 497",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              493
+            ],
+            "volume": [
+              497
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "core-electives",
+          "name": "专业核心选修",
+          "minCredits": 26.0,
+          "options": [
+            "ART0106",
+            "ART0107",
+            "ART0108",
+            "ART0109",
+            "ART0100",
+            "ART0101",
+            "ART0102",
+            "ART0103",
+            "ART0026",
+            "ART0017",
+            "ART2181",
+            "ART0027",
+            "ART0018",
+            "ART2191",
+            "ART0028",
+            "ART0019",
+            "ART2201",
+            "ART0029",
+            "ART0020",
+            "ART2211",
+            "ART0022",
+            "ART0023",
+            "ART0024",
+            "ART0025",
+            "ART0008",
+            "ART2301",
+            "ART2011",
+            "ART0009",
+            "ART2311",
+            "ART0035",
+            "ART0010",
+            "ART2361",
+            "ART0036",
+            "ART0012",
+            "ART0037",
+            "ART0013",
+            "ART0038",
+            "ART0014",
+            "ART0015",
+            "ART0016"
+          ],
+          "optionKeys": [
+            "ART0106",
+            "ART0107",
+            "ART0108",
+            "ART0109",
+            "ART0100",
+            "ART0101",
+            "ART0102",
+            "ART0103",
+            "ART0026",
+            "ART0017",
+            "ART2181",
+            "ART0027",
+            "ART0018",
+            "ART2191",
+            "ART0028",
+            "ART0019",
+            "ART2201",
+            "ART0029",
+            "ART0020",
+            "ART2211",
+            "ART0022",
+            "ART0023",
+            "ART0024",
+            "ART0025",
+            "ART0008",
+            "ART2301",
+            "ART2011",
+            "ART0009",
+            "ART2311",
+            "ART0035",
+            "ART0010",
+            "ART2361",
+            "ART0036",
+            "ART0012",
+            "ART0037",
+            "ART0013",
+            "ART0038",
+            "ART0014",
+            "ART0015",
+            "ART0016"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 490–491；原分册 PDF 494–495",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              490,
+              491
+            ],
+            "volume": [
+              494,
+              495
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 20.0,
+          "options": [
+            "ART0112",
+            "ART0113",
+            "ART0110",
+            "ART0030",
+            "ART0104",
+            "ART0281",
+            "ART0114",
+            "ART0111",
+            "ART0032",
+            "ART0105",
+            "ART0291",
+            "ART0115",
+            "ART2021",
+            "ART2031",
+            "ART0117",
+            "ART0118",
+            "ART0631",
+            "ART0231",
+            "ART0371",
+            "ART0591",
+            "ART0095",
+            "ART0241",
+            "ART0601",
+            "ART0391"
+          ],
+          "optionKeys": [
+            "ART0112",
+            "ART0113",
+            "ART0110",
+            "ART0030",
+            "ART0104",
+            "ART0281",
+            "ART0114",
+            "ART0111",
+            "ART0032",
+            "ART0105",
+            "ART0291",
+            "ART0115",
+            "ART2021",
+            "ART2031",
+            "ART0117",
+            "ART0118",
+            "ART0631",
+            "ART0231",
+            "ART0371",
+            "ART0591",
+            "ART0095",
+            "ART0241",
+            "ART0601",
+            "ART0391"
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 491–492；原分册 PDF 495–496",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              491,
+              492
+            ],
+            "volume": [
+              495,
+              496
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "ART0077",
+            "ART0116"
+          ],
+          "optionKeys": [
+            "ART0077",
+            "ART0116"
+          ],
+          "sourcePages": "拆分 PDF 10；印刷页 493；原分册 PDF 497",
+          "sourcePageRefs": {
+            "local": [
+              10
+            ],
+            "printed": [
+              493
+            ],
+            "volume": [
+              497
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "专业小组课",
+          "credits": 4.0,
+          "semester": 1,
+          "code": "ART0042",
+          "courseKey": "ART0042",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 492,
+            "volume": 496
+          }
+        },
+        {
+          "name": "毕业实习",
+          "credits": 2.0,
+          "semester": 7,
+          "code": "ART0003",
+          "courseKey": "ART0003",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 492,
+            "volume": 496
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 4.0,
+          "semester": 8,
+          "code": "ART0001",
+          "courseKey": "ART0001",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 493,
+            "volume": 497
+          }
+        },
+        {
+          "name": "毕业音乐会",
+          "credits": 4.0,
+          "semester": 8,
+          "code": "ART3581",
+          "courseKey": "ART3581",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 10,
+            "printed": 493,
+            "volume": 497
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 489,
+            "volume": 493
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 485,
+              "volume": 489
+            }
+          },
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 485,
+              "volume": 489
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 485,
+              "volume": 489
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 485,
+              "volume": 489
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 485,
+              "volume": 489
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 485,
+              "volume": 489
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "个人被校团委或团省委评为社会实",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "社会实践活动积极分子或优秀",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "社会实践活动                                  践活动积极分子者，集体被校团委或            2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "团省委评为优秀社会实践队",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "竞赛           艺术类比赛                  省级及以上比赛获奖 4 次             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "论文         在全国性刊物发表论文                        每篇论文             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "科研        参与科研项目取得优秀成果                        每项              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "英语及计算机考试                托福考试                   达 90 分以上              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "英语及计算机考试                雅思考试                   达 6.5 分以上             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "英语及计算机考试                GRE 考试                 达 300 分以上             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机等级考试                   获二级以上证书                2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "创新实践     主持、参与大学生创新创业项目                       校级每项             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "其它               资格证书                      教师资格证              2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "参加舞台演出不少于 10 次，有相关",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "其它      “一生一艺”公共美育实践活动                                        2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "证明材料及指导老师认可",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "参加大师课、高水平讲座不少于 20",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "其它           大师课、讲座                                           2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          },
+          {
+            "text": "次，有相关证明材料",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 486,
+              "volume": 490
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            485,
+            486
+          ],
+          "volume": [
+            489,
+            490
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 100,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,1643 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-040202K-1732-v01",
+      "college": "体育学院",
+      "major": "运动训练",
+      "majorCode": "040202K",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "冠军班",
+      "programTitle": "运动训练（冠军班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "教育学学士",
+      "degrees": [
+        "教育学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/体育学院/运动训练/培养方案/体育学院_运动训练（冠军班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–12；印刷页 558–569；原分册 PDF 562–573",
+        "sha256": "317257d36393ea0982f588a061f91219f5618ba5525a63a366e116143b7f6c02"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 562,
+          "end": 573
+        },
+        "printedPages": {
+          "start": 558,
+          "end": 569
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 12
+        },
+        "sha256": "317257d36393ea0982f588a061f91219f5618ba5525a63a366e116143b7f6c02",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "printed": [
+            558,
+            559,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            566,
+            567,
+            568,
+            569
+          ],
+          "volume": [
+            562,
+            563,
+            564,
+            565,
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 559,
+          "volume": 563
+        },
+        "credits": {
+          "local": 2,
+          "printed": 559,
+          "volume": 563
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 559,
+          "volume": 563
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 561,
+          "volume": 565
+        },
+        "semesterTable": {
+          "local": 7,
+          "printed": 564,
+          "volume": 568
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 150.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 559,
+          "volume": 563
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 150.0,
+            "practiceCredits": 34.875,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 21.0,
+                "hours": 336.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 38.0,
+                "hours": 608.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 26.0,
+                "hours": 704.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "必修",
+                "credits": 24.0,
+                "hours": 384.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 31.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 150.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 21.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 21.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4；印刷页 561；原分册 PDF 565",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              561
+            ],
+            "volume": [
+              565
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 561；原分册 PDF 565",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              561
+            ],
+            "volume": [
+              565
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 38.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 38.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SPE1911",
+              "name": "大学计算机基础",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE1911",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SPE0711",
+              "name": "体育概论",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0711",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE1922",
+              "name": "运动解剖学（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE1922",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SPE2961",
+              "name": "教育学",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE2961",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE0761",
+              "name": "体育社会学",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE1932",
+              "name": "运动解剖学（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE1932",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 561,
+                "volume": 565
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "SPE0103",
+              "name": "运动生理学",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0103",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SPE0721",
+              "name": "健康教育学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE0731",
+              "name": "体育心理学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE5291",
+              "name": "学校体育学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE5291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE0121",
+              "name": "体能训练理论与方法（一）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE1431",
+              "name": "体育教材教法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE1431",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE0752",
+              "name": "体育科学研究方法",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0752",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SPE0000",
+              "name": "智能体育概论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE0122",
+              "name": "体能训练理论与方法（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE5261",
+              "name": "体育统计学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE0772",
+              "name": "学术规范与论文写作",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0772",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 561–562；原分册 PDF 565–566",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              561,
+              562
+            ],
+            "volume": [
+              565,
+              566
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 26.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 26.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SPE3061",
+              "name": "运动训练实践（1）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SPE3071",
+              "name": "运动训练实践（2）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SPE0118",
+              "name": "体育竞赛学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0118",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE3081",
+              "name": "运动训练实践（3）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SPE0119",
+              "name": "运动训练学（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0119",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE2071",
+              "name": "运动技能学习与控制",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE2071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE3091",
+              "name": "运动训练实践（4）",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SPE0120",
+              "name": "运动训练学（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0120",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SPE3101",
+              "name": "运动训练实践（5）",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "SPE3111",
+              "name": "运动训练实践（6）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "96"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 562；原分册 PDF 566",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              562
+            ],
+            "volume": [
+              566
+            ]
+          }
+        },
+        {
+          "id": "professional-required",
+          "name": "专业选修必修",
+          "requirementType": "required",
+          "requiredCredits": 24.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 24.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SPE2981",
+              "name": "专项理论与实践（1）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE2981",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 562,
+                "volume": 566
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SPE2991",
+              "name": "专项理论与实践（2）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE2991",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SPE3001",
+              "name": "专项理论与实践（3）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SPE3011",
+              "name": "专项理论与实践（4）",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SPE3021",
+              "name": "专项理论与实践（5）",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "SPE3031",
+              "name": "专项理论与实践（6）",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 562–563；原分册 PDF 566–567",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              562,
+              563
+            ],
+            "volume": [
+              566,
+              567
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 0.0,
+          "electiveMinCredits": 0.0,
+          "totalMinCredits": 0.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 562；原分册 PDF 566",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              562
+            ],
+            "volume": [
+              566
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 31.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 31.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "SPE0003",
+              "name": "创新创业实践",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SPE0001",
+              "name": "社会调查",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SPE0002",
+              "name": "专业见习",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "SPE3551",
+              "name": "专业实习",
+              "credits": 10.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "16w"
+              ]
+            },
+            {
+              "code": "SPE3521",
+              "name": "毕业论文（设计）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "16w"
+              ]
+            },
+            {
+              "code": "SPE0117",
+              "name": "就业指导",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0117",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "SPE0155",
+              "name": "课外实践环节",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0155",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "16w"
+              ]
+            },
+            {
+              "code": "SPE0004",
+              "name": "学术交流",
+              "credits": 1.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SPE0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 563,
+                "volume": 567
+              },
+              "hours": [
+                "2w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 563；原分册 PDF 567",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              563
+            ],
+            "volume": [
+              567
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 0.0,
+          "electiveMinCredits": 0.0,
+          "totalMinCredits": 0.0,
+          "creditSource": "options_only",
+          "courses": [],
+          "sourcePages": "拆分 PDF 6；印刷页 563；原分册 PDF 567",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              563
+            ],
+            "volume": [
+              567
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        }
+      ],
+      "practice": [
+        {
+          "name": "创新创业实践",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "SPE0003",
+          "courseKey": "SPE0003",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "社会调查",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "SPE0001",
+          "courseKey": "SPE0001",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "专业见习",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "SPE0002",
+          "courseKey": "SPE0002",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "专业实习",
+          "credits": 10.0,
+          "semester": 7,
+          "code": "SPE3551",
+          "courseKey": "SPE3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "毕业论文（设计）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "SPE3521",
+          "courseKey": "SPE3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "就业指导",
+          "credits": 1.0,
+          "semester": 8,
+          "code": "SPE0117",
+          "courseKey": "SPE0117",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "课外实践环节",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "SPE0155",
+          "courseKey": "SPE0155",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        },
+        {
+          "name": "学术交流",
+          "credits": 1.0,
+          "semester": 8,
+          "code": "SPE0004",
+          "courseKey": "SPE0004",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 6,
+            "printed": 563,
+            "volume": 567
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 561,
+            "volume": 565
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 2.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 559,
+              "volume": 563
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 559,
+              "volume": 563
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 559,
+              "volume": 563
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 559,
+              "volume": 563
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 559,
+              "volume": 563
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "以负责人申报校级及以上各类本科生课题并立项；或作为主要",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "成员（前 5）参与指导教师校级及以上科研项目；或作为主要成",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "科研           科研实践     员（前 3）参与本科生校级及以上科研项目；或参加省级及以上                   2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "体育学科科报会并发表墙报论文；或以第一作者/通讯作者公开",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "发表期刊论文。 以上内容完成其一即获得学分。",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "通过学习、培训和考试，获得下列证书之一即获得学分。 教师",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "创新实践             从业资格培训                                                    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "资格证；社会体育指导员证；裁判员证；教练员证",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "通过训练和比赛，获得下列体育竞赛名次，即获得 2 学分。 1.",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "竞赛           体育竞赛                                                     2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          },
+          {
+            "text": "团体比赛，省级前三 2.个人比赛，省级第一",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 560,
+              "volume": 564
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            559,
+            560
+          ],
+          "volume": [
+            563,
+            564
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 2.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 50,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,2577 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-120604T-32c3-v01",
+      "college": "管理学院",
+      "major": "供应链管理",
+      "majorCode": "120604T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "工业工程双学位",
+      "programTitle": "供应链管理（工业工程双学位）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "管理学学士、工学学士",
+      "degrees": [
+        "管理学学士",
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/管理学院/供应链管理/培养方案/管理学院_供应链管理（工业工程双学位）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 360–375；原分册 PDF 364–379",
+        "sha256": "b8237855d99cf03ee76dc20ac33d08a10114f346ee01bb2b72720956d92b0f3d"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 364,
+          "end": 379
+        },
+        "printedPages": {
+          "start": 360,
+          "end": 375
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "b8237855d99cf03ee76dc20ac33d08a10114f346ee01bb2b72720956d92b0f3d",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            360,
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375
+          ],
+          "volume": [
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 361,
+          "volume": 365
+        },
+        "credits": {
+          "local": 2,
+          "printed": 361,
+          "volume": 365
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 361,
+          "volume": 365
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 364,
+          "volume": 368
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 368,
+          "volume": 372
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 170.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 361,
+          "volume": 365
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 170.0,
+            "practiceCredits": 49.125,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 26.5,
+                "hours": 424.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 45.5,
+                "hours": 730.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 26.5,
+                "hours": 424.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 32.5,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 170.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 364,
+                "volume": 368
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 364–365；原分册 PDF 368–369",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              364,
+              365
+            ],
+            "volume": [
+              368,
+              369
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 364；原分册 PDF 368",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              364
+            ],
+            "volume": [
+              368
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 26.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 26.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0691",
+              "name": "管理经济学",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAN0043",
+              "name": "数据库原理及应用",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN2651",
+              "name": "计量经济学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN1251",
+              "name": "随机过程",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 365；原分册 PDF 369",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              365
+            ],
+            "volume": [
+              369
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 45.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 45.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0771",
+              "name": "运营管理",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0771",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN2081",
+              "name": "供应链管理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1081",
+              "name": "物流管理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0014",
+              "name": "供应链竞合博弈",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 365,
+                "volume": 369
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0341",
+              "name": "智能优化算法",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1241",
+              "name": "供应链金融",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN2961",
+              "name": "数智化仓储管理",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN2961",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE1291",
+              "name": "机械工程学科导论",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "18"
+              ]
+            },
+            {
+              "code": "MESE0611",
+              "name": "机械原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0831",
+              "name": "机械设计",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE2071",
+              "name": "基础工业工程",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE2071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE1142",
+              "name": "智能制造装备与工艺（一）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1142",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0751",
+              "name": "管理学",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAN0009",
+              "name": "学科（专业）概论（供应链管理+工业工程）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0032",
+              "name": "C语言程序设计",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MESE2281",
+              "name": "生产系统建模与仿真",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE2281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE2161",
+              "name": "运筹学",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE2161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MAN0761",
+              "name": "系统工程导论",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAN0841",
+              "name": "行为运营管理",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN0261",
+              "name": "数据驱动的智能决策",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1201",
+              "name": "网络设计与调度优化",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0201",
+              "name": "大数据分析与可视化",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 365–366；原分册 PDF 369–370",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              365,
+              366
+            ],
+            "volume": [
+              369,
+              370
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 26.5,
+          "electiveMinCredits": 26.5,
+          "totalMinCredits": 26.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN2701",
+              "name": "数据结构",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN2701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN2382",
+              "name": "消费者行为学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN2382",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0221",
+              "name": "营销科学原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN5101",
+              "name": "管理统计学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN5101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0007",
+              "name": "数智化采购管理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0010",
+              "name": "动态规划与序贯决策（Matlab）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 366,
+                "volume": 370
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAN5111",
+              "name": "国际物流学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1231",
+              "name": "排队论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN1231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE6402",
+              "name": "工业物联网及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6402",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE2481",
+              "name": "质量管理与可靠性",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE2481",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MESE0181",
+              "name": "智能制造系统",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0371",
+              "name": "人因工程（全英语）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE0371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MESE5251",
+              "name": "机器视觉及应用",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5331",
+              "name": "计算机辅助制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE5621",
+              "name": "先进制造技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE5621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAN0742",
+              "name": "组织行为学",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0742",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAN2391",
+              "name": "项目管理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN2391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN2231",
+              "name": "企业战略管理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN2231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN0411",
+              "name": "多模态数据分析",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE6391",
+              "name": "数字孪生与边缘计算技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MESE6371",
+              "name": "知识工程与应用",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MESE6371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 366–367；原分册 PDF 370–371",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              366,
+              367
+            ],
+            "volume": [
+              370,
+              371
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 32.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 32.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ENG3541",
+              "name": "工程训练（三）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1511",
+              "name": "Python基于的商业数据分析与挖掘实训",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MESE1261",
+              "name": "机械设计课程设计",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN0015",
+              "name": "生产运作管理综合实验",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MAN0421",
+              "name": "供应链管理实践",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN1181",
+              "name": "供应链管理综合实验",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN1541",
+              "name": "管理学前沿与实践",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN1541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN0016",
+              "name": "机器学习综合实践",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 367,
+                "volume": 371
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN3541",
+              "name": "管理类综合实验（ERP）",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MESE0003",
+              "name": "人因工程与工作研究实验",
+              "credits": 0.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "MAN3581",
+              "name": "生产实习",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MAN3722",
+              "name": "物流系统仿真实验",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MESE1281",
+              "name": "专业工程实践（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAN3521",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAN3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 367–368；原分册 PDF 371–372",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              367,
+              368
+            ],
+            "volume": [
+              371,
+              372
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAN0231",
+              "name": "公司金融",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAN5151",
+              "name": "人力资源管理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN5151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAN5691",
+              "name": "创业管理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAN5691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 368,
+                "volume": 372
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 368；原分册 PDF 372",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              368
+            ],
+            "volume": [
+              372
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 26.5,
+          "options": [
+            "MAN2701",
+            "MAN2382",
+            "MAN0221",
+            "MAN5101",
+            "MAN0007",
+            "MAN0010",
+            "MAN5111",
+            "MAN1231",
+            "MESE6402",
+            "MESE2481",
+            "MESE0181",
+            "MESE0371",
+            "MESE5251",
+            "MESE5331",
+            "MESE5621",
+            "MAN0742",
+            "MAN2391",
+            "MAN2231",
+            "MAN0411",
+            "MESE6391",
+            "MESE6371"
+          ],
+          "optionKeys": [
+            "MAN2701",
+            "MAN2382",
+            "MAN0221",
+            "MAN5101",
+            "MAN0007",
+            "MAN0010",
+            "MAN5111",
+            "MAN1231",
+            "MESE6402",
+            "MESE2481",
+            "MESE0181",
+            "MESE0371",
+            "MESE5251",
+            "MESE5331",
+            "MESE5621",
+            "MAN0742",
+            "MAN2391",
+            "MAN2231",
+            "MAN0411",
+            "MESE6391",
+            "MESE6371"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 366–367；原分册 PDF 370–371",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              366,
+              367
+            ],
+            "volume": [
+              370,
+              371
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "MAN0231",
+            "MAN5151",
+            "MAN5691"
+          ],
+          "optionKeys": [
+            "MAN0231",
+            "MAN5151",
+            "MAN5691"
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 368；原分册 PDF 372",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              368
+            ],
+            "volume": [
+              372
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "工程训练（三）",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "ENG3541",
+          "courseKey": "ENG3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "Python基于的商业数据分析与挖掘实训",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "MAN1511",
+          "courseKey": "MAN1511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "机械设计课程设计",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "MESE1261",
+          "courseKey": "MESE1261",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "生产运作管理综合实验",
+          "credits": 4.0,
+          "semester": 4,
+          "code": "MAN0015",
+          "courseKey": "MAN0015",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "供应链管理实践",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MAN0421",
+          "courseKey": "MAN0421",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "供应链管理综合实验",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MAN1181",
+          "courseKey": "MAN1181",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "管理学前沿与实践",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MAN1541",
+          "courseKey": "MAN1541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "机器学习综合实践",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "MAN0016",
+          "courseKey": "MAN0016",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 367,
+            "volume": 371
+          }
+        },
+        {
+          "name": "管理类综合实验（ERP）",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "MAN3541",
+          "courseKey": "MAN3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 368,
+            "volume": 372
+          }
+        },
+        {
+          "name": "人因工程与工作研究实验",
+          "credits": 0.5,
+          "semester": 6,
+          "code": "MESE0003",
+          "courseKey": "MESE0003",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 368,
+            "volume": 372
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MAN3581",
+          "courseKey": "MAN3581",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 368,
+            "volume": 372
+          }
+        },
+        {
+          "name": "物流系统仿真实验",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MAN3722",
+          "courseKey": "MAN3722",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 368,
+            "volume": 372
+          }
+        },
+        {
+          "name": "专业工程实践（二）",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "MESE1281",
+          "courseKey": "MESE1281",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 368,
+            "volume": 372
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "MAN3521",
+          "courseKey": "MAN3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 368,
+            "volume": 372
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "（二）课外选修其他环节要求完成学业最低课外选修学分要求：4学分。其中，科研或创新实践需至少选择1项；竞赛、大创项目团队负责人可认定领导者经历。",
+          "sourcePageRefs": {
+            "local": 2,
+            "printed": 361,
+            "volume": 365
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 364,
+            "volume": 368
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "演讲                              选修，至少参加一次公众演讲                                   1.0",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "text": "·361·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 361,
+              "volume": 365
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "领导者经历                            选修，至少有一年领导者经历              0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "社会实践活动                         选修，提交社会调查报告，通过答辩者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "选修，个人被校团委或团省委评为社会实践活动积极分子者，",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "社会实践活动                                                       2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "集体被校团委或团省委评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "英语及计算机考试                      选修，全国大学英语六级考试，获六级证书者            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "英语及计算机考试                     选修，托福、GRE 考试，达到相应水平（需认定）         2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "英语及计算机考试                      选修，全国计算机等级考试，获二级以上证书者           2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "英语及计算机考试                   选修，全国计算机软件资格、水平考试，获程序员证书者          2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "英语及计算机考试                   选修，全国计算机软件资格、水平考试，获高级程序员证书者        3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "英语及计算机考试                   选修，全国计算机软件资格、水平考试，获系统分析员证书者        4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                      选修，参加并完成一项科技、文化或体育竞赛            1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，校级获一等奖者              1.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，校级获二等奖者              0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，省级获一等奖者              2.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，省级获二等奖者              2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，省级获三等奖者              1.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，全国获一等奖者              3.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，全国获二等奖者              3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛                              选修，全国获三等奖者              2.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛      校运动会              选修，参加某项目获得第 1 名、第 2 名         3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛      校运动会                 选修，参加某项目获得 3-5 名           2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "竞赛      校运动会                 选修，参加某项目获得 6-8 名           1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "科研           论文       选修，在全国性刊物发表论文（第一作者，每篇论文）          2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "选修，在全国性刊物投稿论文且获导师认可（第一作者，每篇",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "科研           论文                                         1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "论文）",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "科研     校级基金项目                     选修，立项                 2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "科研     校级基金项目                  选修，申报且获导师认可              1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "科研    教材、专著、译著         选修，参与编写，有明确章节内容，教材负责人认可          2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "创新实践       大创项目                     选修，国家级                 2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "创新实践       大创项目                      选修，省级                 1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          },
+          {
+            "text": "创新实践       大创项目                      选修，校级                 0.5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 362,
+              "volume": 366
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            361,
+            362
+          ],
+          "volume": [
+            365,
+            366
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 80,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,2193 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-010101-bc59-standard",
+      "college": "哲学学院",
+      "major": "哲学",
+      "majorCode": "010101",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "哲学",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "哲学学士",
+      "degrees": [
+        "哲学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/哲学学院/哲学/培养方案/哲学学院_哲学_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–14；印刷页 27–40；原分册 PDF 31–44",
+        "sha256": "157b438dd6824334a23e5bd7a0c13b8d026e631e703c4cbe0178f30d0c376f5e"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-文科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 31,
+          "end": 44
+        },
+        "printedPages": {
+          "start": 27,
+          "end": 40
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 14
+        },
+        "sha256": "157b438dd6824334a23e5bd7a0c13b8d026e631e703c4cbe0178f30d0c376f5e",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "printed": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "volume": [
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 28,
+          "volume": 32
+        },
+        "credits": {
+          "local": 2,
+          "printed": 28,
+          "volume": 32
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 28,
+          "volume": 32
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 30,
+          "volume": 34
+        },
+        "semesterTable": {
+          "local": 7,
+          "printed": 33,
+          "volume": 37
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 147.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 28,
+          "volume": 32
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 147.0,
+            "practiceCredits": 25.125,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 23.0,
+                "hours": 448.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 48.0,
+                "hours": 768.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 31.0,
+                "hours": 496.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 21.0,
+                "hours": 336.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 10.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 147.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 23.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 23.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "SOD0000",
+              "name": "人工智能概论（C）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SOD0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 30,
+                "volume": 34
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4；印刷页 30；原分册 PDF 34",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              30
+            ],
+            "volume": [
+              34
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 30；原分册 PDF 34",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              30
+            ],
+            "volume": [
+              34
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 48.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 48.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHI2201",
+              "name": "论文写作与学术规范",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI0671",
+              "name": "逻辑学",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0671",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHI0523",
+              "name": "哲学导论",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0523",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0661",
+              "name": "伦理学",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0661",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0691",
+              "name": "马克思主义哲学原理",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0761",
+              "name": "西方哲学史（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0761",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0551",
+              "name": "中国哲学史（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0681",
+              "name": "马克思主义哲学史",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI0771",
+              "name": "西方哲学史（二）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0771",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0000",
+              "name": "现代科学：理论与实践",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0541",
+              "name": "中国哲学史（二）",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0632",
+              "name": "科学技术哲学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0632",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI2241",
+              "name": "美学与美育",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0601",
+              "name": "现代西方哲学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0005",
+              "name": "宗教哲学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 31；原分册 PDF 35",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              31
+            ],
+            "volume": [
+              35
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 31.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 31.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHI0511",
+              "name": "应用伦理学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI0701",
+              "name": "马克思主义哲学原著选读",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI2052",
+              "name": "形而上学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI2261",
+              "name": "中国哲学原著选读",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI0651",
+              "name": "国外马克思主义哲学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI2251",
+              "name": "西方哲学史原著选读",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI5051",
+              "name": "政治哲学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI5051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 31,
+                "volume": 35
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHI2231",
+              "name": "中国哲学专题研究",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI0111",
+              "name": "基督教哲学原著选读",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI2181",
+              "name": "现代西方哲学原著选读",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI2031",
+              "name": "心灵哲学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI2221",
+              "name": "宗教学原著选读",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI2221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 31–32；原分册 PDF 35–36",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              31,
+              32
+            ],
+            "volume": [
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 21.0,
+          "electiveMinCredits": 21.0,
+          "totalMinCredits": 21.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHI5251",
+              "name": "看电影学哲学",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI0131",
+              "name": "外国哲学经典小班探究（Ⅰ）",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI0002",
+              "name": "出土文献哲学思想研究",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0141",
+              "name": "伦理学前沿小班探究",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI0004",
+              "name": "人工智能的哲学与伦理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI2042",
+              "name": "数理逻辑",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI2042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI5152",
+              "name": "哲学家课堂",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5152",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0091",
+              "name": "中国佛学专题研究",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI5221",
+              "name": "专业外语",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0031",
+              "name": "德语（Ⅰ）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5121",
+              "name": "伦理学专题研究",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5191",
+              "name": "审辩话语入门",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5211",
+              "name": "语言哲学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI2021",
+              "name": "知识论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0151",
+              "name": "中国哲学经典小班探究",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI0041",
+              "name": "德语（Ⅱ）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0161",
+              "name": "科学哲学与逻辑学前沿小班探究",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI5281",
+              "name": "宋明理学专题研究",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5011",
+              "name": "现代中国哲学专题研究",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0101",
+              "name": "中国传统宗教原著选读",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0003",
+              "name": "德国古典哲学原著选读",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5241",
+              "name": "德国古典哲学专题",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 32,
+                "volume": 36
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHI5161",
+              "name": "经学导读",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0171",
+              "name": "马克思主义哲学经典小班探究",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHI0061",
+              "name": "明清哲学专题研究",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5081",
+              "name": "人文社会科学哲学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5231",
+              "name": "社会认识论导论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0121",
+              "name": "哲学心理学专题",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5261",
+              "name": "周易与中国文化",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI5141",
+              "name": "人工智能哲学导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI5141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHI0181",
+              "name": "外国哲学经典小班探究（Ⅱ）",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHI0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 32–33；原分册 PDF 36–37",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              32,
+              33
+            ],
+            "volume": [
+              36,
+              37
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHI3511",
+              "name": "毕业实习",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "PHI3521",
+              "name": "毕业论文",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHI3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 33,
+                "volume": 37
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 33；原分册 PDF 37",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              33
+            ],
+            "volume": [
+              37
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 7；印刷页 33；原分册 PDF 37",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              33
+            ],
+            "volume": [
+              37
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 21.0,
+          "options": [
+            "PHI5251",
+            "PHI0131",
+            "PHI0002",
+            "PHI0141",
+            "PHI0004",
+            "PHI2042",
+            "PHI5152",
+            "PHI0091",
+            "PHI5221",
+            "PHI0031",
+            "PHI5121",
+            "PHI5191",
+            "PHI5211",
+            "PHI2021",
+            "PHI0151",
+            "PHI0041",
+            "PHI0161",
+            "PHI5281",
+            "PHI5011",
+            "PHI0101",
+            "PHI0003",
+            "PHI5241",
+            "PHI5161",
+            "PHI0171",
+            "PHI0061",
+            "PHI5081",
+            "PHI5231",
+            "PHI0121",
+            "PHI5261",
+            "PHI5141",
+            "PHI0181"
+          ],
+          "optionKeys": [
+            "PHI5251",
+            "PHI0131",
+            "PHI0002",
+            "PHI0141",
+            "PHI0004",
+            "PHI2042",
+            "PHI5152",
+            "PHI0091",
+            "PHI5221",
+            "PHI0031",
+            "PHI5121",
+            "PHI5191",
+            "PHI5211",
+            "PHI2021",
+            "PHI0151",
+            "PHI0041",
+            "PHI0161",
+            "PHI5281",
+            "PHI5011",
+            "PHI0101",
+            "PHI0003",
+            "PHI5241",
+            "PHI5161",
+            "PHI0171",
+            "PHI0061",
+            "PHI5081",
+            "PHI5231",
+            "PHI0121",
+            "PHI5261",
+            "PHI5141",
+            "PHI0181"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 32–33；原分册 PDF 36–37",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              32,
+              33
+            ],
+            "volume": [
+              36,
+              37
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "note": "原表未列具体课程代码；个性化发展学分通过研究生课程、创新训练或长期境外交流等途径取得。"
+        }
+      ],
+      "practice": [
+        {
+          "name": "毕业实习",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "PHI3511",
+          "courseKey": "PHI3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 33,
+            "volume": 37
+          }
+        },
+        {
+          "name": "毕业论文",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "PHI3521",
+          "courseKey": "PHI3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 33,
+            "volume": 37
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 30,
+            "volume": 34
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。所有学生限选“美育”2学分。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 31,
+            "volume": 35
+          }
+        },
+        {
+          "kind": "mutual_recognition",
+          "text": "互认。",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 33,
+            "volume": 37
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "耕读教育",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "论文                        学年论文报告                              必修            1.0",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "text": "创新实践                   大创或学科竞赛（主持或参与）                          必修            1.0",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "text": "·28·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 28,
+              "volume": 32
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "国际交流                按学校要求完成派出返校流程             选修      1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实践活动积极分子者，",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "社会实践活动                                         选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "集体被校团委或团省委评为优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "英语及计算机考试           全国大学英语六级考试考试成绩达到学校要求者            选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "英语及计算机考试                全国计算机等级考试获二级以上证书者           选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "英语及计算机考试           全国计算机软件资格、水平考试获程序员证书者            选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试获高级程序员证书者           选修      3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机软件资格、水平考试获系统分析员证书者           选修      4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                  校级获一等奖及以上者               选修      3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                    校级获二等奖者                选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                    校级获三等奖者                选修      1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                  省级获一等奖及以上者               选修      4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                    省级获二等奖者                选修      3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                    省级获三等奖者                选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                  国家级获一等奖及以上者              选修      6.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                   国家级获二等奖者                选修      4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "竞赛                   国家级获三等奖者                选修      3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "论文                在全国性刊物发表论文（每篇）             选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "科研               参与科研项目取得优秀成果（每项）            选修      1.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          },
+          {
+            "text": "创新实践             主持或参与省级及以上大创项目（每项）           选修      2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 29,
+              "volume": 33
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            28,
+            29
+          ],
+          "volume": [
+            32,
+            33
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 73,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,1177 @@
+{
+  "checkedAt": "2026-12-09",
+  "summary": {
+    "curricula": 166,
+    "published": 163,
+    "pendingReview": 3,
+    "v1Curricula": 146,
+    "errors": 0,
+    "warnings": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "curricula": [
+    {
+      "id": "cur-2026-100601K-4081-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100201K-4081-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100201K-4081-v02",
+      "status": "pending_review",
+      "review": "needs_review",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100201K-4081-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100201K-4081-v04",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100201K-4081-v05",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100207TK-4081-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100203TK-4081-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-101001-4081-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100202TK-4081-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080717T-5b23-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080717T-5b23-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-101011T-5b23-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080801-5b23-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080801-5b23-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050103-ff71-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050101-ff71-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050101-ff71-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-040202K-1732-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-040202K-1732-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080705-b8f6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080705-b8f6-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080705-b8f6-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100401K-e1fc-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100401K-e1fc-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120401-7635-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120402-7635-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070301-b3aa-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070301-b3aa-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070301-b3aa-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070302-b3aa-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120102-8c9e-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120401-8c9e-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100301K-1541-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-010101-bc59-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-010101-bc59-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081802-f8ca-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081001-f8ca-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120103-f8ca-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081008T-f8ca-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081008T-f8ca-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081101-f8ca-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100101K-ba14-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100101K-ba14-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050203-8ce6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050207-8ce6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050204-8ce6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050261-8ce6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050201-8ce6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050201-8ce6-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082802-2436-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082801-2436-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-X44416-2436-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082803-2436-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-101101K-9524-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-101101K-9524-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070102-0e61-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070101-0e61-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070101-0e61-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070101-0e61-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071201-0e61-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050304-17b3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050303-17b3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050302-17b3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-130309-17b3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050301-17b3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-050301-17b3-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-X2B0DE-a4ae-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120701-bc27-standard",
+      "status": "pending_review",
+      "review": "needs_review",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-X8A400-bc27-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080803T-bc27-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080803T-bc27-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080803T-bc27-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080202-bc27-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080202-bc27-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080202-bc27-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080301-bc27-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080203-1d40-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080203-1d40-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080401-1d40-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080709T-1d40-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100901K-f93e-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-030101K-6d07-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070202-7a55-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070201-7a55-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070201-7a55-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070201-7a55-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-070201-7a55-v04",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081002-6c84-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082502-6c84-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-XDB7C9-6c84-v01",
+      "status": "pending_review",
+      "review": "needs_review",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081003-6c84-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071003-9c04-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-083002T-9c04-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082601-9c04-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082601-9c04-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082601-9c04-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071002-9c04-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071001-9c04-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071001-9c04-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071001-9c04-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-071001-9c04-v04",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080701-842a-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080701-842a-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080701-842a-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080712T-842a-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080703-842a-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080601-57c9-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080601-57c9-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080601-57c9-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-030301-bd91-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-030302-bd91-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120203K-32c3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120604T-32c3-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120102-32c3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120108T-32c3-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120201K-32c3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120202-32c3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120110T-32c3-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-120205-84a7-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-020401-84a7-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-020109T-84a7-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-020101-84a7-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-020301K-84a7-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-020302-84a7-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080904K-f845-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080918TK-f845-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080911TK-f845-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080911TK-f845-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080504T-f241-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080503T-f241-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082201-f241-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080501-f241-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080501-f241-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080102-5322-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080102-5322-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-082002-5322-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081901-2569-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081901-2569-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-081804K-2569-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-130204-7b70-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-130201-7b70-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100703TK-2550-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100701-2550-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100701-2550-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100701-2550-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100701-2550-v04",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100701-2550-v05",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-100701-2550-v06",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-XD6A9D-c3c6-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080910T-c3c6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080907T-c3c6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080901-c3c6-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080901-c3c6-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-130504-7608-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-130508-7608-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-130503-7608-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080902-2620-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080902-2620-v02",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080902-2620-v03",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080902-2620-v04",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080704-5671-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-X0D4F2-5671-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-X1CDD3-5671-v01",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080702-5671-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "cur-2026-080710T-5671-standard",
+      "status": "published",
+      "review": "machine_verified",
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

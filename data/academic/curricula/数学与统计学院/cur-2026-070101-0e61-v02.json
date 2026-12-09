@@ -1,0 +1,2256 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-070101-0e61-v02",
+      "college": "数学与统计学院",
+      "major": "数学与应用数学",
+      "majorCode": "070101",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "强基计划实验班",
+      "programTitle": "数学与应用数学（强基计划实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "理学学士",
+      "degrees": [
+        "理学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/数学与统计学院/数学与应用数学/培养方案/数学与统计学院_数学与应用数学（强基计划实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–20；印刷页 33–52；原分册 PDF 37–56",
+        "sha256": "6287716b151ef8b8fc5f2cb6edff96e058de8e26de03914823325443d7db9231"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 37,
+          "end": 56
+        },
+        "printedPages": {
+          "start": 33,
+          "end": 52
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 20
+        },
+        "sha256": "6287716b151ef8b8fc5f2cb6edff96e058de8e26de03914823325443d7db9231",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "printed": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "volume": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 34,
+          "volume": 38
+        },
+        "credits": {
+          "local": 2,
+          "printed": 34,
+          "volume": 38
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 34,
+          "volume": 38
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 36,
+          "volume": 40
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 40,
+          "volume": 44
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 157.5,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 34,
+          "volume": 38
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 157.5,
+            "practiceCredits": 41.125,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 29.0,
+                "hours": 544.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 48.5,
+                "hours": 936.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 22.0,
+                "hours": 352.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 20.5,
+                "hours": 328.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 17.5,
+                "hours": null
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "选修",
+                "credits": 6.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 157.5,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 29.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 29.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0211",
+              "name": "大学物理（B）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 36,
+                "volume": 40
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 36–37；原分册 PDF 40–41",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              36,
+              37
+            ],
+            "volume": [
+              40,
+              41
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 36；原分册 PDF 40",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              36
+            ],
+            "volume": [
+              40
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 48.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 48.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT0037",
+              "name": "A（一）高等代数与解析几何",
+              "credits": 5.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "MAT0009",
+              "name": "A（一）实践高等代数与解析几何",
+              "credits": 0.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "NCC0001",
+              "name": "计算机及程序设计基础（C++)",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0034",
+              "name": "A（一）数学分析",
+              "credits": 5.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "MAT0006",
+              "name": "A（一）实践数学分析",
+              "credits": 0.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0731",
+              "name": "学科（专业）概论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0038",
+              "name": "A（二）高等代数与解析几何",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0010",
+              "name": "A（二）实践高等代数与解析几何",
+              "credits": 0.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0035",
+              "name": "A（二）数学分析",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0007",
+              "name": "A（二）实践数学分析",
+              "credits": 0.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0039",
+              "name": "A常微分方程",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0039",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0036",
+              "name": "A（三）数学分析",
+              "credits": 5.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0014",
+              "name": "A（三）实践数学分析",
+              "credits": 0.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0572",
+              "name": "复分析",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0572",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0692",
+              "name": "实分析",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0692",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0522",
+              "name": "泛函分析",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0522",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 37,
+                "volume": 41
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 37；原分册 PDF 41",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              37
+            ],
+            "volume": [
+              41
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 22.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 22.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT0000",
+              "name": "抽象代数",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0040",
+              "name": "A概率论",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0040",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0055",
+              "name": "AI数学与建模",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT2041",
+              "name": "偏微分方程",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT2021",
+              "name": "拓扑学",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT2031",
+              "name": "微分几何",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT2031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 38；原分册 PDF 42",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              38
+            ],
+            "volume": [
+              42
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 20.5,
+          "electiveMinCredits": 20.5,
+          "totalMinCredits": 20.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT5231",
+              "name": "数据结构与算法",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5321",
+              "name": "信息论基础",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0023",
+              "name": "Python数据分析",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT5061",
+              "name": "抽样调查",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5211",
+              "name": "离散数学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5261",
+              "name": "数论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5351",
+              "name": "数学实验",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5351",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT5421",
+              "name": "回归分析",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0042",
+              "name": "数理统计",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MAT5281",
+              "name": "数值分析",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MAT5171",
+              "name": "最优化方法",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0027",
+              "name": "代数拓扑",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0049",
+              "name": "非参数统计",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0049",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0025",
+              "name": "机器学习基础",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0024",
+              "name": "交换代数",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5201",
+              "name": "控制论基础",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT5301",
+              "name": "随机过程",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT5161",
+              "name": "微分方程数值解",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT5341",
+              "name": "运筹学",
+              "credits": 3.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MAT5051",
+              "name": "测度论",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 38,
+                "volume": 42
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5071",
+              "name": "代数几何",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0047",
+              "name": "调和分析",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0047",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT5111",
+              "name": "分形几何",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5121",
+              "name": "高等数值方法",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0028",
+              "name": "黎曼几何",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0029",
+              "name": "黎曼曲面",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0026",
+              "name": "李群与李代数",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT5241",
+              "name": "数据挖掘",
+              "credits": 2.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT5381",
+              "name": "拓扑学Ⅱ",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0046",
+              "name": "有限元方法",
+              "credits": 3.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0046",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "48"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 38–39；原分册 PDF 42–43",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              38,
+              39
+            ],
+            "volume": [
+              42,
+              43
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 17.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 17.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT0050",
+              "name": "科学研究训练",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "8w"
+              ]
+            },
+            {
+              "code": "MAT3551",
+              "name": "学科实践",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "MAT0043",
+              "name": "毕业设计（论文）",
+              "credits": 12.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0043",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "18w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 39；原分册 PDF 43",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              39
+            ],
+            "volume": [
+              43
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "requirementType": "elective",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 6.0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT0017",
+              "name": "科技创新活动（一）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAT0018",
+              "name": "科技创新活动（二）",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAT0019",
+              "name": "科技创新活动（三）",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAT0020",
+              "name": "科技创新活动（四）",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "MAT0022",
+              "name": "科技创新活动（五）",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "2w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 39；原分册 PDF 43",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              39
+            ],
+            "volume": [
+              43
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT5361",
+              "name": "代数学",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT5371",
+              "name": "II泛函分析",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 39,
+                "volume": 43
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT5401",
+              "name": "高等概率论",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 40,
+                "volume": 44
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT5411",
+              "name": "高等数理统计",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT5411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 40,
+                "volume": 44
+              },
+              "hours": [
+                "64"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 39–40；原分册 PDF 43–44",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              39,
+              40
+            ],
+            "volume": [
+              43,
+              44
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 20.5,
+          "options": [
+            "MAT5231",
+            "MAT5321",
+            "MAT0023",
+            "MAT5061",
+            "MAT5211",
+            "MAT5261",
+            "MAT5351",
+            "MAT5421",
+            "MAT0042",
+            "MAT5281",
+            "MAT5171",
+            "MAT0027",
+            "MAT0049",
+            "MAT0025",
+            "MAT0024",
+            "MAT5201",
+            "MAT5301",
+            "MAT5161",
+            "MAT5341",
+            "MAT5051",
+            "MAT5071",
+            "MAT0047",
+            "MAT5111",
+            "MAT5121",
+            "MAT0028",
+            "MAT0029",
+            "MAT0026",
+            "MAT5241",
+            "MAT5381",
+            "MAT0046"
+          ],
+          "optionKeys": [
+            "MAT5231",
+            "MAT5321",
+            "MAT0023",
+            "MAT5061",
+            "MAT5211",
+            "MAT5261",
+            "MAT5351",
+            "MAT5421",
+            "MAT0042",
+            "MAT5281",
+            "MAT5171",
+            "MAT0027",
+            "MAT0049",
+            "MAT0025",
+            "MAT0024",
+            "MAT5201",
+            "MAT5301",
+            "MAT5161",
+            "MAT5341",
+            "MAT5051",
+            "MAT5071",
+            "MAT0047",
+            "MAT5111",
+            "MAT5121",
+            "MAT0028",
+            "MAT0029",
+            "MAT0026",
+            "MAT5241",
+            "MAT5381",
+            "MAT0046"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 38–39；原分册 PDF 42–43",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              38,
+              39
+            ],
+            "volume": [
+              42,
+              43
+            ]
+          }
+        },
+        {
+          "id": "practice-electives",
+          "name": "集中实践选修",
+          "minCredits": 6.0,
+          "options": [
+            "MAT0017",
+            "MAT0018",
+            "MAT0019",
+            "MAT0020",
+            "MAT0022"
+          ],
+          "optionKeys": [
+            "MAT0017",
+            "MAT0018",
+            "MAT0019",
+            "MAT0020",
+            "MAT0022"
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 39；原分册 PDF 43",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              39
+            ],
+            "volume": [
+              43
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "MAT5361",
+            "MAT5371",
+            "MAT5401",
+            "MAT5411"
+          ],
+          "optionKeys": [
+            "MAT5361",
+            "MAT5371",
+            "MAT5401",
+            "MAT5411"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 39–40；原分册 PDF 43–44",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              39,
+              40
+            ],
+            "volume": [
+              43,
+              44
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "科学研究训练",
+          "credits": 4.0,
+          "semester": 6,
+          "code": "MAT0050",
+          "courseKey": "MAT0050",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "学科实践",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "MAT3551",
+          "courseKey": "MAT3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 12.0,
+          "semester": 8,
+          "code": "MAT0043",
+          "courseKey": "MAT0043",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "科技创新活动（一）",
+          "credits": 1.5,
+          "semester": 3,
+          "code": "MAT0017",
+          "courseKey": "MAT0017",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "科技创新活动（二）",
+          "credits": 1.5,
+          "semester": 4,
+          "code": "MAT0018",
+          "courseKey": "MAT0018",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "科技创新活动（三）",
+          "credits": 1.5,
+          "semester": 5,
+          "code": "MAT0019",
+          "courseKey": "MAT0019",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "科技创新活动（四）",
+          "credits": 1.5,
+          "semester": 6,
+          "code": "MAT0020",
+          "courseKey": "MAT0020",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        },
+        {
+          "name": "科技创新活动（五）",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "MAT0022",
+          "courseKey": "MAT0022",
+          "moduleId": "practice-electives",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 39,
+            "volume": 43
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 36,
+            "volume": 40
+          }
+        },
+        {
+          "kind": "mutual_recognition",
+          "text": "选修最低要求建议464修读要求总计464除本研衔接课程外，也鼓励全校范围内跨学科选课，支持学分互认。",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 40,
+            "volume": 44
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 34,
+              "volume": 38
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 34,
+              "volume": 38
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 34,
+              "volume": 38
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 34,
+              "volume": 38
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 34,
+              "volume": 38
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 34,
+              "volume": 38
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [],
+        "sourcePages": "拆分 PDF 2",
+        "sourcePageRefs": {
+          "local": [
+            2
+          ],
+          "printed": [
+            34
+          ],
+          "volume": [
+            38
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 78,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

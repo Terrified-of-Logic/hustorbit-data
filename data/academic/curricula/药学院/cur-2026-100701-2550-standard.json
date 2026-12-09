@@ -1,0 +1,3086 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-100701-2550-standard",
+      "college": "药学院",
+      "major": "药学",
+      "majorCode": "100701",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "药学",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "理学学士",
+      "degrees": [
+        "理学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/药学院/药学/培养方案/药学院_药学_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 406–421；原分册 PDF 410–425",
+        "sha256": "1ed70eafc76d1c9759d79c638b77076888e80f4ff4a88eb39ee9b5439c8079f9"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-医科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 410,
+          "end": 425
+        },
+        "printedPages": {
+          "start": 406,
+          "end": 421
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "1ed70eafc76d1c9759d79c638b77076888e80f4ff4a88eb39ee9b5439c8079f9",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421
+          ],
+          "volume": [
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 407,
+          "volume": 411
+        },
+        "credits": {
+          "local": 2,
+          "printed": 407,
+          "volume": 411
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 407,
+          "volume": 411
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 409,
+          "volume": 413
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 414,
+          "volume": 418
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 157.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 407,
+          "volume": 411
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 157.0,
+            "practiceCredits": 45.0,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 49.0,
+                "hours": 888.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 27.0,
+                "hours": 536.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 24.0,
+                "hours": 488.0
+              },
+              {
+                "category": "个性化发展",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 18.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 157.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "EIC0008",
+              "name": "人工智能概论（B）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EIC0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4；印刷页 409；原分册 PDF 413",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              409
+            ],
+            "volume": [
+              413
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 409；原分册 PDF 413",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              409
+            ],
+            "volume": [
+              413
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 49.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 49.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "MAT0051",
+              "name": "微积分（D）",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 409,
+                "volume": 413
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHA0562",
+              "name": "无机化学",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0562",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0211",
+              "name": "大学物理（B）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0561",
+              "name": "物理实验（二）",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHA0611",
+              "name": "有机化学（一）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA0524",
+              "name": "分析化学",
+              "credits": 4.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0524",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "72"
+              ]
+            },
+            {
+              "code": "PHA0651",
+              "name": "分析化学实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BMS0745",
+              "name": "生理学",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0745",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHA0662",
+              "name": "生物化学",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0662",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0516",
+              "name": "系统解剖学",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0516",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA0625",
+              "name": "有机化学（二）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0625",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA0731",
+              "name": "有机化学（二）实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BMS0564",
+              "name": "组织学与胚胎学",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0564",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CLS0231",
+              "name": "临床医学概论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CLS0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA0573",
+              "name": "物理化学",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0573",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHA0681",
+              "name": "物理化学实验",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BMS0804",
+              "name": "医学免疫学",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BMS0804",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA0131",
+              "name": "医学微生物学",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 409–410；原分册 PDF 413–414",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              409,
+              410
+            ],
+            "volume": [
+              413,
+              414
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 27.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 27.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHA0582",
+              "name": "药学导论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0582",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PHA2301",
+              "name": "生物药剂学与药物动力学",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA2311",
+              "name": "生物药剂学与药物动力学实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PHA2154",
+              "name": "药理学",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2154",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHA2391",
+              "name": "药理学实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2391",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA2204",
+              "name": "药物化学",
+              "credits": 4.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2204",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHA2413",
+              "name": "药物化学实验",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2413",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA2141",
+              "name": "药剂学",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA2381",
+              "name": "药剂学实验",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 410,
+                "volume": 414
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHA2171",
+              "name": "药事管理学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA2192",
+              "name": "药物分析学",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2192",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA2401",
+              "name": "药物分析学实验",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA2401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA0211",
+              "name": "医药伦理学",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 410–411；原分册 PDF 414–415",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              410,
+              411
+            ],
+            "volume": [
+              414,
+              415
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 24.0,
+          "electiveMinCredits": 24.0,
+          "totalMinCredits": 24.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHA0141",
+              "name": "药学信息检索与论文写作",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PHA0151",
+              "name": "药学实验安全与创新实验设计",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "semesterEnd": 5,
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "PHA0691",
+              "name": "药学分子生物学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA0593",
+              "name": "药用植物学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0593",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA0711",
+              "name": "药用植物学实验",
+              "credits": 0.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0711",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PHA0511",
+              "name": "波谱解析",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA0191",
+              "name": "药学生物化学与分子生物学实验",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA2115",
+              "name": "生药学",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA2115",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA2361",
+              "name": "生药学实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA2361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA2124",
+              "name": "天然药物化学",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA2124",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA2371",
+              "name": "天然药物化学实验",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA2371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHA0722",
+              "name": "医学统计学",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "限选",
+              "courseKey": "PHA0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA0171",
+              "name": "细胞生物学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA2271",
+              "name": "分子生药学",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA2271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA2281",
+              "name": "分子生药学实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA2281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA0051",
+              "name": "药物不良反应与药物警戒",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHA0221",
+              "name": "精准药学理论与实践",
+              "credits": 2.5,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHA0061",
+              "name": "药物临床试验概论",
+              "credits": 1.5,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHA0092",
+              "name": "药学服务与沟通技巧",
+              "credits": 1.5,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0092",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MHM0541",
+              "name": "管理信息系统",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MHM0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "30"
+              ]
+            },
+            {
+              "code": "PHA0261",
+              "name": "大数据分析",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MHM0121",
+              "name": "数据库设计",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MHM0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHA0052",
+              "name": "机器学习",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 411,
+                "volume": 415
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHA0048",
+              "name": "生物信息学",
+              "credits": 1.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "PHA0231",
+              "name": "药物经济学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA0004",
+              "name": "人工智能药物研发",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHA0181",
+              "name": "生物药物前沿",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "PHA0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 411–412；原分册 PDF 415–416",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              411,
+              412
+            ],
+            "volume": [
+              415,
+              416
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 18.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 18.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHA3531",
+              "name": "野外实习",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA3531",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "PHA3542",
+              "name": "综合实习",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA3542",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "PHA0065",
+              "name": "药物研究实习",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0065",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "semesterEnd": 7,
+              "hours": [
+                "6w"
+              ]
+            },
+            {
+              "code": "PHA0064",
+              "name": "毕业实习",
+              "credits": 13.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHA0064",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "26w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 412；原分册 PDF 416",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              412
+            ],
+            "volume": [
+              416
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "GEC2021",
+              "name": "新药设计",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC1751",
+              "name": "医药商品质量管理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC1751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC2931",
+              "name": "未知物分析",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2931",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC4401",
+              "name": "生活中的趣味化学",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4401",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC4851",
+              "name": "微流控芯片与医学检验",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4851",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC2801",
+              "name": "有机合成化学与路线设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC5281",
+              "name": "改变世界的药物",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC1641",
+              "name": "国际传统与天然药物",
+              "credits": 32.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC1641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC1701",
+              "name": "生活中的天然提取物",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC1701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC6271",
+              "name": "中医药与养生",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC6271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC4601",
+              "name": "植物鉴赏和生态文明",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 412,
+                "volume": 416
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC3311",
+              "name": "分子模拟与计算药物设计基础",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC3311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC2661",
+              "name": "经济学原理在医药市场中的应用",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2661",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC2731",
+              "name": "临床药学与临床药师工作概论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC0114",
+              "name": "药学分子生物学高阶开放实验设计与实践",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC0114",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC2791",
+              "name": "色谱仪器的使用及性能评价",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2791",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC4841",
+              "name": "中医药文化之旅",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC4741",
+              "name": "批判性思维与科研创新",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC2041",
+              "name": "药用辅料",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "GEC4611",
+              "name": "药物经济学评价",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC4611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC1621",
+              "name": "公共关系与人际交往",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC1621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514132001",
+              "name": "学术规范与论文写作(药学院)",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514132001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131017",
+              "name": "药学生物技术是",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131017",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131018",
+              "name": "分离科学是",
+              "credits": 3.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "514131019",
+              "name": "药物设计学是",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131020",
+              "name": "结构解析是",
+              "credits": 3.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "514131028",
+              "name": "药品质量控制（2024）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131030",
+              "name": "药品生命周期管理与实务（2024）",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131031",
+              "name": "高等分子生物学是",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "510111011",
+              "name": "药品临床综合评价",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "510111011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514121002",
+              "name": "分子生药学",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514121002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131001",
+              "name": "临床药物动力学是",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131008",
+              "name": "高等有机化学是",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131011",
+              "name": "高等药剂学是(原纳米药学)",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131026",
+              "name": "中药化学研究方法（2024）",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "514131029",
+              "name": "化学生物学",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131032",
+              "name": "现代药物分析（2024）是",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 413,
+                "volume": 417
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131033",
+              "name": "临床药物治疗学",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "513131007",
+              "name": "中药化学成分提取分离新技术",
+              "credits": 3.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "513131007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "514121001",
+              "name": "中药资源学",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514121001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131002",
+              "name": "中药成分代谢化学",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "514131005",
+              "name": "药物合成学",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131006",
+              "name": "天然产物生物合成",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131007",
+              "name": "结构药理学",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "514131009",
+              "name": "新药审批与注册",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131009",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "514131010",
+              "name": "微生物药物学",
+              "credits": 1.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "514131015",
+              "name": "生物偶联技术",
+              "credits": 2.0,
+              "semester": null,
+              "semesterStatus": "not_published",
+              "nature": "选修",
+              "courseKey": "514131015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 414,
+                "volume": 418
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–9；印刷页 412–414；原分册 PDF 416–418",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8,
+              9
+            ],
+            "printed": [
+              412,
+              413,
+              414
+            ],
+            "volume": [
+              416,
+              417,
+              418
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 24.0,
+          "options": [
+            "PHA0141",
+            "PHA0151",
+            "PHA0691",
+            "PHA0593",
+            "PHA0711",
+            "PHA0511",
+            "PHA0191",
+            "PHA2115",
+            "PHA2361",
+            "PHA2124",
+            "PHA2371",
+            "PHA0722",
+            "PHA0171",
+            "PHA2271",
+            "PHA2281",
+            "PHA0051",
+            "PHA0221",
+            "PHA0061",
+            "PHA0092",
+            "MHM0541",
+            "PHA0261",
+            "MHM0121",
+            "PHA0052",
+            "PHA0048",
+            "PHA0231",
+            "PHA0004",
+            "PHA0181"
+          ],
+          "optionKeys": [
+            "PHA0141",
+            "PHA0151",
+            "PHA0691",
+            "PHA0593",
+            "PHA0711",
+            "PHA0511",
+            "PHA0191",
+            "PHA2115",
+            "PHA2361",
+            "PHA2124",
+            "PHA2371",
+            "PHA0722",
+            "PHA0171",
+            "PHA2271",
+            "PHA2281",
+            "PHA0051",
+            "PHA0221",
+            "PHA0061",
+            "PHA0092",
+            "MHM0541",
+            "PHA0261",
+            "MHM0121",
+            "PHA0052",
+            "PHA0048",
+            "PHA0231",
+            "PHA0004",
+            "PHA0181"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 411–412；原分册 PDF 415–416",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              411,
+              412
+            ],
+            "volume": [
+              415,
+              416
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "GEC2021",
+            "GEC1751",
+            "GEC2931",
+            "GEC4401",
+            "GEC4851",
+            "GEC2801",
+            "GEC5281",
+            "GEC1641",
+            "GEC1701",
+            "GEC6271",
+            "GEC4601",
+            "GEC3311",
+            "GEC2661",
+            "GEC2731",
+            "GEC0114",
+            "GEC2791",
+            "GEC4841",
+            "GEC4741",
+            "GEC2041",
+            "GEC4611",
+            "GEC1621",
+            "514132001",
+            "514131017",
+            "514131018",
+            "514131019",
+            "514131020",
+            "514131028",
+            "514131030",
+            "514131031",
+            "510111011",
+            "514121002",
+            "514131001",
+            "514131008",
+            "514131011",
+            "514131026",
+            "514131029",
+            "514131032",
+            "514131033",
+            "513131007",
+            "514121001",
+            "514131002",
+            "514131005",
+            "514131006",
+            "514131007",
+            "514131009",
+            "514131010",
+            "514131015"
+          ],
+          "optionKeys": [
+            "GEC2021",
+            "GEC1751",
+            "GEC2931",
+            "GEC4401",
+            "GEC4851",
+            "GEC2801",
+            "GEC5281",
+            "GEC1641",
+            "GEC1701",
+            "GEC6271",
+            "GEC4601",
+            "GEC3311",
+            "GEC2661",
+            "GEC2731",
+            "GEC0114",
+            "GEC2791",
+            "GEC4841",
+            "GEC4741",
+            "GEC2041",
+            "GEC4611",
+            "GEC1621",
+            "514132001",
+            "514131017",
+            "514131018",
+            "514131019",
+            "514131020",
+            "514131028",
+            "514131030",
+            "514131031",
+            "510111011",
+            "514121002",
+            "514131001",
+            "514131008",
+            "514131011",
+            "514131026",
+            "514131029",
+            "514131032",
+            "514131033",
+            "513131007",
+            "514121001",
+            "514131002",
+            "514131005",
+            "514131006",
+            "514131007",
+            "514131009",
+            "514131010",
+            "514131015"
+          ],
+          "sourcePages": "拆分 PDF 7–9；印刷页 412–414；原分册 PDF 416–418",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8,
+              9
+            ],
+            "printed": [
+              412,
+              413,
+              414
+            ],
+            "volume": [
+              416,
+              417,
+              418
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "野外实习",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "PHA3531",
+          "courseKey": "PHA3531",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 412,
+            "volume": 416
+          }
+        },
+        {
+          "name": "综合实习",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "PHA3542",
+          "courseKey": "PHA3542",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 412,
+            "volume": 416
+          }
+        },
+        {
+          "name": "药物研究实习",
+          "credits": 3.0,
+          "semester": 5,
+          "code": "PHA0065",
+          "courseKey": "PHA0065",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 412,
+            "volume": 416
+          }
+        },
+        {
+          "name": "毕业实习",
+          "credits": 13.0,
+          "semester": 7,
+          "code": "PHA0064",
+          "courseKey": "PHA0064",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 412,
+            "volume": 416
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 409,
+            "volume": 413
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动      社会实践（医药相关企事业单位）                必修，1-6 学期，32 学时                    2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "创新实践       大学生创新创业项目（排名前三）                   2-7 学期，16w                      2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "科技竞赛            学科竞赛（排名前三）                   2-7 学期，4w                       2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "科研成果            论文发表（排名前三）                   1-8 学期，4w                       2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "创业孵化                 初创企业                    1-8 学期，16w                      2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "文化交流                 出国项目                    1-8 学期，4w                       2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "·407·",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 407,
+              "volume": 411
+            }
+          },
+          {
+            "text": "华中科技大学 2026 级本科专业人才培养方案",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 408,
+              "volume": 412
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            407,
+            408
+          ],
+          "volume": [
+            411,
+            412
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 60,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": [
+          {
+            "code": "elective_not_in_summary",
+            "message": "专业核心课程明细给出选修最低 24.0 学分，但课内汇总表未单列该选修行；为避免与模块合计重复，未另建选修模块。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 6,
+              "printed": 411,
+              "volume": 415
+            }
+          },
+          {
+            "code": "module_semester_missing",
+            "message": "模块 个性化发展 有 26 门课未给出学期（514132001、514131017、514131018、514131019、514131020、514131028、514131030、514131031…）；原表该选修/表格未列学期，已按 null 保留。",
+            "severity": "warning",
+            "sourcePageRefs": {
+              "local": 7,
+              "printed": 412,
+              "volume": 416
+            }
+          }
+        ]
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

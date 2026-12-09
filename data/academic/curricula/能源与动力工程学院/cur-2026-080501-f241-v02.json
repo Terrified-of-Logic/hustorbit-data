@@ -1,0 +1,2842 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080501-f241-v02",
+      "college": "能源与动力工程学院",
+      "major": "能源与动力工程",
+      "majorCode": "080501",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "碳中和启明实验班",
+      "programTitle": "能源与动力工程（碳中和启明实验班）",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/能源与动力工程学院/能源与动力工程/培养方案/能源与动力工程学院_能源与动力工程（碳中和启明实验班）_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–20；印刷页 230–249；原分册 PDF 234–253",
+        "sha256": "502432c55af118d266879dec8f79c75c01a62b790e691163372db4af3fd52c37"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-机械大类学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 234,
+          "end": 253
+        },
+        "printedPages": {
+          "start": 230,
+          "end": 249
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 20
+        },
+        "sha256": "502432c55af118d266879dec8f79c75c01a62b790e691163372db4af3fd52c37",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "printed": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249
+          ],
+          "volume": [
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 231,
+          "volume": 235
+        },
+        "credits": {
+          "local": 2,
+          "printed": 231,
+          "volume": 235
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 231,
+          "volume": 235
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 233,
+          "volume": 237
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 238,
+          "volume": 242
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 161.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 231,
+          "volume": 235
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 161.0,
+            "practiceCredits": 46.625,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 56.0,
+                "hours": 896.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 30.5,
+                "hours": 496.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 23.5,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "必修",
+                "credits": 6.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 161.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 234；原分册 PDF 238",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              234
+            ],
+            "volume": [
+              238
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 234；原分册 PDF 238",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              234
+            ],
+            "volume": [
+              238
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 56.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 56.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0532",
+              "name": "工程化学",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE1111",
+              "name": "机械设计理论与方法（一）上",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "NCC0001",
+              "name": "计算机及程序设计基础（C++)",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0552",
+              "name": "微积分（A）（上）",
+              "credits": 6.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0552",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "MAT0722",
+              "name": "线性代数（A）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MESE1122",
+              "name": "机械设计理论与方法（一）下",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE1122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 234,
+                "volume": 238
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "MAT0532",
+              "name": "微积分（A）（下）",
+              "credits": 6.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0532",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "96"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "EEE0701",
+              "name": "电路理论",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EEE0701",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0561",
+              "name": "复变函数与积分变换",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "AE0611",
+              "name": "理论力学（二）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "AE0662",
+              "name": "材料力学",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0662",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "MASE5311",
+              "name": "工程材料学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MASE5311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0611",
+              "name": "机械原理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0611",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MESE0831",
+              "name": "机械设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 234–235；原分册 PDF 238–239",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              234,
+              235
+            ],
+            "volume": [
+              238,
+              239
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 30.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 30.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EPE0541",
+              "name": "学科基础引论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "EPE0551",
+              "name": "工程控制基础",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "AE0054",
+              "name": "流体力学（三）",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "AE0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EPE2072",
+              "name": "工程测试技术",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE2072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "EPE2122",
+              "name": "工程测试技术实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE2122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "EPE2011",
+              "name": "工程传热学（二）",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE2011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EPE0034",
+              "name": "工程热力学（二）",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0034",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "EPE2042",
+              "name": "工程数值计算方法",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE2042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "EPE2091",
+              "name": "基础燃烧学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE2091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0035",
+              "name": "热科学基础实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0035",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "EPE5451",
+              "name": "流体机械原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE5451",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5494",
+              "name": "内燃机原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE5494",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0014",
+              "name": "能源与动力实验",
+              "credits": 0.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "EPE0012",
+              "name": "热力发电厂",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0012",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0037",
+              "name": "制冷与低温技术基础",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0231",
+              "name": "学术规范与论文写作",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 235,
+                "volume": 239
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 235；原分册 PDF 239",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              235
+            ],
+            "volume": [
+              239
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EPE0001",
+              "name": "半导体声子热传导概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0015",
+              "name": "储能技术与经济性分析概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0015",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0026",
+              "name": "大型发电机组自动化",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5061",
+              "name": "动力机械电子控制技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5061",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5071",
+              "name": "动力机械先进制造技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0033",
+              "name": "多源有机固废低碳转化原理与技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0019",
+              "name": "发动机现代设计",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5181",
+              "name": "固体废弃物能源利用原理与技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5951",
+              "name": "化石能源低碳利用概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5951",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5311",
+              "name": "机械制造技术基础",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5321",
+              "name": "计算机辅助技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5321",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0027",
+              "name": "计算机网络技术及应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5331",
+              "name": "洁净燃烧技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5331",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5341",
+              "name": "可再生能源概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5341",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5372",
+              "name": "空气调节",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5372",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0003",
+              "name": "流体机械振动与噪声",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0016",
+              "name": "绿色燃料与低碳动力技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0016",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5461",
+              "name": "面向对象程序设计",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5461",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5471",
+              "name": "内燃机燃烧与排放",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5471",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5991",
+              "name": "能源动力装备数值模拟",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5991",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5971",
+              "name": "能源互联网与智慧能源",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5971",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0221",
+              "name": "能源经济学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5521",
+              "name": "能源利用过程中重金属污染及控制",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5541",
+              "name": "能源与动力工程专业英语",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0011",
+              "name": "气固两相流概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5562",
+              "name": "汽车概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5562",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5961",
+              "name": "燃气轮机与增压技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5961",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 236,
+                "volume": 240
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5591",
+              "name": "燃烧数值模拟方法与应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0018",
+              "name": "燃烧智能诊断实验",
+              "credits": 0.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0018",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "EPE0029",
+              "name": "人工智能与能源",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5721",
+              "name": "生物质基新材料",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5721",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "GEC1031",
+              "name": "数据库技术及应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "GEC1031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE6031",
+              "name": "数据中心及其冷却技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE6031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0036",
+              "name": "水力机械现代设计与数值模拟",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE6011",
+              "name": "碳中和理论和技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE6011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5871",
+              "name": "未来能源",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0021",
+              "name": "涡轮机现代设计方法",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0028",
+              "name": "先进动力技术与系统",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5801",
+              "name": "现代电站锅炉",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0025",
+              "name": "现代电站汽轮机",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0032",
+              "name": "现代风机技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5762",
+              "name": "现代小型制冷空调器具",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5762",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5751",
+              "name": "现代制冷压缩机技术",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0023",
+              "name": "小型低温制冷机及应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5861",
+              "name": "有限元方法在热能工程中的应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5861",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0022",
+              "name": "制冷装置自动化",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0024",
+              "name": "智慧冷链物流",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE0020",
+              "name": "智能发电概述",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5011",
+              "name": "CFD技术及应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "EPE5161",
+              "name": "Matlab技术的工程应用",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "EPE5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 236–237；原分册 PDF 240–241",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              236,
+              237
+            ],
+            "volume": [
+              240,
+              241
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 23.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 23.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ENG3511",
+              "name": "工程训练（一）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "MESE3581",
+              "name": "机械基础工程训练（二）",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MESE3581",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "3w"
+              ]
+            },
+            {
+              "code": "EPE3521",
+              "name": "认知实习",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE3521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 237,
+                "volume": 241
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "EPE0006",
+              "name": "生产实习（社会实践）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "EPE0007",
+              "name": "专业课程设计",
+              "credits": 4.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "EPE3513",
+              "name": "毕业设计（论文）",
+              "credits": 13.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE3513",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "13w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8–9；印刷页 237–238；原分册 PDF 241–242",
+          "sourcePageRefs": {
+            "local": [
+              8,
+              9
+            ],
+            "printed": [
+              237,
+              238
+            ],
+            "volume": [
+              241,
+              242
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 6.0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "EPE0151",
+              "name": "科学研究与创新实践（一）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "EPE0241",
+              "name": "科研训练",
+              "credits": 5.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "EPE0241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 238,
+                "volume": 242
+              },
+              "hours": [
+                "5w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 238；原分册 PDF 242",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              238
+            ],
+            "volume": [
+              242
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 10.0,
+          "options": [
+            "EPE0001",
+            "EPE0015",
+            "EPE0026",
+            "EPE5061",
+            "EPE5071",
+            "EPE0033",
+            "EPE0019",
+            "EPE5181",
+            "EPE5951",
+            "EPE5311",
+            "EPE5321",
+            "EPE0027",
+            "EPE5331",
+            "EPE5341",
+            "EPE5372",
+            "EPE0003",
+            "EPE0016",
+            "EPE5461",
+            "EPE5471",
+            "EPE5991",
+            "EPE5971",
+            "EPE0221",
+            "EPE5521",
+            "EPE5541",
+            "EPE0011",
+            "EPE5562",
+            "EPE5961",
+            "EPE5591",
+            "EPE0018",
+            "EPE0029",
+            "EPE5721",
+            "GEC1031",
+            "EPE6031",
+            "EPE0036",
+            "EPE6011",
+            "EPE5871",
+            "EPE0021",
+            "EPE0028",
+            "EPE5801",
+            "EPE0025",
+            "EPE0032",
+            "EPE5762",
+            "EPE5751",
+            "EPE0023",
+            "EPE5861",
+            "EPE0022",
+            "EPE0024",
+            "EPE0020",
+            "EPE5011",
+            "EPE5161"
+          ],
+          "optionKeys": [
+            "EPE0001",
+            "EPE0015",
+            "EPE0026",
+            "EPE5061",
+            "EPE5071",
+            "EPE0033",
+            "EPE0019",
+            "EPE5181",
+            "EPE5951",
+            "EPE5311",
+            "EPE5321",
+            "EPE0027",
+            "EPE5331",
+            "EPE5341",
+            "EPE5372",
+            "EPE0003",
+            "EPE0016",
+            "EPE5461",
+            "EPE5471",
+            "EPE5991",
+            "EPE5971",
+            "EPE0221",
+            "EPE5521",
+            "EPE5541",
+            "EPE0011",
+            "EPE5562",
+            "EPE5961",
+            "EPE5591",
+            "EPE0018",
+            "EPE0029",
+            "EPE5721",
+            "GEC1031",
+            "EPE6031",
+            "EPE0036",
+            "EPE6011",
+            "EPE5871",
+            "EPE0021",
+            "EPE0028",
+            "EPE5801",
+            "EPE0025",
+            "EPE0032",
+            "EPE5762",
+            "EPE5751",
+            "EPE0023",
+            "EPE5861",
+            "EPE0022",
+            "EPE0024",
+            "EPE0020",
+            "EPE5011",
+            "EPE5161"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 236–237；原分册 PDF 240–241",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              236,
+              237
+            ],
+            "volume": [
+              240,
+              241
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 6.0,
+          "options": [
+            "EPE0151",
+            "EPE0241"
+          ],
+          "optionKeys": [
+            "EPE0151",
+            "EPE0241"
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 238；原分册 PDF 242",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              238
+            ],
+            "volume": [
+              242
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "工程训练（一）",
+          "credits": 2.0,
+          "semester": 4,
+          "code": "ENG3511",
+          "courseKey": "ENG3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 237,
+            "volume": 241
+          }
+        },
+        {
+          "name": "机械基础工程训练（二）",
+          "credits": 1.5,
+          "semester": 5,
+          "code": "MESE3581",
+          "courseKey": "MESE3581",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 237,
+            "volume": 241
+          }
+        },
+        {
+          "name": "认知实习",
+          "credits": 1.0,
+          "semester": 6,
+          "code": "EPE3521",
+          "courseKey": "EPE3521",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 237,
+            "volume": 241
+          }
+        },
+        {
+          "name": "生产实习（社会实践）",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "EPE0006",
+          "courseKey": "EPE0006",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 238,
+            "volume": 242
+          }
+        },
+        {
+          "name": "专业课程设计",
+          "credits": 4.0,
+          "semester": 6,
+          "code": "EPE0007",
+          "courseKey": "EPE0007",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 238,
+            "volume": 242
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 13.0,
+          "semester": 8,
+          "code": "EPE3513",
+          "courseKey": "EPE3513",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 238,
+            "volume": 242
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 234,
+            "volume": 238
+          }
+        },
+        {
+          "kind": "recognition",
+          "text": "选修最低要求建议00修读要求总计616+5w修读研究生课程、校际或国际交流课程获得学分，经学分认定，可作为个性化发展课程，替换第七学期专业选修课程学分。",
+          "sourcePageRefs": {
+            "local": 9,
+            "printed": 238,
+            "volume": 242
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "第一学年",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 231,
+              "volume": 235
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 231,
+              "volume": 235
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 231,
+              "volume": 235
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "第一学年",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 231,
+              "volume": 235
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 231,
+              "volume": 235
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 231,
+              "volume": 235
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动               A              提交社会调查报告，通过答辩者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "个人被校团委或团省委评为社会实践活动",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "社会实践活动               B            积极分子者，集体被校团委或团省委评为           2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "优秀社会实践队者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "英语及计算机考试         全国大学英语六级考试                      获六级证书者            2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "英语及计算机考试          全国计算机等级考试                获二级以上证书者                2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "英语及计算机考试       全国计算机软件资格、水平考试                  获程序员证书者             2.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "英语及计算机考试       全国计算机软件资格、水平考试             获高级程序员证书者                3.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "英语及计算机考试       全国计算机软件资格、水平考试             获系统分析员证书者                4.0",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "竞赛               校级竞赛                        校级              1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "竞赛               省级竞赛                        省级              2-4",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "竞赛               国家级竞赛                       国家级             3-6",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "论文                论文            在国际或全国性刊物发表论文，每篇论文           1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "专利           实用新型专利                实用新型专利，每项前两名              1-2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "专利               发明专利                       每项前三名            2-1",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "科研                科研              视参与科研项目时间与科研能力             1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "视创新情况，含主持、参与大学生创新创",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "创新实践              创新实践                                        1-3",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          },
+          {
+            "text": "业项目，每项",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 232,
+              "volume": 236
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            231,
+            232
+          ],
+          "volume": [
+            235,
+            236
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 105,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

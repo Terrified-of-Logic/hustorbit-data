@@ -1,0 +1,2326 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-070301-b3aa-standard",
+      "college": "化学与化工学院",
+      "major": "化学",
+      "majorCode": "070301",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "化学",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "理学学士",
+      "degrees": [
+        "理学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/化学与化工学院/化学/培养方案/化学与化工学院_化学_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–13；印刷页 176–188；原分册 PDF 180–192",
+        "sha256": "547776fb79e32c9feea52cddb017cdf02140dd338f2ab297b25d68afdc12e44f"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 180,
+          "end": 192
+        },
+        "printedPages": {
+          "start": 176,
+          "end": 188
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 13
+        },
+        "sha256": "547776fb79e32c9feea52cddb017cdf02140dd338f2ab297b25d68afdc12e44f",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "printed": [
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188
+          ],
+          "volume": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 1,
+          "printed": 176,
+          "volume": 180
+        },
+        "credits": {
+          "local": 1,
+          "printed": 176,
+          "volume": 180
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 177,
+          "volume": 181
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 179,
+          "volume": 183
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 183,
+          "volume": 187
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 151.25,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 1,
+          "printed": 176,
+          "volume": 180
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 151.25,
+            "practiceCredits": 39.375,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 45.5,
+                "hours": 808.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 25.25,
+                "hours": 536.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "必修",
+                "credits": 15.5,
+                "hours": 280.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 5.0,
+                "hours": 80.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 13.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 12.0,
+                "hours": 192.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 151.25,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 1
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4；印刷页 179；原分册 PDF 183",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              179
+            ],
+            "volume": [
+              183
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 179；原分册 PDF 183",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              179
+            ],
+            "volume": [
+              183
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 45.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 45.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0841",
+              "name": "化学实验安全",
+              "credits": 0.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0841",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 179,
+                "volume": 183
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "NCC0051",
+              "name": "计算机及程序设计基础（Python）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "CHE0891",
+              "name": "无机化学实验（上）",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0891",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0871",
+              "name": "无机化学（上）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0641",
+              "name": "学科（专业）概论",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "CHE0111",
+              "name": "分析化学实验（一）",
+              "credits": 1.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0121",
+              "name": "分析化学（一）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "CHE0901",
+              "name": "无机化学实验（下）",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0901",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0881",
+              "name": "无机化学（下）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0881",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CHE2041",
+              "name": "化工基础",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE2051",
+              "name": "化工基础实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 179–180；原分册 PDF 183–184",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              179,
+              180
+            ],
+            "volume": [
+              183,
+              184
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 25.25,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.25,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0003",
+              "name": "物理化学（一）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE0006",
+              "name": "物理化学实验（一）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE2132",
+              "name": "有机化学（上）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2132",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE0952",
+              "name": "有机化学实验（上）",
+              "credits": 1.75,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0952",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE0004",
+              "name": "物理化学（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0007",
+              "name": "物理化学实验（二）",
+              "credits": 1.25,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0007",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CHE2232",
+              "name": "有机化学（下）",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2232",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE0941",
+              "name": "有机化学实验（下）",
+              "credits": 1.75,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0941",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE0141",
+              "name": "分析化学（二）",
+              "credits": 3.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 180,
+                "volume": 184
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE0131",
+              "name": "分析化学实验（二）",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0005",
+              "name": "物理化学（三）",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0008",
+              "name": "物理化学实验（三）",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5–6；印刷页 180–181；原分册 PDF 184–185",
+          "sourcePageRefs": {
+            "local": [
+              5,
+              6
+            ],
+            "printed": [
+              180,
+              181
+            ],
+            "volume": [
+              184,
+              185
+            ]
+          }
+        },
+        {
+          "id": "professional-required",
+          "name": "专业选修必修",
+          "requirementType": "required",
+          "requiredCredits": 15.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 15.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE2102",
+              "name": "结构化学",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2102",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CHE2072",
+              "name": "配位化学",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE0271",
+              "name": "高分子化学与物理（一）",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CHE0281",
+              "name": "高分子化学与物理实验（一）",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE2171",
+              "name": "生物化学",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CHE2161",
+              "name": "生物化学实验",
+              "credits": 0.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE2161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0162",
+              "name": "高分子化学与物理（二）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0162",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0171",
+              "name": "高分子化学与物理实验（二）",
+              "credits": 0.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 181；原分册 PDF 185",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              181
+            ],
+            "volume": [
+              185
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 5.0,
+          "electiveMinCredits": 5.0,
+          "totalMinCredits": 5.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE2421",
+              "name": "有机合成设计",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE2421",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CHE2411",
+              "name": "有机结构分析",
+              "credits": 1.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE2411",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CHE2011",
+              "name": "电化学原理及应用",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE2011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0231",
+              "name": "半导体化学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5231",
+              "name": "纳米材料化学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0041",
+              "name": "无机固体材料化学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0041",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5521",
+              "name": "高分子组装体",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5521",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "AUT6062",
+              "name": "机器学习",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "AUT6062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CHE5281",
+              "name": "现代分析化学",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 181,
+                "volume": 185
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 181；原分册 PDF 185",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              181
+            ],
+            "volume": [
+              185
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 13.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 13.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0251",
+              "name": "科学思维与研究方法",
+              "credits": 0.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "CHE3571",
+              "name": "科学训练",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE3571",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "semesterEnd": 6,
+              "semesterList": [
+                2,
+                6
+              ],
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "CHE0261",
+              "name": "科研认知实践",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "ENG3551",
+              "name": "工程训练（七）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CHE3512",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE3512",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "semesterEnd": 8,
+              "hours": [
+                "16w"
+              ]
+            },
+            {
+              "code": "CHE0010",
+              "name": "B创新实践",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0010",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "3w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 182；原分册 PDF 186",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              182
+            ],
+            "volume": [
+              186
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 12.0,
+          "electiveMinCredits": 12.0,
+          "totalMinCredits": 12.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CHE0181",
+              "name": "化学信息学（上）",
+              "credits": 0.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "8"
+              ]
+            },
+            {
+              "code": "CHE5311",
+              "name": "化学与社会",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0191",
+              "name": "化学信息学（下）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5182",
+              "name": "计算化学",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5182",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5241",
+              "name": "能源化学",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0013",
+              "name": "智能化学基础",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHE5591",
+              "name": "分子光化学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5591",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0211",
+              "name": "功能高分子导论",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CHE5131",
+              "name": "化学生物学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0221",
+              "name": "活性聚合原理与技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5211",
+              "name": "绿色高分子",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5221",
+              "name": "绿色化学",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CHE5271",
+              "name": "生物无机化学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE5451",
+              "name": "生物医用高分子材料",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5451",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5281",
+              "name": "现代分析化学",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "24"
+              ],
+              "crossListed": true,
+              "primaryModuleId": "professional-electives"
+            },
+            {
+              "code": "CHE5261",
+              "name": "药物化学",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5481",
+              "name": "高分子表征技术",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5481",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE5191",
+              "name": "胶体与表面化学",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE5191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 182,
+                "volume": 186
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 182；原分册 PDF 186",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              182
+            ],
+            "volume": [
+              186
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 5.0,
+          "options": [
+            "CHE2421",
+            "CHE2411",
+            "CHE2011",
+            "CHE0231",
+            "CHE5231",
+            "CHE0041",
+            "CHE5521",
+            "AUT6062",
+            "CHE5281"
+          ],
+          "optionKeys": [
+            "CHE2421",
+            "CHE2411",
+            "CHE2011",
+            "CHE0231",
+            "CHE5231",
+            "CHE0041",
+            "CHE5521",
+            "AUT6062",
+            "CHE5281"
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 181；原分册 PDF 185",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              181
+            ],
+            "volume": [
+              185
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 12.0,
+          "options": [
+            "CHE0181",
+            "CHE5311",
+            "CHE0191",
+            "CHE5182",
+            "CHE5241",
+            "CHE0013",
+            "CHE5591",
+            "CHE0211",
+            "CHE5131",
+            "CHE0221",
+            "CHE5211",
+            "CHE5221",
+            "CHE5271",
+            "CHE5451",
+            "CHE5281",
+            "CHE5261",
+            "CHE5481",
+            "CHE5191"
+          ],
+          "optionKeys": [
+            "CHE0181",
+            "CHE5311",
+            "CHE0191",
+            "CHE5182",
+            "CHE5241",
+            "CHE0013",
+            "CHE5591",
+            "CHE0211",
+            "CHE5131",
+            "CHE0221",
+            "CHE5211",
+            "CHE5221",
+            "CHE5271",
+            "CHE5451",
+            "CHE5281",
+            "CHE5261",
+            "CHE5481",
+            "CHE5191"
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 182；原分册 PDF 186",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              182
+            ],
+            "volume": [
+              186
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "科学思维与研究方法",
+          "credits": 0.5,
+          "semester": 1,
+          "code": "CHE0251",
+          "courseKey": "CHE0251",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 182,
+            "volume": 186
+          }
+        },
+        {
+          "name": "科学训练",
+          "credits": 2.0,
+          "semester": 2,
+          "code": "CHE3571",
+          "courseKey": "CHE3571",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 182,
+            "volume": 186
+          }
+        },
+        {
+          "name": "科研认知实践",
+          "credits": 1.0,
+          "semester": 2,
+          "code": "CHE0261",
+          "courseKey": "CHE0261",
+          "moduleId": "practice",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 182,
+            "volume": 186
+          }
+        },
+        {
+          "name": "工程训练（七）",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "ENG3551",
+          "courseKey": "ENG3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 182,
+            "volume": 186
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 7,
+          "code": "CHE3512",
+          "courseKey": "CHE3512",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 182,
+            "volume": 186
+          }
+        },
+        {
+          "name": "B创新实践",
+          "credits": 1.5,
+          "semester": 7,
+          "code": "CHE0010",
+          "courseKey": "CHE0010",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 182,
+            "volume": 186
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 179,
+            "volume": 183
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "社会实践活动           社会实践           提交社会调查报告，通过答辩                                            2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "创新实践            科研论文          在国内外正式期刊上发表科研论文                                           3",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "创新实践              专利                 正式获得专利授权                                           2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "实验班学生在校期间报名参加至少一次各级创",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "创新实践            科创赛事                                                                    2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "新创业和学科竞赛",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "国际交流         国际暑期学校      参加一次国际暑期学校，完成学习总结报告                                            2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          },
+          {
+            "text": "国际交流            境外交流          完成一次境外高校、研究所交流                                            2",
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 177,
+              "volume": 181
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2",
+        "sourcePageRefs": {
+          "local": [
+            2
+          ],
+          "printed": [
+            177
+          ],
+          "volume": [
+            181
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 83,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

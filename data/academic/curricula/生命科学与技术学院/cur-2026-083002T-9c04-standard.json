@@ -1,0 +1,2408 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-083002T-9c04-standard",
+      "college": "生命科学与技术学院",
+      "major": "生物制药",
+      "majorCode": "083002T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "生物制药",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/生命科学与技术学院/生物制药/培养方案/生命科学与技术学院_生物制药_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 390–405；原分册 PDF 394–409",
+        "sha256": "12dbd20d50255d72e4d4d24296241e19f04a6a20a3244eb7c310f0e1724b74e4"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-理科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 394,
+          "end": 409
+        },
+        "printedPages": {
+          "start": 390,
+          "end": 405
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "12dbd20d50255d72e4d4d24296241e19f04a6a20a3244eb7c310f0e1724b74e4",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            390,
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405
+          ],
+          "volume": [
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 391,
+          "volume": 395
+        },
+        "credits": {
+          "local": 2,
+          "printed": 391,
+          "volume": 395
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 391,
+          "volume": 395
+        },
+        "planTable": {
+          "local": 4,
+          "printed": 393,
+          "volume": 397
+        },
+        "semesterTable": {
+          "local": 8,
+          "printed": 397,
+          "volume": 401
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 160.0,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 391,
+          "volume": 395
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 160.0,
+            "practiceCredits": 45.0,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 49.0,
+                "hours": 840.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 28.0,
+                "hours": 448.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "必修",
+                "credits": 6.0,
+                "hours": 96.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 18.0,
+                "hours": 288.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.0,
+                "hours": null
+              },
+              {
+                "category": "个性化发展课程",
+                "moduleKey": "personal",
+                "nature": "选修",
+                "credits": 4.0,
+                "hours": 64.0
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 160.0,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SSE0022",
+              "name": "人工智能概论（B）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SSE0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 4,
+                "printed": 393,
+                "volume": 397
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 4–5；印刷页 393–394；原分册 PDF 397–398",
+          "sourcePageRefs": {
+            "local": [
+              4,
+              5
+            ],
+            "printed": [
+              393,
+              394
+            ],
+            "volume": [
+              397,
+              398
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 4；印刷页 393；原分册 PDF 397",
+          "sourcePageRefs": {
+            "local": [
+              4
+            ],
+            "printed": [
+              393
+            ],
+            "volume": [
+              397
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 49.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 49.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "NCC0001",
+              "name": "计算机及程序设计基础（C++)",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "NCC0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "CHE0741",
+              "name": "无机及分析化学",
+              "credits": 4.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0741",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "CHE0751",
+              "name": "无机及分析化学实验",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0751",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0131",
+              "name": "概率论与数理统计（B）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0801",
+              "name": "有机化学",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "CHE0831",
+              "name": "有机化学实验",
+              "credits": 1.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHE0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "PHY0181",
+              "name": "大学物理（A）（下）",
+              "credits": 4.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BIO0022",
+              "name": "生物化学与分子生物学实验（一）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0022",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO0691",
+              "name": "生物化学与分子生物学（一）",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0691",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "PHY0201",
+              "name": "物理实验（下）",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO0023",
+              "name": "生物化学与分子生物学实验（二）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO0681",
+              "name": "生物化学与分子生物学（二）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0681",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0871",
+              "name": "医学细胞生物学",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0871",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "BIO0024",
+              "name": "医学细胞生物学实验",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 394,
+                "volume": 398
+              },
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 394；原分册 PDF 398",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              394
+            ],
+            "volume": [
+              398
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 28.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 28.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "BIO0821",
+              "name": "药物化学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0821",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0831",
+              "name": "药学基础",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0831",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0011",
+              "name": "微生物学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0011",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0026",
+              "name": "微生物学实验",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0801",
+              "name": "药剂学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0801",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0811",
+              "name": "药理学",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0811",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2021",
+              "name": "发酵工程",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2251",
+              "name": "生物药剂学与药代动力学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2251",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0731",
+              "name": "生物药物分析",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0731",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0027",
+              "name": "生物药物分析实验",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0027",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0020",
+              "name": "药事管理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0020",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2301",
+              "name": "生物制药工艺与设备",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2301",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2311",
+              "name": "生物制药技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2311",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0030",
+              "name": "生物制药技术实验",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 395；原分册 PDF 399",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              395
+            ],
+            "volume": [
+              399
+            ]
+          }
+        },
+        {
+          "id": "professional-required",
+          "name": "专业选修必修",
+          "requirementType": "required",
+          "requiredCredits": 6.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 6.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "BIO2111",
+              "name": "纳米生物材料",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2131",
+              "name": "纳米药物制剂",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2131",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2151",
+              "name": "纳米诊断与检测技术",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO2151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7；印刷页 396；原分册 PDF 400",
+          "sourcePageRefs": {
+            "local": [
+              7
+            ],
+            "printed": [
+              396
+            ],
+            "volume": [
+              400
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 18.0,
+          "electiveMinCredits": 18.0,
+          "totalMinCredits": 18.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "BIO2101",
+              "name": "蛋白质与酶工程",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2101",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2031",
+              "name": "发酵工程实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5221",
+              "name": "科技论文写作",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5221",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO5661",
+              "name": "专业信息检索与管理",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5661",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO2071",
+              "name": "基因工程原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2071",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5541",
+              "name": "细胞工程原理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0621",
+              "name": "生命科学与技术导论",
+              "credits": 1.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO0037",
+              "name": "生命科学与技术实验",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0037",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CHE0861",
+              "name": "物理化学",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0861",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CHE0781",
+              "name": "物理化学实验",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CHE0781",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 395,
+                "volume": 399
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5231",
+              "name": "免疫学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0110",
+              "name": "免疫学实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0110",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "BIO0271",
+              "name": "生物分离与分析技术",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BIO5491",
+              "name": "天然药物化学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5491",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO2081",
+              "name": "解剖与生理学",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2081",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "BIO2091",
+              "name": "解剖与生理学实验",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO2091",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0121",
+              "name": "线性代数（B）",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "MAT0121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "BIO0029",
+              "name": "纳米生物材料实验",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0029",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0028",
+              "name": "纳米药物制剂实验",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0028",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5651",
+              "name": "智能纳米载药系统进展",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5651",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5111",
+              "name": "分子医学影像学",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5111",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0033",
+              "name": "纳米诊断与检测技术实验",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0033",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0281",
+              "name": "生物医学微器件系统",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0076",
+              "name": "生物医药前沿",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0076",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5551",
+              "name": "先进给药技术",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO5261",
+              "name": "纳米生物无机化学",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO5281",
+              "name": "纳米肿瘤学",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5601",
+              "name": "药物分子设计",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5601",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO5031",
+              "name": "GPCR药理学",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO5031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 395–396；原分册 PDF 399–400",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              395,
+              396
+            ],
+            "volume": [
+              399,
+              400
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "BIO3551",
+              "name": "认知实习",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "BIO0058",
+              "name": "实验室安全教育",
+              "credits": 0.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0058",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 396,
+                "volume": 400
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO0120",
+              "name": "创新创业训练（一）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0120",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "ENG3541",
+              "name": "工程训练（三）",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "BIO0002",
+              "name": "创新创业训练（二）",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO0003",
+              "name": "创新创业训练（三）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "BIO0122",
+              "name": "创新创业训练（四）",
+              "credits": 3.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO0122",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "BIO3561",
+              "name": "生产实习",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO3561",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "BIO3511",
+              "name": "毕业设计（论文）",
+              "credits": 8.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "BIO3511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "16w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 396–397；原分册 PDF 400–401",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              396,
+              397
+            ],
+            "volume": [
+              400,
+              401
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 4.0,
+          "electiveMinCredits": 4.0,
+          "totalMinCredits": 4.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "BIO0119",
+              "name": "AI+生物制药",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0119",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "BIO0118",
+              "name": "纳米医药技术（数字人课程）",
+              "credits": 1.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "BIO0118",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 397,
+                "volume": 401
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 397；原分册 PDF 401",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              397
+            ],
+            "volume": [
+              401
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 18.0,
+          "options": [
+            "BIO2101",
+            "BIO2031",
+            "BIO5221",
+            "BIO5661",
+            "BIO2071",
+            "BIO5541",
+            "BIO0621",
+            "BIO0037",
+            "CHE0861",
+            "CHE0781",
+            "BIO5231",
+            "BIO0110",
+            "BIO0271",
+            "BIO5491",
+            "BIO2081",
+            "BIO2091",
+            "MAT0121",
+            "BIO0029",
+            "BIO0028",
+            "BIO5651",
+            "BIO5111",
+            "BIO0033",
+            "BIO0281",
+            "BIO0076",
+            "BIO5551",
+            "BIO5261",
+            "BIO5281",
+            "BIO5601",
+            "BIO5031"
+          ],
+          "optionKeys": [
+            "BIO2101",
+            "BIO2031",
+            "BIO5221",
+            "BIO5661",
+            "BIO2071",
+            "BIO5541",
+            "BIO0621",
+            "BIO0037",
+            "CHE0861",
+            "CHE0781",
+            "BIO5231",
+            "BIO0110",
+            "BIO0271",
+            "BIO5491",
+            "BIO2081",
+            "BIO2091",
+            "MAT0121",
+            "BIO0029",
+            "BIO0028",
+            "BIO5651",
+            "BIO5111",
+            "BIO0033",
+            "BIO0281",
+            "BIO0076",
+            "BIO5551",
+            "BIO5261",
+            "BIO5281",
+            "BIO5601",
+            "BIO5031"
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 395–396；原分册 PDF 399–400",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              395,
+              396
+            ],
+            "volume": [
+              399,
+              400
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 4.0,
+          "options": [
+            "BIO0119",
+            "BIO0118"
+          ],
+          "optionKeys": [
+            "BIO0119",
+            "BIO0118"
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 397；原分册 PDF 401",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              397
+            ],
+            "volume": [
+              401
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "认知实习",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "BIO3551",
+          "courseKey": "BIO3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 396,
+            "volume": 400
+          }
+        },
+        {
+          "name": "实验室安全教育",
+          "credits": 0.0,
+          "semester": 1,
+          "code": "BIO0058",
+          "courseKey": "BIO0058",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 7,
+            "printed": 396,
+            "volume": 400
+          }
+        },
+        {
+          "name": "创新创业训练（一）",
+          "credits": 2.0,
+          "semester": 3,
+          "code": "BIO0120",
+          "courseKey": "BIO0120",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        },
+        {
+          "name": "工程训练（三）",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "ENG3541",
+          "courseKey": "ENG3541",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        },
+        {
+          "name": "创新创业训练（二）",
+          "credits": 1.0,
+          "semester": 4,
+          "code": "BIO0002",
+          "courseKey": "BIO0002",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        },
+        {
+          "name": "创新创业训练（三）",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "BIO0003",
+          "courseKey": "BIO0003",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        },
+        {
+          "name": "创新创业训练（四）",
+          "credits": 3.0,
+          "semester": 6,
+          "code": "BIO0122",
+          "courseKey": "BIO0122",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 2.0,
+          "semester": 6,
+          "code": "BIO3561",
+          "courseKey": "BIO3561",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 8.0,
+          "semester": 8,
+          "code": "BIO3511",
+          "courseKey": "BIO3511",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 397,
+            "volume": 401
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 4,
+            "printed": 393,
+            "volume": 397
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 391,
+              "volume": 395
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 391,
+              "volume": 395
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 391,
+              "volume": 395
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 391,
+              "volume": 395
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 391,
+              "volume": 395
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 391,
+              "volume": 395
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "创新实践        参与大创项目或科技创新活动并提交结题或总结报告            选修    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 392,
+              "volume": 396
+            }
+          },
+          {
+            "text": "科研         参与教师科研课题并提交研究报告（指导教师签名）            选修    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 392,
+              "volume": 396
+            }
+          },
+          {
+            "text": "英语及计算机考试                获全国大学生英语考试六级证书               选修    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 392,
+              "volume": 396
+            }
+          },
+          {
+            "text": "英语及计算机考试               获全国计算机等级考试二级以上证书              选修    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 392,
+              "volume": 396
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            391,
+            392
+          ],
+          "volume": [
+            395,
+            396
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 87,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}

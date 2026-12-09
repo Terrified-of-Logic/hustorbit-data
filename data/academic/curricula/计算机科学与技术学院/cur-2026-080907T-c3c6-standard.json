@@ -1,0 +1,2576 @@
+{
+  "schemaVersion": 2,
+  "curricula": [
+    {
+      "id": "cur-2026-080907T-c3c6-standard",
+      "college": "计算机科学与技术学院",
+      "major": "智能科学与技术",
+      "majorCode": "080907T",
+      "majorCodeStatus": "official",
+      "version": "2026 级",
+      "status": "published",
+      "coverage": "2026 级培养方案；课内课程、模块、选修组、集中实践、课外要求与来源页码。",
+      "effectiveFrom": 2026,
+      "direction": "普通班",
+      "programTitle": "智能科学与技术",
+      "durationYears": 4,
+      "maxSemester": 8,
+      "maxDurationYears": 6,
+      "undergraduateYears": 4,
+      "degree": "工学学士",
+      "degrees": [
+        "工学学士"
+      ],
+      "degreeLevel": "学士",
+      "sourceUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+      "file": {
+        "path": "data/hust/计算机科学与技术学院/智能科学与技术/培养方案/计算机科学与技术学院_智能科学与技术_2026级本科培养方案.pdf",
+        "pages": "拆分 PDF 1–16；印刷页 106–121；原分册 PDF 110–125",
+        "sha256": "14471f28eadc757fe8286481541aec93be6193acc35b1c5f7d32f88e8d8f9663"
+      },
+      "source": {
+        "officialUrl": "https://ugs.hust.edu.cn/info/1146/7605.htm",
+        "volumePath": "data/hust/校级文件/院级资料/培养方案/2026级培养方案-电气信息学科分册（定稿）.pdf",
+        "volumePdfPages": {
+          "start": 110,
+          "end": 125
+        },
+        "printedPages": {
+          "start": 106,
+          "end": 121
+        },
+        "localPdfPages": {
+          "start": 1,
+          "end": 16
+        },
+        "sha256": "14471f28eadc757fe8286481541aec93be6193acc35b1c5f7d32f88e8d8f9663",
+        "verifiedAt": "2026-12-09",
+        "pageMap": {
+          "local": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "printed": [
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ],
+          "volume": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125
+          ]
+        }
+      },
+      "keyPages": {
+        "duration": {
+          "local": 2,
+          "printed": 107,
+          "volume": 111
+        },
+        "credits": {
+          "local": 2,
+          "printed": 107,
+          "volume": 111
+        },
+        "extracurricular": {
+          "local": 2,
+          "printed": 107,
+          "volume": 111
+        },
+        "planTable": {
+          "local": 5,
+          "printed": 110,
+          "volume": 114
+        },
+        "semesterTable": {
+          "local": 9,
+          "printed": 114,
+          "volume": 118
+        }
+      },
+      "creditRequirements": {
+        "totalMinCredits": 151.5,
+        "totalSource": "credit_summary",
+        "sourcePageRefs": {
+          "local": 2,
+          "printed": 107,
+          "volume": 111
+        },
+        "variants": [
+          {
+            "id": "primary",
+            "label": "本科阶段",
+            "totalMinCredits": 151.5,
+            "practiceCredits": 48.625,
+            "modules": [
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "必修",
+                "credits": 25.0,
+                "hours": 480.0
+              },
+              {
+                "category": "素质教育基础课程",
+                "moduleKey": "general",
+                "nature": "选修",
+                "credits": 10.0,
+                "hours": 160.0
+              },
+              {
+                "category": "学科（专业）基础课程",
+                "moduleKey": "discipline",
+                "nature": "必修",
+                "credits": 29.0,
+                "hours": 464.0
+              },
+              {
+                "category": "专业（必修）核心课程",
+                "moduleKey": "core",
+                "nature": "必修",
+                "credits": 55.5,
+                "hours": 888.0
+              },
+              {
+                "category": "专业选修课程",
+                "moduleKey": "professional",
+                "nature": "选修",
+                "credits": 12.0,
+                "hours": 192.0
+              },
+              {
+                "category": "集中实践",
+                "moduleKey": "practice",
+                "nature": "必修",
+                "credits": 20.0,
+                "hours": null
+              }
+            ]
+          }
+        ],
+        "accounting": {
+          "moduleCreditSum": 151.5,
+          "electiveGroupsAreViews": true,
+          "practiceIncludedInModules": true,
+          "extracurricularExcludedFromTotal": true,
+          "crossListedCourses": 0
+        }
+      },
+      "modules": [
+        {
+          "id": "general-required",
+          "name": "素质教育基础必修",
+          "requirementType": "required",
+          "requiredCredits": 25.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 25.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "PHE0003",
+              "name": "大学体育（一）",
+              "credits": 1.8,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0072",
+              "name": "习近平新时代中国特色社会主义思想概论",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CHI0001",
+              "name": "中国语文",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CHI0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0004",
+              "name": "综合英语（一）",
+              "credits": 2.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "MAX0000",
+              "name": "大学生思想文化素养",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0001",
+              "name": "新时代实践教育",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0001",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "SFL0014",
+              "name": "综合英语（二）",
+              "credits": 2.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "SFL0014",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "PHE0013",
+              "name": "大学体育（二）",
+              "credits": 1.8,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "semesterEnd": 4,
+              "hours": [
+                "60"
+              ]
+            },
+            {
+              "code": "MAX0003",
+              "name": "马克思主义基本原理",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0048",
+              "name": "人工智能概论（A）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0048",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAX0004",
+              "name": "中国共产党历史与理论",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAX0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "PHE0023",
+              "name": "大学体育（三）",
+              "credits": 0.4,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHE0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 5,
+                "printed": 110,
+                "volume": 114
+              },
+              "semesterEnd": 6,
+              "hours": [
+                "24"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 5；印刷页 110；原分册 PDF 114",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              110
+            ],
+            "volume": [
+              114
+            ]
+          }
+        },
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "requirementType": "elective",
+          "requiredCredits": 10.0,
+          "electiveMinCredits": 10.0,
+          "totalMinCredits": 10.0,
+          "creditSource": "summary",
+          "courses": [],
+          "sourcePages": "拆分 PDF 5；印刷页 110；原分册 PDF 114",
+          "sourcePageRefs": {
+            "local": [
+              5
+            ],
+            "printed": [
+              110
+            ],
+            "volume": [
+              114
+            ]
+          }
+        },
+        {
+          "id": "discipline",
+          "name": "学科（专业）基础必修",
+          "requirementType": "required",
+          "requiredCredits": 29.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 29.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CST0511",
+              "name": "C语言程序设计",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0511",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST0008",
+              "name": "C语言程序设计实验",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0008",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "semesterEnd": 2,
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "MAT0021",
+              "name": "微积分（B）（上）",
+              "credits": 5.5,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "MAT0722",
+              "name": "线性代数（A）",
+              "credits": 3.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST0722",
+              "name": "信息技术导论(IT中国)",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0722",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "PHY0171",
+              "name": "大学物理（A）（上）",
+              "credits": 4.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "MAT0592",
+              "name": "概率论与数理统计（A）",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0592",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "MAT0031",
+              "name": "微积分（B）（下）",
+              "credits": 5.5,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "MAT0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "88"
+              ]
+            },
+            {
+              "code": "PHY0191",
+              "name": "物理实验（上）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "PHY0191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6；印刷页 111；原分册 PDF 115",
+          "sourcePageRefs": {
+            "local": [
+              6
+            ],
+            "printed": [
+              111
+            ],
+            "volume": [
+              115
+            ]
+          }
+        },
+        {
+          "id": "core",
+          "name": "专业核心必修",
+          "requirementType": "required",
+          "requiredCredits": 55.5,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 55.5,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CST0063",
+              "name": "离散数学",
+              "credits": 5.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0063",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "80"
+              ]
+            },
+            {
+              "code": "CST2262",
+              "name": "数据结构",
+              "credits": 3.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST2262",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST0000",
+              "name": "数据结构实验",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0000",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5161",
+              "name": "计算机系统基础",
+              "credits": 2.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST5161",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CST0002",
+              "name": "计算机系统基础实验",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0002",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST2261",
+              "name": "算法设计与分析",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST2261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0032",
+              "name": "算法设计与分析实践",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CST0049",
+              "name": "最优化方法",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0049",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0201",
+              "name": "Python大数据与人工智能实践",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0201",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5141",
+              "name": "机器学习",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST5141",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0038",
+              "name": "机器学习实验",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0038",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CST0051",
+              "name": "逻辑与计算机系统设计",
+              "credits": 4.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "64"
+              ]
+            },
+            {
+              "code": "CST0019",
+              "name": "逻辑与计算机系统设计实验",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0019",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0050",
+              "name": "深度学习与大模型",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0050",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0052",
+              "name": "深度学习与大模型实践",
+              "credits": 1.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0052",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CST5281",
+              "name": "数值分析",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST5281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST2032",
+              "name": "操作系统原理",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST2032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST0036",
+              "name": "操作系统原理实验",
+              "credits": 1.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0036",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 6,
+                "printed": 111,
+                "volume": 115
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CST0541",
+              "name": "计算机通信与网络",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0541",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CST0006",
+              "name": "计算机通信与网络实践",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0006",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0053",
+              "name": "知识表示与推理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0053",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5522",
+              "name": "计算机视觉",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST5522",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0042",
+              "name": "计算机视觉实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0042",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CST0054",
+              "name": "智能计算系统",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0054",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0055",
+              "name": "智能计算系统实践",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0055",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "16"
+              ]
+            },
+            {
+              "code": "CST0065",
+              "name": "自然语言处理",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0065",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0044",
+              "name": "自然语言处理实验",
+              "credits": 1.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0044",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "16"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 6–7；印刷页 111–112；原分册 PDF 115–116",
+          "sourcePageRefs": {
+            "local": [
+              6,
+              7
+            ],
+            "printed": [
+              111,
+              112
+            ],
+            "volume": [
+              115,
+              116
+            ]
+          }
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "requirementType": "elective",
+          "requiredCredits": 12.0,
+          "electiveMinCredits": 12.0,
+          "totalMinCredits": 12.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "CST5181",
+              "name": "计算思维",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5181",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0004",
+              "name": "新生实践课",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0004",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0046",
+              "name": "智能无人机实践（一）",
+              "credits": 2.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0046",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0047",
+              "name": "智能无人机实践（二）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0047",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5491",
+              "name": "大数据导论",
+              "credits": 1.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5491",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CST5013",
+              "name": "C++程序设计",
+              "credits": 3.5,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5013",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CST0073",
+              "name": "大数据分析导论",
+              "credits": 2.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0073",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CST5211",
+              "name": "命令式计算原理",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST2281",
+              "name": "数据库系统原理",
+              "credits": 3.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST2281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST0003",
+              "name": "数据库系统原理实践",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0003",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5641",
+              "name": "游戏设计与开发概论",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5641",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5032",
+              "name": "JAVA语言程序设计",
+              "credits": 3.5,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5032",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "56"
+              ]
+            },
+            {
+              "code": "CST0005",
+              "name": "Verilog语言",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0005",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0031",
+              "name": "大数据存储系统与管理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0031",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0361",
+              "name": "大数据管理概论",
+              "credits": 2.5,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0361",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CST5121",
+              "name": "函数式编程原理",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5121",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5151",
+              "name": "计算机图形学",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5151",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5171",
+              "name": "计算理论",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 7,
+                "printed": 112,
+                "volume": 116
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5191",
+              "name": "接口技术",
+              "credits": 3.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5191",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "48"
+              ]
+            },
+            {
+              "code": "CST0211",
+              "name": "企业级工程设计与实践（企业生态课程）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0211",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5231",
+              "name": "嵌入式系统",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0261",
+              "name": "深度学习",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0261",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0171",
+              "name": "WEB前端开发（企业生态课程）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0171",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5051",
+              "name": "并行编程原理与实践",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5051",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5241",
+              "name": "大数据处理",
+              "credits": 2.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5241",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "40"
+              ]
+            },
+            {
+              "code": "CST0271",
+              "name": "强化学习",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0271",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5291",
+              "name": "数字图像处理",
+              "credits": 1.5,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5291",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CST0030",
+              "name": "云计算与虚拟化",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0030",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0281",
+              "name": "智能机器人概论",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0281",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5262",
+              "name": "社会网络与计算",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5262",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5621",
+              "name": "图神经网络导论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5621",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST0021",
+              "name": "网络空间安全概论",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0021",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            },
+            {
+              "code": "CST5381",
+              "name": "信息存储技术",
+              "credits": 1.5,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST5381",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "24"
+              ]
+            },
+            {
+              "code": "CST0231",
+              "name": "移动终端软件开发（企业生态课程）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0231",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "32"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 112–113；原分册 PDF 116–117",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              112,
+              113
+            ],
+            "volume": [
+              116,
+              117
+            ]
+          }
+        },
+        {
+          "id": "practice",
+          "name": "集中实践",
+          "requirementType": "required",
+          "requiredCredits": 20.0,
+          "electiveMinCredits": 0,
+          "totalMinCredits": 20.0,
+          "creditSource": "summary",
+          "courses": [
+            {
+              "code": "ENG3551",
+              "name": "工程训练（七）",
+              "credits": 1.0,
+              "semester": 1,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "ENG3551",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0371",
+              "name": "企业认知实习",
+              "credits": 1.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0371",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "1w"
+              ]
+            },
+            {
+              "code": "CST0026",
+              "name": "机器学习课程设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0026",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0062",
+              "name": "深度学习课程设计",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0062",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0025",
+              "name": "智能科学综合实践",
+              "credits": 4.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0025",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "CST0023",
+              "name": "生产实习",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0023",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "4w"
+              ]
+            },
+            {
+              "code": "CST0024",
+              "name": "毕业设计（论文）",
+              "credits": 10.0,
+              "semester": 8,
+              "semesterStatus": "published",
+              "nature": "必修",
+              "courseKey": "CST0024",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 8,
+                "printed": 113,
+                "volume": 117
+              },
+              "hours": [
+                "15w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 8；印刷页 113；原分册 PDF 117",
+          "sourcePageRefs": {
+            "local": [
+              8
+            ],
+            "printed": [
+              113
+            ],
+            "volume": [
+              117
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "requirementType": "elective",
+          "requiredCredits": 0.0,
+          "electiveMinCredits": 0.0,
+          "totalMinCredits": 0.0,
+          "creditSource": "options_only",
+          "courses": [
+            {
+              "code": "CST0066",
+              "name": "科技创新活动（一）",
+              "credits": 2.0,
+              "semester": 2,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0066",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 114,
+                "volume": 118
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0067",
+              "name": "科技创新活动（二）",
+              "credits": 2.0,
+              "semester": 3,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0067",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 114,
+                "volume": 118
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0068",
+              "name": "科技创新活动（三）",
+              "credits": 2.0,
+              "semester": 4,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0068",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 114,
+                "volume": 118
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0070",
+              "name": "科技创新活动（四）",
+              "credits": 2.0,
+              "semester": 5,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0070",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 114,
+                "volume": 118
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0069",
+              "name": "科技创新活动（五）",
+              "credits": 2.0,
+              "semester": 6,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0069",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 114,
+                "volume": 118
+              },
+              "hours": [
+                "2w"
+              ]
+            },
+            {
+              "code": "CST0072",
+              "name": "科技创新活动（六）",
+              "credits": 2.0,
+              "semester": 7,
+              "semesterStatus": "published",
+              "nature": "选修",
+              "courseKey": "CST0072",
+              "codeStatus": "official",
+              "sourcePageRefs": {
+                "local": 9,
+                "printed": 114,
+                "volume": 118
+              },
+              "hours": [
+                "2w"
+              ]
+            }
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 114；原分册 PDF 118",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              114
+            ],
+            "volume": [
+              118
+            ]
+          }
+        }
+      ],
+      "electiveGroups": [
+        {
+          "id": "general-electives",
+          "name": "素质教育基础选修",
+          "minCredits": 10.0,
+          "options": [],
+          "optionKeys": [],
+          "sourcePages": "",
+          "sourcePageRefs": {},
+          "constraints": [
+            {
+              "type": "min_credits_in_category",
+              "category": "思政选择性必修",
+              "minCredits": 2.0
+            },
+            {
+              "type": "min_credits_in_category",
+              "category": "美育",
+              "minCredits": 2.0
+            }
+          ],
+          "note": "原表未列具体课程代码。思政选择性必修 2 学分；其中美育至少 2 学分；本模块最低 10 学分。"
+        },
+        {
+          "id": "professional-electives",
+          "name": "专业选修",
+          "minCredits": 12.0,
+          "options": [
+            "CST5181",
+            "CST0004",
+            "CST0046",
+            "CST0047",
+            "CST5491",
+            "CST5013",
+            "CST0073",
+            "CST5211",
+            "CST2281",
+            "CST0003",
+            "CST5641",
+            "CST5032",
+            "CST0005",
+            "CST0031",
+            "CST0361",
+            "CST5121",
+            "CST5151",
+            "CST5171",
+            "CST5191",
+            "CST0211",
+            "CST5231",
+            "CST0261",
+            "CST0171",
+            "CST5051",
+            "CST5241",
+            "CST0271",
+            "CST5291",
+            "CST0030",
+            "CST0281",
+            "CST5262",
+            "CST5621",
+            "CST0021",
+            "CST5381",
+            "CST0231"
+          ],
+          "optionKeys": [
+            "CST5181",
+            "CST0004",
+            "CST0046",
+            "CST0047",
+            "CST5491",
+            "CST5013",
+            "CST0073",
+            "CST5211",
+            "CST2281",
+            "CST0003",
+            "CST5641",
+            "CST5032",
+            "CST0005",
+            "CST0031",
+            "CST0361",
+            "CST5121",
+            "CST5151",
+            "CST5171",
+            "CST5191",
+            "CST0211",
+            "CST5231",
+            "CST0261",
+            "CST0171",
+            "CST5051",
+            "CST5241",
+            "CST0271",
+            "CST5291",
+            "CST0030",
+            "CST0281",
+            "CST5262",
+            "CST5621",
+            "CST0021",
+            "CST5381",
+            "CST0231"
+          ],
+          "sourcePages": "拆分 PDF 7–8；印刷页 112–113；原分册 PDF 116–117",
+          "sourcePageRefs": {
+            "local": [
+              7,
+              8
+            ],
+            "printed": [
+              112,
+              113
+            ],
+            "volume": [
+              116,
+              117
+            ]
+          }
+        },
+        {
+          "id": "personal",
+          "name": "个性化发展",
+          "minCredits": 0.0,
+          "options": [
+            "CST0066",
+            "CST0067",
+            "CST0068",
+            "CST0070",
+            "CST0069",
+            "CST0072"
+          ],
+          "optionKeys": [
+            "CST0066",
+            "CST0067",
+            "CST0068",
+            "CST0070",
+            "CST0069",
+            "CST0072"
+          ],
+          "sourcePages": "拆分 PDF 9；印刷页 114；原分册 PDF 118",
+          "sourcePageRefs": {
+            "local": [
+              9
+            ],
+            "printed": [
+              114
+            ],
+            "volume": [
+              118
+            ]
+          }
+        }
+      ],
+      "practice": [
+        {
+          "name": "工程训练（七）",
+          "credits": 1.0,
+          "semester": 1,
+          "code": "ENG3551",
+          "courseKey": "ENG3551",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        },
+        {
+          "name": "企业认知实习",
+          "credits": 1.0,
+          "semester": 3,
+          "code": "CST0371",
+          "courseKey": "CST0371",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        },
+        {
+          "name": "机器学习课程设计",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "CST0026",
+          "courseKey": "CST0026",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        },
+        {
+          "name": "深度学习课程设计",
+          "credits": 2.0,
+          "semester": 5,
+          "code": "CST0062",
+          "courseKey": "CST0062",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        },
+        {
+          "name": "智能科学综合实践",
+          "credits": 4.0,
+          "semester": 7,
+          "code": "CST0025",
+          "courseKey": "CST0025",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        },
+        {
+          "name": "生产实习",
+          "credits": 2.0,
+          "semester": 7,
+          "code": "CST0023",
+          "courseKey": "CST0023",
+          "moduleId": "practice",
+          "nature": "选修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        },
+        {
+          "name": "毕业设计（论文）",
+          "credits": 10.0,
+          "semester": 8,
+          "code": "CST0024",
+          "courseKey": "CST0024",
+          "moduleId": "practice",
+          "nature": "必修",
+          "sourcePageRefs": {
+            "local": 8,
+            "printed": 113,
+            "volume": 117
+          }
+        }
+      ],
+      "substitutions": [],
+      "recognitionRules": [
+        {
+          "kind": "recognition",
+          "text": "素质教育基础选修课程由“中国与世界”“人文与艺术”“社会与科学”“生命与健康”“思维与方法”五个课程模块组成，其中“人文与艺术”模块所有课程均可认定为“美育”类课程。",
+          "sourcePageRefs": {
+            "local": 5,
+            "printed": 110,
+            "volume": 114
+          }
+        }
+      ],
+      "extracurricular": {
+        "requiredCredits": 10.0,
+        "unparsedRequiredCredits": 0.0,
+        "electiveMinCredits": 4.0,
+        "requiredCourses": [
+          {
+            "name": "军事理论",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 36.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 107,
+              "volume": 111
+            }
+          },
+          {
+            "name": "军事训练",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 2.0,
+            "hours": 112.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 107,
+              "volume": 111
+            }
+          },
+          {
+            "name": "劳动教育",
+            "nature": "必修",
+            "semester": "2-8",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 107,
+              "volume": 111
+            }
+          },
+          {
+            "name": "大学生心理健康",
+            "nature": "必修",
+            "semester": "1-2",
+            "credits": 2.0,
+            "hours": 32.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 107,
+              "volume": 111
+            }
+          },
+          {
+            "name": "国家安全教育",
+            "nature": "必修",
+            "semester": "1",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 107,
+              "volume": 111
+            }
+          },
+          {
+            "name": "人工智能应用",
+            "nature": "必修",
+            "semester": "1-8",
+            "credits": 1.0,
+            "hours": 16.0,
+            "sourcePageRefs": {
+              "local": 2,
+              "printed": 107,
+              "volume": 111
+            }
+          }
+        ],
+        "activities": [],
+        "activityLines": [
+          {
+            "text": "CCF 计 算 机 软 件 能 力 认 证 CSP 成 绩",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "英语及计算机考试         计算机能力认证                                            2-5",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "200～500 分",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "CET6 考试达到学校要求者 托福考试",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "英语及计算机考试           英语考试       达 90 分以上者 雅思考试达 6.5 分以上               2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "者 GRE 考试达 325 分以上者",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "校级省级社会实践活动积极分子者，校",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "社会实践活动        社会实践                                             2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "级省级优秀社会实践队成员",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "竞赛          学科竞赛          校级以上竞赛获 1/2/3 等奖者                  2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "创新实践             讲座        Time 系列讲座参加 4 次以上                  2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "论文              论文     在国际及全国性会议或期刊发表论文                      2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          },
+          {
+            "text": "科研              科研          参与科研项目(含大创项目)                    2",
+            "sourcePageRefs": {
+              "local": 3,
+              "printed": 108,
+              "volume": 112
+            }
+          }
+        ],
+        "sourcePages": "拆分 PDF 2–3",
+        "sourcePageRefs": {
+          "local": [
+            2,
+            3
+          ],
+          "printed": [
+            107,
+            108
+          ],
+          "volume": [
+            111,
+            112
+          ]
+        },
+        "notes": []
+      },
+      "additionalRequirements": [
+        "课外选修不低于 4.0 学分。",
+        "课外必修 10.0 学分，另计，不计入课内总学分。"
+      ],
+      "crossCheck": {
+        "semesterPlan": {
+          "matchedCourses": 95,
+          "filledSemesters": 0,
+          "semesterMismatches": 0,
+          "extraInSemesterPlan": 0
+        }
+      },
+      "review": {
+        "status": "machine_verified",
+        "checkedAt": "2026-12-09",
+        "checks": {
+          "identity": true,
+          "sourceHash": true,
+          "pageRefs": true,
+          "courseKeys": true,
+          "electiveRefs": true,
+          "semesterRanges": true,
+          "creditReconciliation": true
+        },
+        "issues": []
+      },
+      "verifiedAt": "2026-12-09"
+    }
+  ],
+  "policies": []
+}
