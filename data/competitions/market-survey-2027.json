@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "market-survey",
+  "edition_id": "market-survey-2027",
+  "name": "全国大学生市场调查与分析大赛",
+  "edition": "第十七届（2026—2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "either",
+  "description": "本科生先参加知识赛，通过后组队参加实践赛。",
+  "eligibility": "全日制在校本科生，专业不限。",
+  "topics": [
+    "统计",
+    "市场",
+    "调研"
+  ],
+  "aliases": [
+    "市调大赛"
+  ],
+  "organizers": [
+    "中国商业统计学会"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科组"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第十七届全国大学生市场调查与分析大赛华科选拔赛通知",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/12347.htm",
+      "published_on": "2026-09-30"
+    },
+    {
+      "id": "law-2023-rules",
+      "title": "法学院2023届免推生推荐管理办法及奖励加分项目列表",
+      "publisher": "华中科技大学法学院",
+      "url": "https://law.hust.edu.cn/info/1022/4794.htm",
+      "published_on": "2022-09-15"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "本科组报名",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2026-10-31",
+      "registration_url": "http://www.china-cssc.org/",
+      "deadline_note": "校内公告写作 2026 年 10 月 31 日前。",
+      "track_id": "undergraduate",
+      "source_id": "official"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "law-2023-list",
+      "college": "法学院",
+      "cohort": 2023,
+      "status": "listed",
+      "clause": {
+        "sourceId": "law-2023-rules",
+        "section": "奖励加分项目列表 · B 类第 24 项"
+      },
+      "publishedYear": 2022
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "logistics-design",
+  "edition_id": "logistics-design-2025",
+  "name": "全国大学生物流设计大赛",
+  "edition": "第九届（2025 年）",
+  "edition_year": 2025,
+  "level": "national",
+  "team_mode": "team",
+  "description": "从组委会的案例中选择问题并形成设计方案，校赛选拔国赛项目。",
+  "eligibility": "本科组每队 5 名全日制本科生，其中至少 2 名来自物流类专业或方向。",
+  "topics": [
+    "物流",
+    "管理",
+    "工程"
+  ],
+  "aliases": [],
+  "organizers": [
+    "华中科技大学本科生院（校赛）"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科组"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第九届全国大学生物流设计大赛华中科技大学校赛选拔赛通知",
+      "publisher": "华中科技大学管理学院",
+      "url": "https://cm.hust.edu.cn/info/1727/35166.htm"
+    },
+    {
+      "id": "law-2023-rules",
+      "title": "法学院2023届免推生推荐管理办法及奖励加分项目列表",
+      "publisher": "华中科技大学法学院",
+      "url": "https://law.hust.edu.cn/info/1022/4794.htm",
+      "published_on": "2022-09-15"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "华科校内报名",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2025-04-24T00:00:00+08:00",
+      "registration_url": "https://cm.hust.edu.cn/info/1727/35166.htm",
+      "deadline_note": "公告截止为 4 月 23 日 24:00。",
+      "source_id": "official"
+    },
+    {
+      "id": "submission",
+      "stage": "校赛作品提交",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "closes_at": "2025-04-26T00:00:00+08:00",
+      "deadline_note": "公告截止为 4 月 25 日 24:00。",
+      "kind": "submission",
+      "source_id": "official"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "law-2023-list",
+      "college": "法学院",
+      "cohort": 2023,
+      "status": "listed",
+      "clause": {
+        "sourceId": "law-2023-rules",
+        "section": "奖励加分项目列表 · B 类第 6 项"
+      },
+      "publishedYear": 2022
+    }
+  ]
+}

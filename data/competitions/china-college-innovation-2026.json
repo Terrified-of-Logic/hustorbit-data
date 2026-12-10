@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "china-college-innovation",
+  "edition_id": "china-college-innovation-2026",
+  "name": "中国国际大学生创新大赛",
+  "edition": "2026 年",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "team",
+  "description": "校赛从高教主赛道、青年红色筑梦之旅、产业命题等方向选拔项目。",
+  "eligibility": "以团队名义参加。高教主赛道设置本科生组，具体资格按组别公告。",
+  "topics": [
+    "创新",
+    "创业"
+  ],
+  "aliases": [
+    "国创大赛"
+  ],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "中国国际大学生创新大赛（2026）华中科技大学校级初赛通知",
+      "publisher": "华中科技大学启明学院",
+      "url": "https://qiming.hust.edu.cn/info/1415/4116.htm",
+      "published_on": "2026-06-04"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "华科校级初赛提交",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2026-06-11T12:00:00+08:00",
+      "registration_url": "https://qiming.hust.edu.cn/info/1415/4116.htm",
+      "kind": "submission",
+      "source_id": "official"
+    }
+  ]
+}

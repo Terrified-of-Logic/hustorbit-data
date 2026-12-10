@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "hust-lab-safety",
+  "edition_id": "hust-lab-safety-2026",
+  "name": "华中科技大学实验室安全技能大赛",
+  "edition": "首届（2026 年）",
+  "edition_year": 2026,
+  "level": "campus",
+  "team_mode": "team",
+  "description": "涉化类和非涉化类均考查安全理论与隐患排查。",
+  "eligibility": "华科在册本科生、研究生。每队 3 人，每个二级单位最多 3 队。",
+  "topics": [
+    "实验",
+    "安全"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [
+    {
+      "id": "chem",
+      "name": "涉化类"
+    },
+    {
+      "id": "general",
+      "name": "非涉化类"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "关于举办华中科技大学实验室安全技能大赛的通知",
+      "publisher": "华中科技大学实验室与设备管理处",
+      "url": "https://leao.hust.edu.cn/info/1161/3602.htm",
+      "published_on": "2026-04-10"
+    }
+  ],
+  "windows": [],
+  "event_start": "2026-04-28",
+  "event_end": "2026-04-28"
+}

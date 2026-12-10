@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "challenge-cup-venture",
+  "edition_id": "challenge-cup-venture-2026",
+  "name": "“挑战杯”中国大学生创业计划竞赛",
+  "edition": "第十五届（2026 年）",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "team",
+  "description": "华科以“求是杯”做校内选拔，国赛于大连理工大学举行。",
+  "eligibility": "具体参赛资格以当届公告及院系报名通知为准。",
+  "topics": [
+    "创业",
+    "科技",
+    "创新"
+  ],
+  "aliases": [
+    "挑战杯小挑",
+    "求是杯"
+  ],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第十五届“挑战杯”中国大学生创业计划竞赛华科战绩",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1002/59971.htm",
+      "published_on": "2026-11-04"
+    },
+    {
+      "id": "campus-selection",
+      "title": "华中科技大学第十四届“求是杯”大学生创业计划竞赛开赛",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1002/58273.htm",
+      "published_on": "2026-04-15"
+    },
+    {
+      "id": "law-2023-rules",
+      "title": "法学院2023届免推生推荐管理办法及奖励加分项目列表",
+      "publisher": "华中科技大学法学院",
+      "url": "https://law.hust.edu.cn/info/1022/4794.htm",
+      "published_on": "2022-09-15"
+    }
+  ],
+  "windows": [],
+  "event_start": "2026-10-30",
+  "event_end": "2026-11-02",
+  "awards": [
+    {
+      "name": "华科特等奖 3 项",
+      "source_id": "official"
+    },
+    {
+      "name": "华科一等奖 3 项",
+      "source_id": "official"
+    },
+    {
+      "name": "华科二等奖 6 项",
+      "source_id": "official"
+    },
+    {
+      "name": "华科三等奖 3 项",
+      "source_id": "official"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "law-2023-list",
+      "college": "法学院",
+      "cohort": 2023,
+      "status": "listed",
+      "clause": {
+        "sourceId": "law-2023-rules",
+        "section": "奖励加分项目列表 · A 类第 3 项"
+      },
+      "publishedYear": 2022
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "hust-party-history",
+  "edition_id": "hust-party-history-2026",
+  "name": "华中科技大学学生党史知识竞赛",
+  "edition": "第十届（2026 年）",
+  "edition_year": 2026,
+  "level": "campus",
+  "team_mode": "team",
+  "description": "院系组织初赛，从院系初赛中选拔学校复赛队伍。",
+  "eligibility": "院系初赛安排和报名方式以所在院系通知为准。",
+  "topics": [
+    "历史",
+    "校园"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "关于举办第十届学生党史知识竞赛的通知",
+      "publisher": "华中科技大学党委学生工作部",
+      "url": "https://student.hust.edu.cn/info/1118/3737.htm",
+      "published_on": "2026-10-22"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "院系初赛",
+      "scope": "campus",
+      "entry": true,
+      "verification": "unconfirmed",
+      "deadline_note": "院系须在 11 月 6 日前完成初赛。该日是院系初赛进度要求。",
+      "source_id": "official"
+    },
+    {
+      "id": "advancement",
+      "stage": "院系提交复赛名单",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "closes_at": "2026-11-13T17:00:00+08:00",
+      "kind": "submission",
+      "source_id": "official"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "startup-simulation",
+  "edition_id": "startup-simulation-2026",
+  "name": "“学创杯”全国大学生创业综合模拟大赛",
+  "edition": "第十三届（2026 年）",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "team",
+  "description": "华科校赛包括创业综合模拟、数字营销模拟和财务决策模拟。",
+  "eligibility": "华科在籍学生组队，具体要求见对应赛项。",
+  "topics": [
+    "创业",
+    "管理",
+    "数字营销"
+  ],
+  "aliases": [
+    "学创杯"
+  ],
+  "organizers": [],
+  "tracks": [
+    {
+      "id": "startup",
+      "name": "创业综合模拟"
+    },
+    {
+      "id": "marketing",
+      "name": "数字营销模拟"
+    },
+    {
+      "id": "finance",
+      "name": "财务决策模拟"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第十三届“学创杯”华中科技大学选拔赛通知",
+      "publisher": "华中科技大学管理学院",
+      "url": "https://cm.hust.edu.cn/info/1805/37486.htm"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "华科校赛报名",
+      "scope": "campus",
+      "entry": true,
+      "verification": "unconfirmed",
+      "registration_url": "https://www.xcbds.com",
+      "source_id": "official"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "engineering-practice",
+  "edition_id": "engineering-practice-2025",
+  "name": "中国大学生工程实践与创新能力大赛",
+  "edition": "2025 年（华科校赛于 2024 年举办）",
+  "edition_year": 2025,
+  "level": "national",
+  "team_mode": "team",
+  "description": "华科校赛覆盖新能源车、智能应用与虚拟仿真等方向。",
+  "eligibility": "华科多院系团队参加校赛，完整资格以报名通知为准。",
+  "topics": [
+    "工程",
+    "制造",
+    "仿真"
+  ],
+  "aliases": [
+    "工创赛"
+  ],
+  "organizers": [
+    "华中科技大学本科生院（校赛）"
+  ],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "2025年中国大学生工程实践与创新能力大赛校赛举行",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1003/54284.htm",
+      "published_on": "2024-12-17"
+    },
+    {
+      "id": "law-2023-rules",
+      "title": "法学院2023届免推生推荐管理办法及奖励加分项目列表",
+      "publisher": "华中科技大学法学院",
+      "url": "https://law.hust.edu.cn/info/1022/4794.htm",
+      "published_on": "2022-09-15"
+    }
+  ],
+  "windows": [],
+  "event_start": "2024-12-15",
+  "event_end": "2024-12-15",
+  "recognitions": [
+    {
+      "id": "law-2023-list",
+      "college": "法学院",
+      "cohort": 2023,
+      "status": "listed",
+      "clause": {
+        "sourceId": "law-2023-rules",
+        "section": "奖励加分项目列表 · B 类第 3 项"
+      },
+      "publishedYear": 2022
+    }
+  ]
+}

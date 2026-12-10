@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "embedded-chip-design",
+  "edition_id": "embedded-chip-design-2026",
+  "name": "全国大学生嵌入式芯片与系统设计竞赛",
+  "edition": "第九届（2026 年）",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "team",
+  "description": "芯片应用赛道在南京举行全国总决赛，华科有多学院团队参赛。",
+  "eligibility": "当前来源为芯片应用赛道决赛报道，参赛资格以主办方细则为准。",
+  "topics": [
+    "嵌入式",
+    "芯片",
+    "工程"
+  ],
+  "aliases": [],
+  "organizers": [
+    "中国电子教育学会"
+  ],
+  "tracks": [
+    {
+      "id": "application",
+      "name": "芯片应用赛道"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第九届嵌入式芯片与系统设计竞赛应用赛道国赛战绩",
+      "publisher": "华中科技大学电子信息与通信学院",
+      "url": "https://ei.hust.edu.cn/info/1196/8688.htm",
+      "published_on": "2026-08-19"
+    }
+  ],
+  "windows": [],
+  "event_start": "2026-08-10",
+  "event_end": "2026-08-13",
+  "awards": [
+    {
+      "name": "华科全国一等奖 6 项",
+      "source_id": "official",
+      "track_id": "application"
+    },
+    {
+      "name": "华科全国二等奖 5 项",
+      "source_id": "official",
+      "track_id": "application"
+    },
+    {
+      "name": "华科全国三等奖 9 项",
+      "source_id": "official",
+      "track_id": "application"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "fltrp-ucc",
+  "edition_id": "fltrp-ucc-2026",
+  "name": "“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛",
+  "edition": "2026 年",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "unknown",
+  "description": "华科公告覆盖英语组，设综合能力、演讲、笔译、短视频和“四新”专项。",
+  "eligibility": "华科全日制本科生、硕士研究生及来华留学生。",
+  "topics": [
+    "外语",
+    "表达"
+  ],
+  "aliases": [
+    "外研社杯",
+    "国才杯"
+  ],
+  "organizers": [],
+  "tracks": [
+    {
+      "id": "english",
+      "name": "英语组"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "2026年外语能力大赛英语组华中科技大学校赛通知",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1047/8335.htm",
+      "published_on": "2026-09-08"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "英语组华科校赛报名",
+      "scope": "campus",
+      "entry": true,
+      "verification": "unconfirmed",
+      "registration_url": "https://ucc.fltrp.com",
+      "track_id": "english",
+      "source_id": "official"
+    }
+  ]
+}

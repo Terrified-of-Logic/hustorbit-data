@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "neccs",
+  "edition_id": "neccs-2025",
+  "name": "全国大学生英语竞赛",
+  "edition": "2025 年",
+  "edition_year": 2025,
+  "level": "national",
+  "team_mode": "individual",
+  "description": "华科根据在读层次和专业分组，通过初赛选拔参加决赛。",
+  "eligibility": "各类在校大学生，英语专业本科生报 B 类，非英语专业本科生报 C 类（艺体类例外）。",
+  "topics": [
+    "外语",
+    "英语"
+  ],
+  "aliases": [
+    "大英赛",
+    "NECCS"
+  ],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "关于做好2025年全国大学生英语竞赛参赛工作的通知",
+      "publisher": "华中科技大学本科生院",
+      "url": "https://pe.hust.edu.cn/info/1215/3863.htm",
+      "published_on": "2025-01-08"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "华科校内报名",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2025-03-17",
+      "opens_at": "2025-01-08",
+      "registration_url": "https://pe.hust.edu.cn/info/1215/3863.htm",
+      "source_id": "official"
+    }
+  ],
+  "event_start": "2025-04-13",
+  "event_end": "2025-05-11"
+}

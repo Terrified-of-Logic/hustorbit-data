@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "medical-innovation",
+  "edition_id": "medical-innovation-2026",
+  "name": "全国大学生医学创新大赛暨“一带一路”国际竞赛",
+  "edition": "第十二届（2026 年）",
+  "edition_year": 2026,
+  "level": "international",
+  "team_mode": "team",
+  "description": "华科公卫学院团队参加预防医学赛道，取得全国金奖、银奖及最佳学术奖。",
+  "eligibility": "当前收录预防医学赛道公开战绩，参赛资格以主办方细则为准。",
+  "topics": [
+    "医学",
+    "公共卫生",
+    "创新"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [
+    {
+      "id": "preventive",
+      "name": "预防医学赛道"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第十二届全国大学生医学创新大赛总决赛公卫学院战绩",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1003/59424.htm",
+      "published_on": "2026-08-28"
+    }
+  ],
+  "windows": [],
+  "event_end": "2026-08-17",
+  "awards": [
+    {
+      "name": "华科公卫全国金奖 1 项",
+      "source_id": "official",
+      "track_id": "preventive"
+    },
+    {
+      "name": "华科公卫全国银奖 1 项",
+      "source_id": "official",
+      "track_id": "preventive"
+    },
+    {
+      "name": "华科公卫最佳学术奖 1 项",
+      "source_id": "official",
+      "track_id": "preventive"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "college-math-contest",
+  "edition_id": "college-math-contest-2027",
+  "name": "全国大学生数学竞赛",
+  "edition": "第十八届（2026—2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "individual",
+  "description": "初赛由各赛区组织。决赛预计于 2027 年 4 月在大连理工大学举行，具体时间以正式公告为准。",
+  "eligibility": "按数学专业类、非数学专业类或高职高专类报名。华科同学以湖北赛区及校内要求为准。",
+  "aliases": ["大学生数学竞赛"],
+  "organizers": ["中国数学会"],
+  "topics": ["数学"],
+  "tracks": [
+    {"id": "math", "name": "数学专业类"},
+    {"id": "non-math", "name": "非数学专业类"}
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "关于举办第十八届全国大学生数学竞赛的通知",
+      "publisher": "中国数学会、全国大学生数学竞赛工作组",
+      "url": "https://www.cmathc.org.cn/tzgg/545.html",
+      "published_on": "2026-07-09"
+    },
+    {
+      "id": "law-2023-rules",
+      "title": "法学院2023届免推生推荐管理办法及奖励加分项目列表",
+      "publisher": "华中科技大学法学院",
+      "url": "https://law.hust.edu.cn/info/1022/4794.htm",
+      "published_on": "2022-09-15"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "按所在赛区要求报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2026-10-19",
+      "deadline_note": "全国通知写作 10 月 19 日前。各赛区或学校可设置更早的截止时间。",
+      "source_id": "official"
+    },
+    {
+      "id": "preliminary",
+      "stage": "赛区初赛",
+      "scope": "regional",
+      "entry": false,
+      "verification": "verified",
+      "opens_at": "2026-11-14T09:00:00+08:00",
+      "closes_at": "2026-11-14T11:30:00+08:00",
+      "kind": "event",
+      "source_id": "official"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "law-2023-list",
+      "college": "法学院",
+      "cohort": 2023,
+      "status": "listed",
+      "clause": {"sourceId": "law-2023-rules", "section": "奖励加分项目列表 · B 类第 13 项"},
+      "publishedYear": 2022
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "hust-ai-agent",
+  "edition_id": "hust-ai-agent-2026",
+  "name": "“智创未来”华中科技大学创意 AI 智能体校园开发大赛",
+  "edition": "首届（2026 年）",
+  "edition_year": 2026,
+  "level": "campus",
+  "team_mode": "team",
+  "description": "针对命题或自主选择场景，开发智能体并展示作品。",
+  "eligibility": "华科学子组队参加，具体年级及队伍要求见校内通知。",
+  "topics": [
+    "人工智能",
+    "软件"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "2026年“智创未来”首届创意 AI 智能体校园开发大赛通知",
+      "publisher": "华中科技大学机械科学与工程学院",
+      "url": "https://mse.hust.edu.cn/info/1232/18570.htm"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "组队报名",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2026-03-27",
+      "registration_url": "https://mse.hust.edu.cn/info/1232/18570.htm",
+      "source_id": "official"
+    },
+    {
+      "id": "materials",
+      "stage": "提交初赛材料",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "closes_at": "2026-03-27T23:59:00+08:00",
+      "kind": "submission",
+      "source_id": "official"
+    }
+  ],
+  "event_start": "2026-04-08",
+  "event_end": "2026-04-09"
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-10",
+  "competition_id": "hubei-structure-design",
+  "edition_id": "hubei-structure-design-2026",
+  "name": "湖北省大学生结构设计竞赛",
+  "edition": "2026 年（第 21 届华科校内赛）",
+  "edition_year": 2026,
+  "level": "provincial",
+  "team_mode": "team",
+  "description": "华科赛题为三轮小车结构模型设计与制作，兼有静载和动载考核。",
+  "eligibility": "校内赛有多院系学子参赛；每组 3 名选手配 1 名往届获奖学子指导。",
+  "topics": [
+    "土木",
+    "设计",
+    "工程"
+  ],
+  "aliases": [
+    "结构设计竞赛"
+  ],
+  "organizers": [
+    "华中科技大学土木与水利工程学院（校赛）"
+  ],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "official",
+      "title": "华中科技大学第二十一届结构模型设计大赛暨省赛校内选拔赛报道",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1004/58290.htm",
+      "published_on": "2026-04-17"
+    }
+  ],
+  "windows": [
+    {
+      "id": "campus-event",
+      "stage": "华科校内赛落幕",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "closes_at": "2026-04-02",
+      "kind": "event",
+      "source_id": "official"
+    }
+  ]
+}
