@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "ncda",
+  "edition_id": "ncda-2027",
+  "name": "未来设计师·全国高校数字艺术设计大赛",
+  "edition": "第十五届（2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "设计与艺术",
+  "tracks": [
+    {
+      "id": "open-topic",
+      "name": "非命题赛道"
+    }
+  ],
+  "description": "本条覆盖非命题赛道的两个学生作品征集单元。各专项主题另有各自公告。",
+  "eligibility": "普通高校在读本专科生、研究生和在华留学生可参赛。由院系统一组织注册，学生绑定单位 ID 创作并提交作品。",
+  "aliases": [
+    "未来设计师",
+    "NCDA",
+    "全国高校数字艺术设计大赛"
+  ],
+  "organizers": [
+    "未来设计师·NCDA 大赛组委会"
+  ],
+  "topics": [
+    "数字艺术",
+    "视觉传达",
+    "设计"
+  ],
+  "sources": [
+    {
+      "id": "rules",
+      "title": "第十五届 NCDA 竞赛办法",
+      "publisher": "未来设计师·NCDA 大赛组委会",
+      "url": "https://ncda.org.cn/dsjs/dssz/"
+    },
+    {
+      "id": "submission-guide",
+      "title": "第十五届 NCDA 参赛流程与上传节点",
+      "publisher": "未来设计师·NCDA 大赛组委会",
+      "url": "https://www.ncda.org.cn/dsjs/tjgg/"
+    }
+  ],
+  "windows": [
+    {
+      "id": "first-unit-entry",
+      "stage": "非命题第一单元学生投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "open-topic",
+      "kind": "submission",
+      "closes_at": "2027-05-06T00:00:00+08:00",
+      "deadline_note": "参赛流程写为 5 月 5 日 24 点。学生先向所属院系获取参赛 ID。",
+      "registration_url": "https://www.fd.show/",
+      "source_id": "submission-guide"
+    },
+    {
+      "id": "second-unit-entry",
+      "stage": "非命题第二单元学生投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "open-topic",
+      "kind": "submission",
+      "closes_at": "2027-06-21T00:00:00+08:00",
+      "deadline_note": "参赛流程写为 6 月 20 日 24 点。学生先向所属院系获取参赛 ID。",
+      "registration_url": "https://www.fd.show/",
+      "source_id": "submission-guide"
+    }
+  ]
+}

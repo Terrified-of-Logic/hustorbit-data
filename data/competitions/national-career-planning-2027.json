@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "national-career-planning",
+  "edition_id": "national-career-planning-2027",
+  "name": "全国大学生职业规划大赛",
+  "edition": "第四届（2026—2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "individual",
+  "category": "职业发展",
+  "tracks": [
+    {
+      "id": "growth",
+      "name": "成长赛道"
+    },
+    {
+      "id": "employment",
+      "name": "就业赛道"
+    }
+  ],
+  "description": "设成长与就业赛道，按校赛、省赛及全国总决赛选拔。华科已发布校内选拔赛决赛通知，首次报名须关注本校安排。",
+  "eligibility": "成长赛道主要面向非毕业年级本专科学生，就业赛道面向符合条件的高年级本专科学生及研究生。",
+  "aliases": [
+    "职规赛",
+    "大学生职业规划大赛"
+  ],
+  "organizers": [
+    "教育部",
+    "重庆市人民政府"
+  ],
+  "topics": [
+    "职业规划",
+    "生涯发展",
+    "求职"
+  ],
+  "sources": [
+    {
+      "id": "ministry",
+      "title": "教育部关于举办第四届全国大学生职业规划大赛的通知",
+      "publisher": "教育部",
+      "url": "https://www.moe.gov.cn/srcsite/A15/s7063/202610/t20261010_1453481.html",
+      "published_on": "2026-10-08"
+    },
+    {
+      "id": "hust-final",
+      "title": "第四届全国大学生职业规划大赛校内选拔赛决赛通知",
+      "publisher": "华中科技大学就业指导与服务中心",
+      "url": "https://job.hust.edu.cn/notice/2472862.htm",
+      "published_on": "2026-12-03"
+    }
+  ],
+  "windows": [
+    {
+      "id": "platform-registration",
+      "stage": "全国平台报名（校内截止另定）",
+      "scope": "national",
+      "entry": true,
+      "verification": "unconfirmed",
+      "registration_url": "https://zgs.chsi.com.cn/",
+      "deadline_note": "教育部通知给出 2026 年 10 月至 2027 年 1 月的全国报名阶段。华科已进入校赛决赛阶段，本条不据全国月份推定华科仍可报名。",
+      "source_id": "ministry"
+    }
+  ]
+}

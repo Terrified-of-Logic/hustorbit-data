@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "huawei-ict-china",
+  "edition_id": "huawei-ict-china-2027",
+  "name": "华为 ICT 大赛中国赛",
+  "edition": "第十一届（2026—2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "team",
+  "category": "计算机与信息技术",
+  "tracks": [
+    {
+      "id": "practice",
+      "name": "实践赛"
+    },
+    {
+      "id": "innovation",
+      "name": "创新赛"
+    }
+  ],
+  "description": "本条记录中国赛面向学生的实践赛与创新赛，赛道独立安排报名与晋级。",
+  "eligibility": "面向符合赛道分组要求的高等院校学生。实践赛与创新赛以同校队伍参赛，指导教师等要求见中国赛通知。",
+  "aliases": [
+    "华为ICT",
+    "ICT大赛",
+    "Huawei ICT Competition"
+  ],
+  "organizers": [
+    "华为 ICT 大赛中国赛组委会"
+  ],
+  "topics": [
+    "ICT",
+    "云计算",
+    "网络技术",
+    "创新设计"
+  ],
+  "sources": [
+    {
+      "id": "china-circular",
+      "title": "第十一届华为 ICT 大赛中国赛参赛通知",
+      "publisher": "中国矿业大学计算机科学与技术学院",
+      "url": "https://cs.cumt.edu.cn/info/1072/7638.htm",
+      "published_on": "2026-10-16"
+    },
+    {
+      "id": "official-handbook",
+      "title": "华为 ICT 大赛 2026—2027 手册",
+      "publisher": "华为",
+      "url": "https://e-file.huawei.com/marketingcloud/pep/asset/20000001/Material/d669576d54064e609b5b87924aa24be2/M3T1A669N1301556209789747400/%E5%8D%8E%E4%B8%BAICT%E5%A4%A7%E8%B5%9B%E6%89%8B%E5%86%8C2026-2027.pdf"
+    }
+  ],
+  "windows": [
+    {
+      "id": "practice-registration",
+      "stage": "实践赛中国赛报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "practice",
+      "opens_at": "2026-08-31",
+      "closes_at": "2026-10-31",
+      "registration_url": "https://e.huawei.com/cn/talent/ict-academy/#/ict-contest?compId=85132018",
+      "source_id": "china-circular"
+    },
+    {
+      "id": "innovation-registration",
+      "stage": "创新赛中国赛报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "innovation",
+      "opens_at": "2026-08-31",
+      "closes_at": "2026-11-30",
+      "registration_url": "https://e.huawei.com/cn/talent/ict-academy/#/ict-contest?compId=85132018",
+      "source_id": "china-circular"
+    }
+  ]
+}

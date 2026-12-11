@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "hust-oei-ai-skills",
+  "edition_id": "hust-oei-ai-skills-2026",
+  "name": "华中科技大学光电学院 AI 赋能技能大赛",
+  "edition": "2026 年",
+  "edition_year": 2026,
+  "level": "campus",
+  "team_mode": "either",
+  "category": "人工智能",
+  "tracks": [],
+  "description": "光电学院内部赛事，征集教学、科研、管理服务和宣传场景的 AI 应用成果。",
+  "eligibility": "华中科技大学光学与电子信息学院在校学生及在职教职工。接受个人或组队，队伍不超过 5 人。",
+  "aliases": [
+    "光电未来AI赋能技能大赛",
+    "智赋光电"
+  ],
+  "organizers": [
+    "华中科技大学光学与电子信息学院"
+  ],
+  "topics": [
+    "人工智能",
+    "光电",
+    "应用创新"
+  ],
+  "sources": [
+    {
+      "id": "launch",
+      "title": "光电学院 AI 赋能技能大赛正式启动",
+      "publisher": "华中科技大学光学与电子信息学院",
+      "url": "https://oei.hust.edu.cn/info/1093/10313.htm"
+    },
+    {
+      "id": "preliminary",
+      "title": "光电学院 AI 赋能技能大赛预赛通知",
+      "publisher": "华中科技大学光学与电子信息学院",
+      "url": "https://oei.hust.edu.cn/info/1093/10576.htm",
+      "published_on": "2026-11-27"
+    },
+    {
+      "id": "final",
+      "title": "现场决赛方案",
+      "publisher": "华中科技大学光学与电子信息学院",
+      "url": "https://oei.hust.edu.cn/info/1093/10595.htm",
+      "published_on": "2026-12-04"
+    }
+  ],
+  "event_end": "2026-12-10",
+  "windows": [
+    {
+      "id": "internal-registration",
+      "stage": "院内报名并提交作品",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "kind": "internal_registration",
+      "closes_at": "2026-11-23T17:00:00+08:00",
+      "source_id": "preliminary"
+    },
+    {
+      "id": "final",
+      "stage": "现场决赛",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "kind": "event",
+      "opens_at": "2026-12-10T15:00:00+08:00",
+      "closes_at": "2026-12-10T18:00:00+08:00",
+      "source_id": "final"
+    }
+  ]
+}

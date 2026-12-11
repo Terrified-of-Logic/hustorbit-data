@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "national-opto-design",
+  "edition_id": "national-opto-design-2027",
+  "name": "全国大学生光电设计竞赛",
+  "edition": "第十五届（2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "team",
+  "category": "光电工程",
+  "tracks": [
+    {
+      "id": "physical",
+      "name": "实物竞赛主赛道"
+    },
+    {
+      "id": "optical",
+      "name": "光学设计赛道"
+    }
+  ],
+  "description": "设实物竞赛主赛道和光学设计赛道。实物赛经赛区推荐晋级，全国总决赛拟于 2027 年 5 月中下旬在天津举行。",
+  "eligibility": "具有正式学籍的在校学生可按赛道组队。实物赛每队 3 名学生，研究生最多 1 名且不能任队长，每队指导教师不超过 2 名。",
+  "aliases": [
+    "光电竞赛",
+    "大学生光电设计"
+  ],
+  "organizers": [
+    "中国光学学会"
+  ],
+  "topics": [
+    "光学设计",
+    "光电工程",
+    "工程实践"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "全国大学生光电设计竞赛组委会信息发布平台",
+      "publisher": "全国大学生光电设计竞赛委员会",
+      "url": "https://gd.moocollege.com/home"
+    },
+    {
+      "id": "national-schedule",
+      "title": "关于开展第十五届全国大学生光电设计竞赛的通知",
+      "publisher": "四川大学电子信息学院",
+      "url": "https://eie.scu.edu.cn/info/1024/15754.htm",
+      "published_on": "2026-11-19"
+    }
+  ],
+  "windows": [
+    {
+      "id": "campus-selection",
+      "stage": "实物赛校内选拔与组队",
+      "scope": "campus",
+      "entry": true,
+      "verification": "unconfirmed",
+      "track_id": "physical",
+      "kind": "internal_registration",
+      "deadline_note": "各校分别组织。尚未核实华科校内报名起止，不采用其他高校的校内截止日期。",
+      "source_id": "national-schedule"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "opc-innovation",
+  "edition_id": "opc-innovation-2026",
+  "name": "全球超级个体（OPC 3.0）创新创业大赛",
+  "edition": "2026 年第二赛季",
+  "edition_year": 2026,
+  "level": "international",
+  "team_mode": "either",
+  "category": "创新创业",
+  "tracks": [
+    {
+      "id": "open",
+      "name": "自由赛道"
+    },
+    {
+      "id": "bounty",
+      "name": "企业赛道"
+    }
+  ],
+  "description": "华科发布参赛动员的产业应用竞赛，设自由和企业赛道。报名结束后的作品递交只面向已报名项目。",
+  "eligibility": "全球青年均可报名，可个人或 1 至 5 人组成团队，可跨校、跨专业、跨国组队。",
+  "aliases": [
+    "OPC创新创业大赛",
+    "超级个体大赛"
+  ],
+  "organizers": [
+    "银泰商业",
+    "集思未来"
+  ],
+  "topics": [
+    "创新创业",
+    "人工智能",
+    "产品设计"
+  ],
+  "sources": [
+    {
+      "id": "hust-notice",
+      "title": "组织参加全球超级个体创新创业大赛第二赛季的通知",
+      "publisher": "华中科技大学国际教育学院",
+      "url": "https://iso.hust.edu.cn/info/1195/5168.htm"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "报名和组队",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "closes_at": "2026-12-01T00:00:00+08:00",
+      "deadline_note": "校方通知写为 2026 年 11 月 30 日 24:00。",
+      "registration_url": "https://opc.gecacademy.cn/",
+      "source_id": "hust-notice"
+    },
+    {
+      "id": "submission",
+      "stage": "已报名项目提交作品",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "kind": "submission",
+      "closes_at": "2026-12-21T00:00:00+08:00",
+      "deadline_note": "校方通知写为 2026 年 12 月 20 日 24:00。",
+      "source_id": "hust-notice"
+    }
+  ]
+}

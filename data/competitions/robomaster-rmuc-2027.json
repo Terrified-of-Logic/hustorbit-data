@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "robomaster-rmuc",
+  "edition_id": "robomaster-rmuc-2027",
+  "name": "全国大学生机器人大赛 RoboMaster 机甲大师超级对抗赛",
+  "edition": "2027 赛季",
+  "edition_year": 2027,
+  "level": "international",
+  "team_mode": "team",
+  "category": "机器人与工程",
+  "tracks": [],
+  "description": "本记录覆盖超级对抗赛（RMUC），以高校战队为单位开展机器人研发与赛事评比。",
+  "eligibility": "面向高校战队。报名须满足组委会规定的往届 RMUC 审核或 RMUL 晋级条件，原则上每校一支队；学生参与请关注本校战队招募。",
+  "aliases": [
+    "RoboMaster",
+    "RMUC",
+    "机甲大师"
+  ],
+  "organizers": [
+    "RoboMaster 组委会"
+  ],
+  "topics": [
+    "机器人",
+    "机械电子",
+    "自动控制"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "RoboMaster 机甲大师超级对抗赛 2027 赛季赛程与参赛资格",
+      "publisher": "RoboMaster 组委会",
+      "url": "https://www.robomaster.com/zh-CN/robo/rm"
+    },
+    {
+      "id": "registered-teams",
+      "title": "RoboMaster 2027 机甲大师高校系列赛报名名单公示",
+      "publisher": "RoboMaster 组委会",
+      "url": "https://www.robomaster.com/zh-CN/resource/pages/announcement/1954"
+    }
+  ],
+  "windows": [
+    {
+      "id": "team-registration",
+      "stage": "高校战队正式报名",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "opens_at": "2026-10-20T15:00:00+08:00",
+      "closes_at": "2026-10-27T15:00:00+08:00",
+      "registration_url": "https://bbs.robomaster.com/",
+      "source_id": "official"
+    }
+  ]
+}

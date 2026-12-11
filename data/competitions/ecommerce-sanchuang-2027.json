@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "ecommerce-sanchuang",
+  "edition_id": "ecommerce-sanchuang-2027",
+  "name": "全国大学生电子商务“创新、创意及创业”挑战赛",
+  "edition": "第十七届（2026—2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "team",
+  "category": "电子商务与创业",
+  "tracks": [],
+  "description": "设常规赛和实战赛，按校赛、赛区赛和全国总决赛逐级选拔。",
+  "eligibility": "普通高校全日制在校专科生、本科生和研究生，专业不限。每队 3 至 5 名学生，报名须经学校审核。",
+  "aliases": [
+    "三创赛",
+    "电子商务三创赛"
+  ],
+  "organizers": [
+    "全国电子商务产教融合创新联盟",
+    "西安交通大学"
+  ],
+  "topics": [
+    "电子商务",
+    "创新创业",
+    "商业实践"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第十七届三创赛组委会报名通知",
+      "publisher": "第十七届三创赛竞赛组织委员会",
+      "url": "https://jwb.bnuzh.edu.cn/docs/2026-11/f65cf0253f3548fca473003959b6f3dd.pdf"
+    },
+    {
+      "id": "portal",
+      "title": "第十七届三创赛官网",
+      "publisher": "全国大学生电子商务三创赛竞赛组织委员会",
+      "url": "https://www.3chuang.net/"
+    }
+  ],
+  "windows": [
+    {
+      "id": "team-registration",
+      "stage": "参赛团队官网报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "opens_at": "2026-11-01",
+      "closes_at": "2027-01-20",
+      "registration_url": "https://www.3chuang.net/",
+      "registration_note": "官网注册后还须通过校赛负责人审核。华科校内安排以校方公告为准。",
+      "source_id": "official"
+    }
+  ]
+}

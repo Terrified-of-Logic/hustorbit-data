@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "ccf-ccsp",
+  "edition_id": "ccf-ccsp-2026",
+  "name": "中国计算机学会大学生计算机系统与程序设计竞赛",
+  "edition": "2026 年",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "individual",
+  "category": "计算机与信息技术",
+  "tracks": [],
+  "description": "CCF 主办的大学生计算机系统与程序设计竞赛，2026 年赛在成都举行。",
+  "eligibility": "面向全国高校在校学生。组委会按第 37 至 43 次 CSP 认证中的最好成绩选取，要求达到 200 分，并按成绩和报名顺序确定。",
+  "aliases": [
+    "CCF CCSP",
+    "CCSP"
+  ],
+  "organizers": [
+    "中国计算机学会"
+  ],
+  "topics": [
+    "计算机系统",
+    "程序设计",
+    "算法"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "2026 CCF CCSP 报名与竞赛通知",
+      "publisher": "中国计算机学会",
+      "url": "https://ccsp.ccf.org.cn/ccsp/Bulletin/2026-09-09/931089.shtml",
+      "published_on": "2026-09-09"
+    }
+  ],
+  "event_start": "2026-10-21",
+  "event_end": "2026-10-22",
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "CCF 认证管理系统报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "opens_at": "2026-09-09",
+      "closes_at": "2026-10-11",
+      "registration_url": "https://csp.ccf.org.cn/",
+      "source_id": "official"
+    }
+  ]
+}

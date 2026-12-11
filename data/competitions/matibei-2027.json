@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "matibei",
+  "edition_id": "matibei-2027",
+  "name": "“码蹄杯”全国大学生程序设计大赛",
+  "edition": "第九届（2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "individual",
+  "category": "计算机与信息技术",
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科院校赛道"
+    }
+  ],
+  "description": "此条覆盖本科院校赛道。省赛设 2027 年 3 月 7 日、4 月 4 日和 5 月 16 日三场，具体参赛方式以报名页面和学校组织安排为准。",
+  "eligibility": "本科院校赛道向本科院校在校学生开放，选手个人参赛。职业院校赛道及新增 AI 辅助编程赛道安排另见官方通知。",
+  "aliases": [
+    "码蹄杯",
+    "码蹄集大学生程序设计竞赛"
+  ],
+  "organizers": [
+    "全国高等学校计算机教育研究会"
+  ],
+  "topics": [
+    "程序设计",
+    "算法"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "2027 年码蹄杯大赛赛事专题",
+      "publisher": "码蹄杯全国大学生程序设计大赛组织委员会",
+      "url": "https://www.matiji.net/exam/contest/topic2027?id=126"
+    },
+    {
+      "id": "university-notice",
+      "title": "第九届码蹄杯全国大学生程序设计大赛通知",
+      "publisher": "山东第二医科大学教务处",
+      "url": "https://jwch.sdsmu.edu.cn/2026/1207/c2593a182456/page.htm",
+      "published_on": "2026-12-07"
+    },
+    {
+      "id": "registration-notice",
+      "title": "第九届码蹄杯报名缴费通知",
+      "publisher": "码蹄杯大赛组委会",
+      "url": "https://jwch.sdsmu.edu.cn/_upload/article/files/ab/8d/7552470a40df8cf23eeaf69e8b01/68557777-7adb-4a30-9c5e-618c193535f5.pdf"
+    }
+  ],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "本科院校赛道官网报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "undergraduate",
+      "registration_url": "https://www.matiji.net/exam/contest/topic2027?id=126",
+      "deadline_note": "高校公告确认报名已启动，具体截止日期以大赛官网为准。",
+      "source_id": "university-notice"
+    }
+  ]
+}

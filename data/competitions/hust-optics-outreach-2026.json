@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "hust-optics-outreach",
+  "edition_id": "hust-optics-outreach-2026",
+  "name": "华中科技大学“创意光电”科普大赛",
+  "edition": "第八届（2026 年）",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "team",
+  "category": "光电与科普",
+  "tracks": [],
+  "description": "华科主办的光电科普作品征集，面向全国光电信息相关专业学生。",
+  "eligibility": "2026 年 9 月已注册学籍的光电信息领域本科生和研究生。可跨校组队，每队不超过 5 名学生、2 名指导老师。",
+  "aliases": [
+    "创意光电",
+    "光电科普大赛"
+  ],
+  "organizers": [
+    "武汉光电国家研究中心",
+    "华中科技大学光学与电子信息学院",
+    "华中科技大学未来技术学院"
+  ],
+  "topics": [
+    "光电",
+    "科学传播",
+    "科普创作"
+  ],
+  "sources": [
+    {
+      "id": "hust-notice",
+      "title": "第八届“创意光电”科普大赛作品征集令",
+      "publisher": "华中科技大学党委学生工作部",
+      "url": "https://student.hust.edu.cn/info/1119/3751.htm",
+      "published_on": "2026-11-06"
+    }
+  ],
+  "windows": [
+    {
+      "id": "submission",
+      "stage": "报名及作品征集",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "kind": "submission",
+      "opens_at": "2026-10-25",
+      "closes_at": "2026-11-20",
+      "registration_note": "按华科公告所列附件要求，向指定邮箱提交作品与报名材料。",
+      "source_id": "hust-notice"
+    }
+  ]
+}

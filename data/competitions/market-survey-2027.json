@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "market-survey",
   "edition_id": "market-survey-2027",
   "name": "全国大学生市场调查与分析大赛",
@@ -9,7 +9,7 @@
   "edition_year": 2027,
   "level": "national",
   "team_mode": "either",
-  "description": "本科生先参加知识赛，通过后组队参加实践赛。",
+  "description": "本科生先参加知识赛，通过后可由 3 至 5 名学生组队参加实践赛。新公布的实践赛与企业命题材料节点只适用于进阶参赛队伍。",
   "eligibility": "全日制在校本科生，专业不限。",
   "topics": [
     "统计",
@@ -42,6 +42,13 @@
       "publisher": "华中科技大学法学院",
       "url": "https://law.hust.edu.cn/info/1022/4794.htm",
       "published_on": "2022-09-15"
+    },
+    {
+      "id": "hust-practice",
+      "title": "第十七届全国大学生市场调查与分析大赛华中科技大学实践赛通知",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13573.htm",
+      "published_on": "2026-11-24"
     }
   ],
   "windows": [
@@ -56,6 +63,30 @@
       "deadline_note": "校内公告写作 2026 年 10 月 31 日前。",
       "track_id": "undergraduate",
       "source_id": "official"
+    },
+    {
+      "id": "hust-practice-submission",
+      "stage": "华科本科组实践赛材料提交",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "closes_at": "2027-03-05T12:00:00+08:00",
+      "registration_note": "通过知识赛网考的参赛选手才可组队。材料按华科经济学院通知提交。",
+      "track_id": "undergraduate",
+      "source_id": "hust-practice",
+      "kind": "submission"
+    },
+    {
+      "id": "national-enterprise-submission",
+      "stage": "全国企业命题赛本科组材料提交",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "closes_at": "2027-03-29T12:00:00+08:00",
+      "registration_note": "通过学校推荐的企业命题队伍向组委会竞赛系统提交。",
+      "track_id": "undergraduate",
+      "source_id": "hust-practice",
+      "kind": "submission"
     }
   ],
   "recognitions": [

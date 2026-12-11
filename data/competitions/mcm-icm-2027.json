@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "mcm-icm",
+  "edition_id": "mcm-icm-2027",
+  "name": "美国大学生数学建模竞赛（MCM/ICM）",
+  "edition": "2027 年",
+  "edition_year": 2027,
+  "level": "international",
+  "team_mode": "team",
+  "category": "数学与建模",
+  "tracks": [
+    {
+      "id": "mcm",
+      "name": "数学建模"
+    },
+    {
+      "id": "icm",
+      "name": "交叉学科建模"
+    }
+  ],
+  "description": "团队在限定时间内选择数学建模或交叉学科建模题目，完成英文建模报告。比赛起止日期按北京时间记录。",
+  "eligibility": "本条面向本科生，每队最多 3 名同校学生，由本校教师、工作人员或符合条件的学生担任顾问并注册。",
+  "aliases": [
+    "美赛",
+    "美国大学生数模",
+    "MCM",
+    "ICM"
+  ],
+  "organizers": [
+    "COMAP"
+  ],
+  "topics": [
+    "数学建模",
+    "交叉学科建模",
+    "英文写作"
+  ],
+  "sources": [
+    {
+      "id": "rules",
+      "title": "2027 MCM/ICM 参赛规则与报名说明",
+      "publisher": "COMAP",
+      "url": "https://www.contest.comap.org/undergraduate/contests/mcm/instructions.html"
+    },
+    {
+      "id": "registration-announcement",
+      "title": "2027 MCM/ICM 开放报名公告",
+      "publisher": "COMAP",
+      "url": "https://www.comap.org/blog/news-announcements/item/2027-mcm-icm-registration-now-open",
+      "published_on": "2026-10-01"
+    }
+  ],
+  "event_start": "2027-01-29",
+  "event_end": "2027-02-02",
+  "windows": [
+    {
+      "id": "online-registration",
+      "stage": "由顾问在线注册队伍",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "opens_at": "2026-10-01",
+      "closes_at": "2027-01-29T04:00:00+08:00",
+      "deadline_note": "10 月 1 日是 COMAP 发布报名已开放公告的日期。截止时间来自竞赛规则，原文为美国东部标准时间 1 月 28 日 15:00。",
+      "registration_url": "https://contest.comap.org/undergraduate/contests/mcm/",
+      "source_id": "registration-announcement"
+    },
+    {
+      "id": "solution-submission",
+      "stage": "提交论文",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "kind": "submission",
+      "closes_at": "2027-02-02T10:00:00+08:00",
+      "deadline_note": "原公告为美国东部标准时间 2 月 1 日 21:00。",
+      "source_id": "rules"
+    }
+  ]
+}

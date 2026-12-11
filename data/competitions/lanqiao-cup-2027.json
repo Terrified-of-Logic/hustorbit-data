@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "lanqiao-cup",
+  "edition_id": "lanqiao-cup-2027",
+  "name": "蓝桥杯全国大学生软件和信息技术大赛",
+  "edition": "第十八届（2026—2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "either",
+  "category": "计算机与信息技术",
+  "tracks": [
+    {
+      "id": "technical",
+      "name": "软件、电子、人工智能与鸿蒙应用开发"
+    },
+    {
+      "id": "design",
+      "name": "视觉艺术设计与数字科技创新"
+    },
+    {
+      "id": "visual-ip",
+      "name": "赛事主视觉与 IP 文创设计"
+    },
+    {
+      "id": "ai-application",
+      "name": "“人工智能+”多学科创新应用"
+    }
+  ],
+  "description": "覆盖组委会报名说明已公布时间的技术、设计和专项赛项，各赛项的报名窗口分别记录。",
+  "eligibility": "在校大学生按赛项及组别要求报名。部分赛项个人参赛，部分赛项允许组队。",
+  "aliases": [
+    "蓝桥杯",
+    "Lanqiao Cup"
+  ],
+  "organizers": [
+    "蓝桥杯大赛组委会"
+  ],
+  "topics": [
+    "程序设计",
+    "电子设计",
+    "人工智能",
+    "数字设计"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "第十八届蓝桥杯报名费及报名时间说明",
+      "publisher": "蓝桥杯大赛组委会",
+      "url": "https://x-static.lanqiao.cn/upload/202611/courseimg/1e554b54-a50b-449c-a984-809dcad24f80.pdf"
+    },
+    {
+      "id": "university-notice",
+      "title": "第十八届蓝桥杯参赛通知",
+      "publisher": "上海海事大学教务处",
+      "url": "https://jwc.shmtu.edu.cn/2026/1127/c8546a334252/page.htm",
+      "published_on": "2026-11-27"
+    }
+  ],
+  "windows": [
+    {
+      "id": "technical-registration",
+      "stage": "技术赛项省赛或全国选拔赛报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "technical",
+      "opens_at": "2026-10-08T10:00:00+08:00",
+      "closes_at": "2026-12-18T14:00:00+08:00",
+      "registration_url": "https://dasai.lanqiao.cn/",
+      "source_id": "official"
+    },
+    {
+      "id": "design-registration",
+      "stage": "设计赛项报名与投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "design",
+      "opens_at": "2026-10-08T10:00:00+08:00",
+      "closes_at": "2027-04-26T14:00:00+08:00",
+      "registration_url": "https://dasai.lanqiao.cn/",
+      "source_id": "official"
+    },
+    {
+      "id": "visual-ip-registration",
+      "stage": "大赛主视觉与 IP 文创设计报名与投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "visual-ip",
+      "opens_at": "2026-09-08T14:00:00+08:00",
+      "closes_at": "2026-11-30T14:00:00+08:00",
+      "registration_url": "https://dasai.lanqiao.cn/",
+      "source_id": "official"
+    },
+    {
+      "id": "ai-application-registration",
+      "stage": "“人工智能+”应用赛项报名与投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "ai-application",
+      "opens_at": "2026-11-20T10:00:00+08:00",
+      "closes_at": "2027-04-26T14:00:00+08:00",
+      "registration_url": "https://dasai.lanqiao.cn/",
+      "source_id": "official"
+    }
+  ]
+}

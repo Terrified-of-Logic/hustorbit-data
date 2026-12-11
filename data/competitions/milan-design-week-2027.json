@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "milan-design-week",
+  "edition_id": "milan-design-week-2027",
+  "name": "米兰设计周—中国高校设计学科师生优秀作品展",
+  "edition": "第十一届（2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "设计与艺术",
+  "tracks": [
+    {
+      "id": "open-topic",
+      "name": "非命题赛场"
+    }
+  ],
+  "description": "本条记录非命题赛场，高校设计相关师生可参加。各命题专题及举办单位可能另行公布截稿日期。",
+  "eligibility": "面向高校设计相关专业师生。参赛者在官网提交作品，具体院校参赛安排以学校通知为准。",
+  "aliases": [
+    "米兰设计周高校设计作品展",
+    "MDW"
+  ],
+  "organizers": [
+    "米兰设计周—中国高校设计学科师生优秀作品展组委会"
+  ],
+  "topics": [
+    "视觉设计",
+    "工业设计",
+    "艺术与设计"
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "title": "2027 第十一届米兰设计周高校设计作品展官网",
+      "publisher": "米兰设计周高校设计作品展组委会",
+      "url": "https://www.milan-aap.org.cn/"
+    },
+    {
+      "id": "university-notice",
+      "title": "西安交大第十一届米兰设计周参赛通知",
+      "publisher": "西安交通大学米兰理工联合学院",
+      "url": "https://jsdi.xjtu.edu.cn/info/1007/2767.htm",
+      "published_on": "2026-10-13"
+    }
+  ],
+  "windows": [
+    {
+      "id": "submission",
+      "stage": "非命题赛场报名与作品提交",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "track_id": "open-topic",
+      "kind": "submission",
+      "deadline_note": "整体线上报名阶段为 2026 年 10 月至 2027 年 4 月。非命题场华科截稿时间尚待核实。",
+      "registration_url": "https://www.milan-aap.org.cn/",
+      "source_id": "university-notice"
+    }
+  ]
+}
