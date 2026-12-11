@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-12",
   "official_major_catalog": "https://www.hust.edu.cn/xkjs/bkzy.htm",
   "official_school_catalog": "https://www.hust.edu.cn/yxsz.htm",
   "colleges": [
@@ -281,22 +281,30 @@
     {
       "name": "基础医学院",
       "source_index": "基础医学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "基础医学院/院级资料/推免推荐/基础医学院_2027届推免实施细则及奖励加分项目细则.pdf"
+      ],
       "receiving_policy_files": [
         "基础医学院/院级资料/推免接收/基础医学院（510）2027年接收推荐免试研究生工作细则.pdf"
       ],
       "reward_bonus": {
-        "status": "no_verified_2026_public_rules",
-        "title": null,
-        "source_url": null,
-        "local_paths": [],
-        "note": "本轮未核实2026年发布的公开加分细则。"
+        "status": "official_attachment",
+        "title": "关于《基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法》的公示",
+        "source_url": "https://jcyxy.tjmu.edu.cn/info/1573/9987.htm",
+        "local_paths": [
+          "基础医学院/院级资料/推免推荐/基础医学院_2027届推免实施细则及奖励加分项目细则.pdf"
+        ],
+        "date": "2026-09-14",
+        "graduation_year": 2027,
+        "note": "附件为盖章扫描件（无文本层），含实施细则及《基础医学院推荐免试攻读研究生奖励加分项目细则》。综合成绩=加权平均成绩×90%+奖励加分（不超过10分）。落款2026年9月12日。表后分值说明页需人工逐项核对。"
       }
     },
     {
       "name": "外国语学院",
       "source_index": "外国语学院/sources.json",
       "recommendation_files": [
+        "外国语学院/院级资料/推免推荐/外国语学院_2027届推免实施办法.docx",
+        "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx",
         "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免实施办法.docx",
         "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免奖励加分项目表.xlsx"
       ],
@@ -304,11 +312,16 @@
         "外国语学院/院级资料/推免接收/外国语学院（411）2027年接收推荐免试研究生工作细则.pdf"
       ],
       "reward_bonus": {
-        "status": "no_verified_2026_public_rules",
-        "title": null,
-        "source_url": null,
-        "local_paths": [],
-        "note": "本轮未核实2026年发布的公开加分细则。"
+        "status": "official_attachment",
+        "title": "外国语学院2027届本科生推荐免试攻读研究生工作实施办法",
+        "source_url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+        "local_paths": [
+          "外国语学院/院级资料/推免推荐/外国语学院_2027届推免实施办法.docx",
+          "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx"
+        ],
+        "date": "2026-09-13",
+        "graduation_year": 2027,
+        "note": "综合成绩=加权平均成绩+奖励加分，奖励加分最高10分，综合成绩最高99.9分。项目分值见附件3汇总表。办法经2026年8月31日分委员会审议通过。"
       },
       "reward_bonus_history": [
         {
@@ -357,16 +370,22 @@
     {
       "name": "护理学院",
       "source_index": "护理学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "护理学院/院级资料/推免推荐/护理学院_2027届推免工作实施细则.pdf"
+      ],
       "receiving_policy_files": [
         "护理学院/院级资料/推免接收/护理学院（517）2027年接收推荐免试研究生工作细则.pdf"
       ],
       "reward_bonus": {
-        "status": "no_verified_2026_public_rules",
-        "title": null,
-        "source_url": null,
-        "local_paths": [],
-        "note": "本轮未核实2026年发布的公开加分细则。"
+        "status": "referenced_details_missing",
+        "title": "护理学院-2027年推免工作实施细则",
+        "source_url": "https://huli.tjmu.edu.cn/info/1076/2319.htm",
+        "local_paths": [
+          "护理学院/院级资料/推免推荐/护理学院_2027届推免工作实施细则.pdf"
+        ],
+        "date": "2026-09-14",
+        "graduation_year": 2027,
+        "note": "实施细则第四节：综合成绩=加权平均成绩×90%+奖励分，奖励分不超过10分。计分依据为校本〔2021〕30号和《护理学院推荐免试攻读研究生奖励加分项目汇总表》，该汇总表暂未在公开渠道核实。"
       }
     },
     {
@@ -726,16 +745,22 @@
     {
       "name": "管理学院",
       "source_index": "管理学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "管理学院/院级资料/推免推荐/管理学院_2027届推免加分奖励细则.xlsx"
+      ],
       "receiving_policy_files": [
         "管理学院/院级资料/推免接收/管理学院（300）2027年接收推荐免试研究生工作细则.pdf"
       ],
       "reward_bonus": {
-        "status": "no_verified_2026_public_rules",
-        "title": null,
-        "source_url": null,
-        "local_paths": [],
-        "note": "本轮未核实2026年发布的公开加分细则。"
+        "status": "official_attachment",
+        "title": "管理学院2027届本科毕业生推荐免试攻读研究生工作的实施办法",
+        "source_url": "https://cm.hust.edu.cn/info/2231/38430.htm",
+        "local_paths": [
+          "管理学院/院级资料/推免推荐/管理学院_2027届推免加分奖励细则.xlsx"
+        ],
+        "date": "2026-09-14",
+        "graduation_year": 2027,
+        "note": "正文第四节：推免综合成绩=加权原始成绩×0.9+加分成绩×0.1，加分项上限10分，同类项目取最高。附件6为学院加分细则，附件2为校本〔2021〕30号校级细则。正文落款为2026年9月13日。"
       }
     },
     {
@@ -826,29 +851,41 @@
     {
       "name": "艺术学院",
       "source_index": "艺术学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "艺术学院/院级资料/推免推荐/艺术学院_2027届推免奖励加分_官网来源.md"
+      ],
       "receiving_policy_files": [],
       "reward_bonus": {
-        "status": "no_verified_2026_public_rules",
-        "title": null,
-        "source_url": null,
-        "local_paths": [],
-        "note": "本轮未核实2026年发布的公开加分细则。"
+        "status": "referenced_details_missing",
+        "title": "关于公示2027年艺术学院申请推荐免试攻读研究生人员奖励分成绩、综合成绩及排名的通知",
+        "source_url": "https://art.hust.edu.cn/info/1047/3873.htm",
+        "local_paths": [
+          "艺术学院/院级资料/推免推荐/艺术学院_2027届推免奖励加分_官网来源.md"
+        ],
+        "date": "2026-09-11",
+        "graduation_year": 2027,
+        "note": "公示引用《华中科技大学艺术学院2027年音乐表演专业推荐优秀应届本科毕业生免试攻读研究生工作实施办法》，该办法及奖励分项目暂未在官网公开渠道核实。公示含学生个人成绩，未归档。"
       }
     },
     {
       "name": "药学院",
       "source_index": "药学院/sources.json",
-      "recommendation_files": [],
+      "recommendation_files": [
+        "药学院/院级资料/推免推荐/药学院_2027届推免奖励加分_官网来源.md"
+      ],
       "receiving_policy_files": [
         "药学院/院级资料/推免接收/药学院（514）2027年接收推荐免试研究生工作细则.pdf"
       ],
       "reward_bonus": {
-        "status": "no_verified_2026_public_rules",
-        "title": null,
-        "source_url": null,
-        "local_paths": [],
-        "note": "本轮未核实2026年发布的公开加分细则。"
+        "status": "referenced_details_missing",
+        "title": "药学院2027届本科毕业生推免生名单公示",
+        "source_url": "https://pharm.tjmu.edu.cn/info/1132/5475.htm",
+        "local_paths": [
+          "药学院/院级资料/推免推荐/药学院_2027届推免奖励加分_官网来源.md"
+        ],
+        "date": "2026-09-15",
+        "graduation_year": 2027,
+        "note": "公示引用《药学2027届本科毕业生推荐免试攻读研究生工作细则》，该细则及奖励加分项目暂未在官网公开渠道核实。"
       }
     },
     {
@@ -6716,6 +6753,123 @@
       "sha256": "6eb790a2aed476bc47bd7f844a65474aa0bdaf8cbfec3eb84533f5ee512226dd",
       "document_type": "reward_bonus_notice_source",
       "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "外国语学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-13",
+      "original_filename": "《外国语学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施办法》20260913.docx",
+      "source_url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "local_path": "外国语学院/院级资料/推免推荐/外国语学院_2027届推免实施办法.docx",
+      "bytes": 24804,
+      "sha256": "bd88c4d0edf5448ba5f6237454019a66135cf6ea92c19217c6b975b59a2afaf3",
+      "document_type": "recommendation_work_plan",
+      "provenance": "official_attachment",
+      "attachment_url": "https://sfl.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1922438694&wbfileid=15646264"
+    },
+    {
+      "school": "外国语学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-13",
+      "original_filename": "附件3：2027届外国语学院推荐免试攻读硕士学位研究生奖励加分项目汇总表20260831.xlsx",
+      "source_url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "local_path": "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx",
+      "bytes": 21676,
+      "sha256": "a3501bc04c6ecffdc6ba86400536fd58f0973c2714bd8411107d23fe44ea57dd",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://sfl.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1922438694&wbfileid=15646267"
+    },
+    {
+      "school": "管理学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-14",
+      "original_filename": "附件6：2026年管理学院推免加分奖励细则.xlsx",
+      "source_url": "https://cm.hust.edu.cn/info/2231/38430.htm",
+      "local_path": "管理学院/院级资料/推免推荐/管理学院_2027届推免加分奖励细则.xlsx",
+      "bytes": 15914,
+      "sha256": "8c630cb0eb69bfacf97a1ba2f1ecf7cf76167d4cefb441c514e511a1b49ef5a7",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://cm.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1301883134&wbfileid=15646388"
+    },
+    {
+      "school": "基础医学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-14",
+      "original_filename": "1.附件-基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则（盖章版）.pdf",
+      "source_url": "https://jcyxy.tjmu.edu.cn/info/1573/9987.htm",
+      "local_path": "基础医学院/院级资料/推免推荐/基础医学院_2027届推免实施细则及奖励加分项目细则.pdf",
+      "bytes": 2965650,
+      "sha256": "d8fc22914dc15ad6581b4292cb83c41f55c164976a3476f2dedc132620fe3350",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://jcyxy.tjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1358478195&wbfileid=15646316"
+    },
+    {
+      "school": "护理学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-14",
+      "original_filename": "护理学院-2027年推免工作实施细则20260914.pdf",
+      "source_url": "https://huli.tjmu.edu.cn/info/1076/2319.htm",
+      "local_path": "护理学院/院级资料/推免推荐/护理学院_2027届推免工作实施细则.pdf",
+      "bytes": 141195,
+      "sha256": "868e6bfae0457f7f34ef3dbf11c3508a14d7e0e0c32194df75b3a4c425b0a3dc",
+      "document_type": "recommendation_work_plan",
+      "provenance": "official_attachment",
+      "attachment_url": "https://huli.tjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1818392112&wbfileid=15646424"
+    },
+    {
+      "school": "药学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-15",
+      "original_filename": null,
+      "source_url": "https://pharm.tjmu.edu.cn/info/1132/5475.htm",
+      "local_path": "药学院/院级资料/推免推荐/药学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 366,
+      "sha256": "a1766f67bd9f7e84e2960047e09228a8b30da2295396c5b30aa255809db730f1",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
+    },
+    {
+      "school": "艺术学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-11",
+      "original_filename": null,
+      "source_url": "https://art.hust.edu.cn/info/1047/3873.htm",
+      "local_path": "艺术学院/院级资料/推免推荐/艺术学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 529,
+      "sha256": "268fa07554dec332ff51b074a53d3316d4d92276b4157d880649e38998c74c2c",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "sources": [
@@ -7595,6 +7749,87 @@
       "attachments": [],
       "status": "official_webpage",
       "reward_bonus_status": "official_web_rules"
+    },
+    {
+      "school": "外国语学院",
+      "kind": "recommend",
+      "title": "外国语学院2027届本科生推荐免试攻读研究生工作实施办法",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "attachments": [
+        "《外国语学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施办法》20260913.docx",
+        "附件3：2027届外国语学院推荐免试攻读硕士学位研究生奖励加分项目汇总表20260831.xlsx"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-13"
+    },
+    {
+      "school": "管理学院",
+      "kind": "recommend",
+      "title": "管理学院2027届本科毕业生推荐免试攻读研究生工作的实施办法",
+      "url": "https://cm.hust.edu.cn/info/2231/38430.htm",
+      "attachments": [
+        "附件6：2026年管理学院推免加分奖励细则.xlsx"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
+    },
+    {
+      "school": "基础医学院",
+      "kind": "recommend",
+      "title": "关于《基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法》的公示",
+      "url": "https://jcyxy.tjmu.edu.cn/info/1573/9987.htm",
+      "attachments": [
+        "1.附件-基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则（盖章版）.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
+    },
+    {
+      "school": "护理学院",
+      "kind": "recommend",
+      "title": "护理学院-2027年推免工作实施细则",
+      "url": "https://huli.tjmu.edu.cn/info/1076/2319.htm",
+      "attachments": [
+        "护理学院-2027年推免工作实施细则20260914.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "referenced_details_missing",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
+    },
+    {
+      "school": "药学院",
+      "kind": "recommend",
+      "title": "药学院2027届本科毕业生推免生名单公示",
+      "url": "https://pharm.tjmu.edu.cn/info/1132/5475.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026,
+      "reward_bonus_status": "referenced_details_missing",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-15"
+    },
+    {
+      "school": "艺术学院",
+      "kind": "recommend",
+      "title": "关于公示2027年艺术学院申请推荐免试攻读研究生人员奖励分成绩、综合成绩及排名的通知",
+      "url": "https://art.hust.edu.cn/info/1047/3873.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026,
+      "reward_bonus_status": "referenced_details_missing",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-11"
     }
   ],
   "scope": {
@@ -7608,13 +7843,13 @@
     "major_rows_with_2026_pdf": 110,
     "program_pdfs_extracted": 166,
     "graduate_receiving_policy_pdfs": 45,
-    "local_undergraduate_recommendation_files": 10,
+    "local_undergraduate_recommendation_files": 15,
     "reward_bonus_coverage": {
-      "no_verified_2026_public_rules": 40,
+      "no_verified_2026_public_rules": 34,
       "notice_only": 2,
       "official_web_rules": 3,
-      "official_attachment": 5,
-      "referenced_details_missing": 1
+      "official_attachment": 8,
+      "referenced_details_missing": 4
     },
     "historical_reward_bonus_2025": {
       "official_attachment": 3,

@@ -21,6 +21,20 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "kind": "recommend",
+      "title": "管理学院2027届本科毕业生推荐免试攻读研究生工作的实施办法",
+      "url": "https://cm.hust.edu.cn/info/2231/38430.htm",
+      "attachments": [
+        "附件6：2026年管理学院推免加分奖励细则.xlsx"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
     }
   ],
   "files": [
@@ -170,6 +184,23 @@
       "sha256": "d9c358e62b5980b8ce75255d55ff68b602c1a75e9d7405ecd59af6bcc2892aa5",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "管理学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-14",
+      "original_filename": "附件6：2026年管理学院推免加分奖励细则.xlsx",
+      "source_url": "https://cm.hust.edu.cn/info/2231/38430.htm",
+      "local_path": "管理学院/院级资料/推免推荐/管理学院_2027届推免加分奖励细则.xlsx",
+      "bytes": 15914,
+      "sha256": "8c630cb0eb69bfacf97a1ba2f1ecf7cf76167d4cefb441c514e511a1b49ef5a7",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://cm.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1301883134&wbfileid=15646388"
     }
   ],
   "plan_major_records": [
@@ -288,8 +319,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "管理学院/院级资料/推免推荐/管理学院_2027届推免加分奖励细则.xlsx"
+  ],
   "receiving_policy_files": [
     "管理学院/院级资料/推免接收/管理学院（300）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "管理学院2027届本科毕业生推荐免试攻读研究生工作的实施办法",
+    "source_url": "https://cm.hust.edu.cn/info/2231/38430.htm",
+    "local_paths": [
+      "管理学院/院级资料/推免推荐/管理学院_2027届推免加分奖励细则.xlsx"
+    ],
+    "date": "2026-09-14",
+    "graduation_year": 2027,
+    "note": "正文第四节：推免综合成绩=加权原始成绩×0.9+加分成绩×0.1，加分项上限10分，同类项目取最高。附件6为学院加分细则，附件2为校本〔2021〕30号校级细则。正文落款为2026年9月13日。"
+  }
 }

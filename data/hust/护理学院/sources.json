@@ -12,6 +12,20 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "护理学院",
+      "kind": "recommend",
+      "title": "护理学院-2027年推免工作实施细则",
+      "url": "https://huli.tjmu.edu.cn/info/1076/2319.htm",
+      "attachments": [
+        "护理学院-2027年推免工作实施细则20260914.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "referenced_details_missing",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
     }
   ],
   "files": [
@@ -66,6 +80,23 @@
       "sha256": "65adcc32d4350c8b6d2107f40a65a9ba29643d9db0ebe3eacee15f45e2851f98",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "护理学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-14",
+      "original_filename": "护理学院-2027年推免工作实施细则20260914.pdf",
+      "source_url": "https://huli.tjmu.edu.cn/info/1076/2319.htm",
+      "local_path": "护理学院/院级资料/推免推荐/护理学院_2027届推免工作实施细则.pdf",
+      "bytes": 141195,
+      "sha256": "868e6bfae0457f7f34ef3dbf11c3508a14d7e0e0c32194df75b3a4c425b0a3dc",
+      "document_type": "recommendation_work_plan",
+      "provenance": "official_attachment",
+      "attachment_url": "https://huli.tjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1818392112&wbfileid=15646424"
     }
   ],
   "plan_major_records": [
@@ -83,8 +114,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "护理学院/院级资料/推免推荐/护理学院_2027届推免工作实施细则.pdf"
+  ],
   "receiving_policy_files": [
     "护理学院/院级资料/推免接收/护理学院（517）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "referenced_details_missing",
+    "title": "护理学院-2027年推免工作实施细则",
+    "source_url": "https://huli.tjmu.edu.cn/info/1076/2319.htm",
+    "local_paths": [
+      "护理学院/院级资料/推免推荐/护理学院_2027届推免工作实施细则.pdf"
+    ],
+    "date": "2026-09-14",
+    "graduation_year": 2027,
+    "note": "实施细则第四节：综合成绩=加权平均成绩×90%+奖励分，奖励分不超过10分。计分依据为校本〔2021〕30号和《护理学院推荐免试攻读研究生奖励加分项目汇总表》，该汇总表暂未在公开渠道核实。"
+  }
 }
