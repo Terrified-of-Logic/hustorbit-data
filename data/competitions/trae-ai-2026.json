@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-08",
+  "verified_on": "2026-12-12",
   "competition_id": "trae-ai-student-creativity",
   "edition_id": "trae-ai-2026",
   "name": "TRAE AI 全国大学生创造力大赛",
@@ -9,9 +9,12 @@
   "level": "national",
   "aliases": [
     "TRAEAI",
-    "TRAE 创造力大赛"
+    "TRAE 创造力大赛",
+    "TRAE AI 大赛"
   ],
-  "organizers": [],
+  "organizers": [
+    "TRAE"
+  ],
   "topics": [
     "人工智能",
     "软件开发",
@@ -59,5 +62,12 @@
       "registration_url": "https://bytedance.larkoffice.com/share/base/form/shrcny9COmzIeSeH5z2arZpVX5V",
       "source_id": "hust-posting"
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "人工智能"
 }

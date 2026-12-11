@@ -5,19 +5,30 @@
   "competition_id": "cima-business",
   "edition_id": "cima-business-catalog",
   "name": "CIMA 商业精英国际挑战赛",
-  "edition": "届次待核实",
+  "edition": "2026 年",
   "level": "international",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "经管与商科",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "面向高校本科生的国际商业案例分析挑战赛。参赛团队按当地赛区的要求分析案例并参与评审。",
+  "eligibility": "在校本科生可参加，报名、组队和晋级按中国大陆赛区当届规则。",
   "topics": [
     "经管与商科"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "CGMA 商业精英国际挑战赛",
+    "GBC"
+  ],
+  "organizers": [
+    "CIMA 英国皇家特许管理会计师公会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "official-2026",
+      "title": "2026 CGMA 商业精英国际挑战赛",
+      "publisher": "CIMA",
+      "url": "https://gbc.cncima.com/2026/"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -131,5 +142,12 @@
         "土木工程"
       ]
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

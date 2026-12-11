@@ -11,12 +11,16 @@
   "team_mode": "team",
   "category": "计算机与信息技术",
   "description": "组委会已公布 2026 年网络赛及站点邀请函，报名按各赛站组织。",
-  "eligibility": "参赛团队按官网对应赛事规则报名。",
+  "eligibility": "各站按组委会比赛规则及该站邀请函报名。请核对选手学籍、同校组队要求及该站名额。",
   "topics": [
     "计算机与信息技术"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "CCPC"
+  ],
+  "organizers": [
+    "中国大学生程序设计竞赛组委会"
+  ],
   "tracks": [],
   "sources": [
     {
@@ -30,6 +34,12 @@
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
       "publisher": "华中科技大学计算机科学与技术学院",
       "url": "https://cs.hust.edu.cn/info/1438/6139.htm"
+    },
+    {
+      "id": "official-schedule",
+      "title": "2026 CCPC 各场比赛安排",
+      "publisher": "中国大学生程序设计竞赛组委会",
+      "url": "https://ccpc.io/event"
     }
   ],
   "windows": [],

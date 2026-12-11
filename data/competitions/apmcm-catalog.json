@@ -5,28 +5,99 @@
   "competition_id": "apmcm",
   "edition_id": "apmcm-catalog",
   "name": "亚太地区大学生数学建模竞赛（APMCM）",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 16 届）",
   "level": "international",
-  "team_mode": "unknown",
+  "team_mode": "either",
   "category": "数学与建模",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "竞赛设置中文赛项和英文赛项，队伍围绕数学建模题完成电子论文。",
+  "eligibility": "英文赛项接受全日制在校本科生和研究生，1 至 3 人组队，可跨校、跨年级、跨专业，按队内最高在读学历报名。中文赛项按该赛项通知执行。",
   "topics": [
     "数学与建模"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "APMCM",
+    "亚太赛"
+  ],
+  "organizers": [
+    "中国国际科技促进会物联网工作委员会",
+    "北京图象图形学学会"
+  ],
+  "tracks": [
+    {
+      "id": "chinese",
+      "name": "中文赛项"
+    },
+    {
+      "id": "english",
+      "name": "英文赛项"
+    }
+  ],
   "sources": [
+    {
+      "id": "english-2026",
+      "title": "2026 年第十六届 APMCM 英文赛项报名通知",
+      "publisher": "上海外国语大学教务处",
+      "url": "https://infadm.shisu.edu.cn/_s107/3d/92/c6353a212370/page.psp",
+      "published_on": "2026-10-21"
+    },
+    {
+      "id": "chinese-2026",
+      "title": "第十六届 APMCM 中文赛项参赛通知",
+      "publisher": "亚太地区大学生数学建模竞赛组委会",
+      "url": "https://www.apmcm.org/detail/2510"
+    },
     {
       "id": "civil-rules-2027",
       "title": "2027 届土木与水利工程学院推免奖励细则",
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "official-platform",
+      "title": "第十六届 APMCM 英文赛项官方报名入口",
+      "publisher": "亚太地区大学生数学建模竞赛组委会（赛氪）",
+      "url": "https://m.saikr.com/vse/apmcm26"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "chinese-contest",
+      "stage": "中文赛项",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "chinese-2026",
+      "kind": "event",
+      "track_id": "chinese",
+      "opens_at": "2026-06-12T18:00:00+08:00",
+      "closes_at": "2026-06-15T20:00:00+08:00"
+    },
+    {
+      "id": "english-registration",
+      "stage": "英文赛项报名",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "official-platform",
+      "track_id": "english",
+      "closes_at": "2026-11-25T23:59:00+08:00",
+      "registration_url": "https://new.saikr.com/vse/apmcm26",
+      "opens_at": "2026-09-01T00:00:00+08:00"
+    },
+    {
+      "id": "english-contest",
+      "stage": "英文赛项",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "english-2026",
+      "kind": "event",
+      "track_id": "english",
+      "opens_at": "2026-11-26T06:00:00+08:00",
+      "closes_at": "2026-11-30T09:00:00+08:00"
+    }
+  ],
   "recognitions": [
     {
       "id": "civil-2027-1-70",
@@ -62,5 +133,14 @@
         "水利水电工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-06-12",
+  "event_end": "2026-11-30"
 }

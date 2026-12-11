@@ -10,18 +10,44 @@
   "level": "international",
   "team_mode": "team",
   "description": "华科公卫学院团队参加预防医学赛道，取得全国金奖、银奖及最佳学术奖。",
-  "eligibility": "当前收录预防医学赛道公开战绩，参赛资格以主办方细则为准。",
+  "eligibility": "2026 年 8 月 30 日前正式注册的全日制在校本科生及符合规则的高职高专学生可参赛，含长学制本科阶段学生。每队 3 至 5 人，指导教师不超过 2 人，学生限参加 1 项。",
   "topics": [
     "医学",
     "公共卫生",
     "创新"
   ],
   "aliases": [],
-  "organizers": [],
+  "organizers": [
+    "高等学校大学生医学创新竞赛委员会"
+  ],
   "tracks": [
     {
       "id": "preventive",
       "name": "预防医学赛道"
+    },
+    {
+      "id": "basic-clinical",
+      "name": "基础临床"
+    },
+    {
+      "id": "forensic",
+      "name": "法医学"
+    },
+    {
+      "id": "oral-health",
+      "name": "口腔医学"
+    },
+    {
+      "id": "pharmacy",
+      "name": "药学中医药"
+    },
+    {
+      "id": "cross-disciplinary",
+      "name": "交叉学科"
+    },
+    {
+      "id": "international",
+      "name": "国际赛道"
     }
   ],
   "sources": [
@@ -66,6 +92,12 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "first-circular",
+      "title": "第十二届全国大学生医学创新大赛暨“一带一路”国际竞赛第一轮通知",
+      "publisher": "高等学校大学生医学创新竞赛委员会（齐齐哈尔医学院转载）",
+      "url": "https://www.qmu.edu.cn/_upload/article/files/24/61/4e65c018495c90e501136fd79d05/05ad23cb-6d24-459c-82eb-b40e50dcceb1.pdf"
     }
   ],
   "windows": [],
@@ -195,5 +227,12 @@
         "水利水电工程"
       ]
     }
+  ],
+  "category": "医学与健康",
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

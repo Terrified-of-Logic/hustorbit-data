@@ -144,5 +144,12 @@
       },
       "publishedYear": 2026
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "工程实践"
 }

@@ -10,7 +10,24 @@
   "level": "national",
   "team_mode": "team",
   "category": "光电与科普",
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "creative-products",
+      "name": "科普文创"
+    },
+    {
+      "id": "video",
+      "name": "科普视频"
+    },
+    {
+      "id": "presentation",
+      "name": "科普 PPT 及讲稿"
+    },
+    {
+      "id": "illustrated",
+      "name": "科普图文作品"
+    }
+  ],
   "description": "华科主办的光电科普作品征集，面向全国光电信息相关专业学生。",
   "eligibility": "2026 年 9 月已注册学籍的光电信息领域本科生和研究生。可跨校组队，每队不超过 5 名学生、2 名指导老师。",
   "aliases": [
@@ -49,5 +66,11 @@
       "registration_note": "按华科公告所列附件要求，向指定邮箱提交作品与报名材料。",
       "source_id": "hust-notice"
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

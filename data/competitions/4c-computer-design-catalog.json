@@ -5,22 +5,88 @@
   "competition_id": "4c-computer-design",
   "edition_id": "4c-computer-design-catalog",
   "name": "中国大学生计算机设计大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 19 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "计算机与信息技术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "本科生计算机应用与数字创作竞赛，作品经校级、省级和国家级评选。华科参赛队在第一作者所在院系交表。",
+  "eligibility": "面向 2026 年在籍普通高校本科生，含港澳台学生和来华留学生。各作品类别人数上限不同。",
   "topics": [
     "计算机与信息技术"
   ],
   "aliases": [
     "4C",
-    "中国大学生计算机设计"
+    "中大计赛"
   ],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "中国大学生计算机设计大赛组织委员会"
+  ],
+  "tracks": [
+    {
+      "id": "software",
+      "name": "软件应用与开发"
+    },
+    {
+      "id": "micro-course",
+      "name": "微课与 AI 辅助教学"
+    },
+    {
+      "id": "iot",
+      "name": "物联网应用与物联网创新转化"
+    },
+    {
+      "id": "big-data",
+      "name": "大数据应用"
+    },
+    {
+      "id": "ai",
+      "name": "人工智能应用"
+    },
+    {
+      "id": "visualization",
+      "name": "AI+信息可视化设计"
+    },
+    {
+      "id": "static-media",
+      "name": "AI+数媒静态设计"
+    },
+    {
+      "id": "animation",
+      "name": "AI+数媒动漫与短片"
+    },
+    {
+      "id": "interactive-media",
+      "name": "AI+数媒游戏与交互设计"
+    },
+    {
+      "id": "music",
+      "name": "AI+计算机音乐创作"
+    },
+    {
+      "id": "sinology",
+      "name": "国际生 AI+汉学"
+    }
+  ],
   "sources": [
+    {
+      "id": "hust-2026",
+      "title": "关于开展我校 2026 年中国大学生计算机设计大赛工作的通知",
+      "publisher": "华中科技大学设计学院",
+      "url": "https://design.hust.edu.cn/info/1027/1441.htm",
+      "published_on": "2026-01-26"
+    },
+    {
+      "id": "national-2026",
+      "title": "2026 年（第 19 届）中国大学生计算机设计大赛通知",
+      "publisher": "中国大学生计算机设计大赛组织委员会（北京科技大学转载）",
+      "url": "https://jwc.ustb.edu.cn/docs/2026-03/aec2284456ea4b00848d819edb8aa651.pdf"
+    },
+    {
+      "id": "hust-award-2026",
+      "title": "华科建规学院在第 19 届中国大学生计算机设计大赛获奖",
+      "publisher": "华中科技大学建筑与城市规划学院",
+      "url": "https://aup.hust.edu.cn/info/1071/5273.htm"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -63,7 +129,20 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "campus-registration",
+      "stage": "华科校赛交表",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "hust-2026",
+      "kind": "internal_registration",
+      "opens_at": "2026-04-09",
+      "closes_at": "2026-04-09T17:00:00+08:00",
+      "registration_url": "https://design.hust.edu.cn/info/1027/1441.htm"
+    }
+  ],
   "recognitions": [
     {
       "id": "cs-2027-b16",
@@ -154,6 +233,21 @@
       "majors": [
         "土木工程"
       ]
+    }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "awards": [
+    {
+      "name": "全国二等奖",
+      "track_id": "interactive-media",
+      "source_id": "hust-award-2026",
+      "team": "星枢筑阁"
     }
   ]
 }

@@ -11,15 +11,27 @@
   "team_mode": "either",
   "category": "设计与艺术",
   "description": "定向主题赛道和创意赛道的征集窗口分别计算。",
-  "eligibility": "内地及港澳台高校在读学生等符合组委会条件的青年设计人才。",
+  "eligibility": "面向符合当届地区及年龄条件的高校在读学生、在职青年教师和青年设计师。参赛者须为 1981 年 1 月 1 日及以后出生。每件团队作品最多 5 人，学生组指导教师最多 2 人。",
   "topics": [
     "设计与艺术"
   ],
   "aliases": [
     "华灿奖"
   ],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "中国高等教育学会",
+    "中华中山文化交流协会"
+  ],
+  "tracks": [
+    {
+      "id": "creative",
+      "name": "创意赛道"
+    },
+    {
+      "id": "themed",
+      "name": "定向主题赛道"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -61,6 +73,12 @@
       "publisher": "华中科技大学生命科学与技术学院",
       "url": "https://life.hust.edu.cn/info/1849/12636.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "competition-rules",
+      "title": "2026 新锐设计竞赛·华灿奖参赛办法",
+      "publisher": "华灿奖组委会（浙江建设职业技术学院转载）",
+      "url": "https://sjxy.zjhzu.edu.cn/_upload/article/files/8c/d5/9e24379545f8af5f778b072b6613/42a1f0c8-2f67-4b6f-b4cb-11e562635511.pdf"
     }
   ],
   "windows": [
@@ -146,5 +164,11 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

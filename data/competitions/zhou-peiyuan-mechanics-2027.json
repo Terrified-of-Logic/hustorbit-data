@@ -11,12 +11,15 @@
   "team_mode": "unknown",
   "category": "物理与力学",
   "description": "第十六届已由高校发布校内选拔信息。华科校内时间待核实。",
-  "eligibility": "学生按所在高校与所属赛区后续通知报名。",
+  "eligibility": "已公开高校的校内选拔安排。华科报名、年龄和学籍口径按第十六届组委会与湖北赛区公告核对。",
   "topics": [
     "物理与力学"
   ],
   "aliases": [],
-  "organizers": [],
+  "organizers": [
+    "中国力学学会",
+    "周培源基金会"
+  ],
   "tracks": [],
   "sources": [
     {
@@ -59,6 +62,12 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "2027-selection",
+      "title": "第十六届全国周培源大学生力学竞赛选拔赛通知",
+      "publisher": "盐城工学院创新创业实践教育中心",
+      "url": "https://cxcy.ycit.edu.cn/info/1064/2664.htm"
     }
   ],
   "windows": [],

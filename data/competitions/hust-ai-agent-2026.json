@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "hust-ai-agent",
   "edition_id": "hust-ai-agent-2026",
   "name": "“智创未来”华中科技大学创意 AI 智能体校园开发大赛",
@@ -10,14 +10,38 @@
   "level": "campus",
   "team_mode": "team",
   "description": "针对命题或自主选择场景，开发智能体并展示作品。",
-  "eligibility": "华科学子组队参加，具体年级及队伍要求见校内通知。",
+  "eligibility": "华中科技大学在校本科生、研究生及留学生均可组队报名。",
   "topics": [
     "人工智能",
     "软件"
   ],
   "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "华中科技大学机械科学与工程学院（承办）",
+    "华中科技大学工程实践创新中心（承办）"
+  ],
+  "tracks": [
+    {
+      "id": "short-drama",
+      "name": "AI 短剧创作智能体"
+    },
+    {
+      "id": "presentation",
+      "name": "AI PPT／视频生成智能体"
+    },
+    {
+      "id": "workflow",
+      "name": "自然语言驱动的工作流引擎"
+    },
+    {
+      "id": "equipment",
+      "name": "创新实践基地共享设备和物料管理智能体"
+    },
+    {
+      "id": "enterprise",
+      "name": "中小企业服务智能体"
+    }
+  ],
   "sources": [
     {
       "id": "official",
@@ -46,8 +70,26 @@
       "closes_at": "2026-03-27T23:59:00+08:00",
       "kind": "submission",
       "source_id": "official"
+    },
+    {
+      "id": "final",
+      "stage": "决赛答辩",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official",
+      "kind": "event",
+      "opens_at": "2026-04-08",
+      "closes_at": "2026-04-09"
     }
   ],
   "event_start": "2026-04-08",
-  "event_end": "2026-04-09"
+  "event_end": "2026-04-09",
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "人工智能"
 }

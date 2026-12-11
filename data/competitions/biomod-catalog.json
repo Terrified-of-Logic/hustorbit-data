@@ -5,19 +5,36 @@
   "competition_id": "biomod",
   "edition_id": "biomod-catalog",
   "name": "国际纳米生物分子设计大赛（BIOMOD）",
-  "edition": "届次待核实",
+  "edition": "BIOMOD 2026",
   "level": "international",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "生命科学",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "国际大学生生物分子设计竞赛。2026 年 Jamboree 在蒙特雷科技大学克雷塔罗校区举办，并提供线上参与形式。",
+  "eligibility": "面向本科生队伍，先完成团队注册，再按赛事安排提交项目相关信息与办理参会注册。",
   "topics": [
     "生命科学"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "BIOMOD"
+  ],
+  "organizers": [
+    "BIOMOD 组委会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "schedule-2026",
+      "title": "BIOMOD 2026 Team Registration and Schedule",
+      "publisher": "BIOMOD",
+      "url": "https://biomod.net/2026/04/15/biomod-2026-schedule.html",
+      "published_on": "2026-04-15"
+    },
+    {
+      "id": "eligibility",
+      "title": "BIOMOD Engineering Design Team",
+      "publisher": "University of British Columbia Engineering",
+      "url": "https://engineering.ubc.ca/engineering-design-teams/biomod"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -54,7 +71,31 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "team-registration",
+      "stage": "团队注册",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "schedule-2026",
+      "opens_at": "2026-04-15",
+      "closes_at": "2026-06-01",
+      "deadline_note": "场地容量可能影响截止日期，按组委会更新。",
+      "registration_url": "https://molbot.org/ja/event-categories/biomod-event/18-biomod-2026-team"
+    },
+    {
+      "id": "jamboree",
+      "stage": "Jamboree 项目展示",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "schedule-2026",
+      "kind": "event",
+      "opens_at": "2026-11-20",
+      "closes_at": "2026-11-22"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-c20",
@@ -131,5 +172,14 @@
         "土木工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-11-20",
+  "event_end": "2026-11-22"
 }

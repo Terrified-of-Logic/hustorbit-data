@@ -11,7 +11,7 @@
   "team_mode": "team",
   "category": "计算机与信息技术",
   "description": "组委会已发布赛道征集通知，学生报名窗口待核实。",
-  "eligibility": "参赛资格及组队规则以第十八届面向学生的报名公告为准。",
+  "eligibility": "已发布的 2027 年校内推荐通知面向有正式学籍的全日制在校学生及符合条件的校友，队员上限 5 人，指导教师上限 2 人。华科报名及组别资格以组委会和华科通知为准。",
   "topics": [
     "计算机与信息技术"
   ],
@@ -20,7 +20,24 @@
     "服务外包大赛"
   ],
   "organizers": [],
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "enterprise",
+      "name": "A 类·企业命题"
+    },
+    {
+      "id": "entrepreneurship",
+      "name": "B 类·创业实践"
+    },
+    {
+      "id": "opc",
+      "name": "C 类·OPC 创客"
+    },
+    {
+      "id": "ai",
+      "name": "D 类·人工智能专项"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -61,6 +78,12 @@
       "publisher": "华中科技大学生命科学与技术学院",
       "url": "https://life.hust.edu.cn/info/1849/12636.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "university-circular",
+      "title": "2027 年中国大学生服务外包创新创业大赛选拔赛及区域赛推荐通知",
+      "publisher": "大连理工大学创新创业学院",
+      "url": "https://chuangxin.dlut.edu.cn/info/1020/16827.htm"
     }
   ],
   "windows": [],

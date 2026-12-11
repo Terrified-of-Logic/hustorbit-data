@@ -5,19 +5,84 @@
   "competition_id": "ncda-advertising",
   "edition_id": "ncda-advertising-catalog",
   "name": "全国大学生广告艺术大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 18 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "either",
   "category": "设计与艺术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "学校组织作品提交，随后由湖北赛区和全国组委会评选。作品按大赛发布的命题创作。",
+  "eligibility": "华科在校本科生、研究生等可参赛。支持个人作品及同校组队，作者人数上限依作品类别执行。",
   "topics": [
     "设计与艺术"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "大广赛"
+  ],
+  "organizers": [
+    "全国大学生广告艺术大赛组委会",
+    "中国传媒大学",
+    "大广赛文化传播（北京）有限公司"
+  ],
+  "tracks": [
+    {
+      "id": "print",
+      "name": "平面类"
+    },
+    {
+      "id": "video",
+      "name": "视频类"
+    },
+    {
+      "id": "animation",
+      "name": "动画类"
+    },
+    {
+      "id": "interactive",
+      "name": "互动类"
+    },
+    {
+      "id": "broadcast",
+      "name": "广播类"
+    },
+    {
+      "id": "planning",
+      "name": "策划案类"
+    },
+    {
+      "id": "copywriting",
+      "name": "文案类"
+    },
+    {
+      "id": "ui",
+      "name": "UI 类"
+    },
+    {
+      "id": "technology",
+      "name": "科技类"
+    },
+    {
+      "id": "marketing",
+      "name": "营销创客单元"
+    },
+    {
+      "id": "public-interest",
+      "name": "公益单元"
+    }
+  ],
   "sources": [
+    {
+      "id": "hust-2026",
+      "title": "关于组织参加第十八届全国大学生广告艺术大赛的通知",
+      "publisher": "华中科技大学新闻与信息传播学院",
+      "url": "https://sjic.hust.edu.cn/info/1151/14112.htm",
+      "published_on": "2026-04-17"
+    },
+    {
+      "id": "guide-2026",
+      "title": "第 18 届全国大学生广告艺术大赛参赛指南",
+      "publisher": "全国大学生广告艺术大赛组委会",
+      "url": "https://www.sun-ada.net/home/about_intrs2.html",
+      "published_on": "2026-04-01"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -54,7 +119,20 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "hust-submission",
+      "stage": "华科校内作品提交",
+      "scope": "campus",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "hust-2026",
+      "kind": "submission",
+      "opens_at": "2026-06-11T09:00:00+08:00",
+      "closes_at": "2026-06-11T18:00:00+08:00",
+      "registration_url": "https://sjic.hust.edu.cn/info/1151/14112.htm"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-b17",
@@ -131,5 +209,12 @@
         "土木工程"
       ]
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

@@ -5,19 +5,38 @@
   "competition_id": "china-software-cup",
   "edition_id": "china-software-cup-catalog",
   "name": "“中国软件杯”大学生软件设计大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 15 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "计算机与信息技术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "依据组委会发布的赛题开发软件作品。已核实第十五届 A 组和信息技术应用创新专项的高校组织通知。",
+  "eligibility": "已核实赛项接受在赛程期间具备全日制学籍的本科生和研究生组队。各组细则及华科参赛流程以当届章程和校内通知为准。",
   "topics": [
     "计算机与信息技术"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "中国软件杯"
+  ],
+  "organizers": [
+    "“中国软件杯”大学生软件设计大赛组委会"
+  ],
+  "tracks": [
+    {
+      "id": "a",
+      "name": "A 组"
+    },
+    {
+      "id": "it-innovation",
+      "name": "信息技术应用创新专项"
+    }
+  ],
   "sources": [
+    {
+      "id": "university-notice",
+      "title": "第十五届“中国软件杯”大学生软件设计大赛校赛通知",
+      "publisher": "成都信息工程大学",
+      "url": "https://www.cuit.edu.cn/info/1006/16577.htm"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -128,5 +147,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

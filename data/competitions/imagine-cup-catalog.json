@@ -5,19 +5,36 @@
   "competition_id": "imagine-cup",
   "edition_id": "imagine-cup-catalog",
   "name": "微软“创新杯”全球学生大赛",
-  "edition": "届次待核实",
+  "edition": "Imagine Cup 2027",
   "level": "international",
   "team_mode": "unknown",
   "category": "计算机与信息技术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "微软面向早期软件初创企业举办的竞赛。符合额外条件的团队可申报学生初创企业类别。",
+  "eligibility": "申报人须满 18 周岁，初创企业须依法注册，满足成立日期、融资阶段和产品要求。学生团队还须满足赛事规定的学生身份条件。",
   "topics": [
     "计算机与信息技术"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "Imagine Cup",
+    "微软创新杯"
+  ],
+  "organizers": [
+    "Microsoft"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "rules-2027",
+      "title": "Microsoft Imagine Cup 2027 Official Rules",
+      "publisher": "Microsoft",
+      "url": "https://imaginemediastoragemiauth-h6a2djhgcddwgkd7.z01.azurefd.net/content/Imagine%20Cup%202027%20Official%20Rules.pdf"
+    },
+    {
+      "id": "registration-2027",
+      "title": "Imagine Cup 2027 Competition and Applications",
+      "publisher": "Microsoft",
+      "url": "https://imaginecup.microsoft.com/Default.aspx"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -60,7 +77,19 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "application",
+      "stage": "提交参赛申请",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "rules-2027",
+      "closes_at": "2027-02-28T23:59:00-06:00",
+      "registration_url": "https://imaginecup.microsoft.com/Default.aspx",
+      "deadline_note": "官方截止为美国中部标准时间 2 月 28 日 23:59。"
+    }
+  ],
   "recognitions": [
     {
       "id": "cs-2027-b22",
@@ -214,5 +243,6 @@
         "土木工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2027
 }

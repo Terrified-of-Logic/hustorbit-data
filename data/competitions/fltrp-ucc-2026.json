@@ -19,11 +19,35 @@
     "外研社杯",
     "国才杯"
   ],
-  "organizers": [],
+  "organizers": [
+    "外语教学与研究出版社",
+    "教育部高等学校大学外语教学指导委员会",
+    "教育部高等学校英语专业教学指导分委员会"
+  ],
   "tracks": [
     {
       "id": "english",
       "name": "英语组"
+    },
+    {
+      "id": "comprehensive",
+      "name": "综合能力"
+    },
+    {
+      "id": "speech",
+      "name": "演讲"
+    },
+    {
+      "id": "translation",
+      "name": "笔译"
+    },
+    {
+      "id": "short-video",
+      "name": "短视频"
+    },
+    {
+      "id": "four-new",
+      "name": "四新专项"
     }
   ],
   "sources": [
@@ -107,5 +131,12 @@
       },
       "publishedYear": 2026
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "外国语言与文化"
 }

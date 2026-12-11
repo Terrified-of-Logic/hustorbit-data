@@ -5,19 +5,44 @@
   "competition_id": "huazhong-math-modeling",
   "edition_id": "huazhong-math-modeling-catalog",
   "name": "“华中杯”大学生数学建模挑战赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 18 届）",
   "level": "provincial",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "数学与建模",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "线上组队进行数学建模、求解与论文撰写。华中科技大学为本届协办高校之一。",
+  "eligibility": "参赛队按本科生组、专科生组选报，不同组选手按公告要求处理。同一选手限参加一队。",
   "topics": [
     "数学与建模"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "华中杯数模"
+  ],
+  "organizers": [
+    "湖北省工业与应用数学学会"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科生组"
+    },
+    {
+      "id": "vocational",
+      "name": "专科生组"
+    }
+  ],
   "sources": [
+    {
+      "id": "first-circular",
+      "title": "第十八届“华中杯”大学生数学建模挑战赛竞赛通知（第一轮）",
+      "publisher": "湖北省工业与应用数学学会",
+      "url": "https://www.cmathc.org.cn/mcm/tz/405.html"
+    },
+    {
+      "id": "result-2026",
+      "title": "第十八届“华中杯”大学生数学建模挑战赛成绩公布",
+      "publisher": "竞赛组织委员会",
+      "url": "https://www.cmathc.org.cn/mcm/hjmd/534.html"
+    },
     {
       "id": "economics-rules-2027",
       "title": "经济学院 2027 届奖励加分明细表",
@@ -33,7 +58,30 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "线上报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "first-circular",
+      "opens_at": "2026-03-10T12:00:00+08:00",
+      "closes_at": "2026-04-23T12:00:00+08:00",
+      "registration_url": "http://hzbmmc.com"
+    },
+    {
+      "id": "contest",
+      "stage": "线上建模与提交作品",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "first-circular",
+      "kind": "event",
+      "opens_at": "2026-04-23T18:00:00+08:00",
+      "closes_at": "2026-04-26T20:00:00+08:00"
+    }
+  ],
   "recognitions": [
     {
       "id": "economics-2027-c58",
@@ -67,5 +115,14 @@
         "土木工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-04-23",
+  "event_end": "2026-04-26"
 }

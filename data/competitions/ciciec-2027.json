@@ -11,7 +11,7 @@
   "team_mode": "either",
   "category": "电子与信息工程",
   "description": "组委会官网列出第十一届集创赛报名入口，涵盖企业命题及开放命题。",
-  "eligibility": "每队 1 至 3 名学生，可跨校组队，须按组别、指导教师及盖章要求报名。",
+  "eligibility": "集成电路、微电子、电子科学与技术及相关专业在校本专科生和研究生可报名。每队 1 至 3 人，可跨校，配 1 至 2 名指导教师，报名表须加盖学校或学院公章。全队学历为本科及以下报 A 组，含研究生报 B 组。",
   "topics": [
     "电子与信息工程"
   ],
@@ -19,8 +19,23 @@
     "集创赛",
     "集成电路创新创业大赛"
   ],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "工业和信息化部人才交流中心"
+  ],
+  "tracks": [
+    {
+      "id": "chip-design",
+      "name": "芯片设计"
+    },
+    {
+      "id": "open-results",
+      "name": "芯创成果开放命题"
+    },
+    {
+      "id": "chip-application",
+      "name": "芯片应用与能力实践"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -68,6 +83,13 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "official-circular",
+      "title": "关于举办第十一届全国大学生集成电路创新创业大赛的通知（工信人才〔2026〕258 号）",
+      "publisher": "工业和信息化部人才交流中心",
+      "url": "https://univ.ciciec.com/h-nd-1150.html",
+      "published_on": "2026-12-11"
     }
   ],
   "windows": [
@@ -77,8 +99,20 @@
       "scope": "national",
       "entry": true,
       "verification": "verified",
-      "source_id": "edition-notice",
-      "registration_url": "https://www.saikr.com/vse/univ/ciciec/11"
+      "source_id": "official-circular",
+      "registration_url": "https://www.saikr.com/vse/univ/ciciec/11",
+      "closes_at": "2027-03-05",
+      "registration_note": "组委会公布报名从 2026 年 12 月开始，具体开放时间以报名平台为准。"
+    },
+    {
+      "id": "first-submission",
+      "stage": "初赛作品提交",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official-circular",
+      "kind": "submission",
+      "closes_at": "2027-04-01"
     }
   ],
   "recognitions": [
@@ -172,5 +206,11 @@
         "土木工程"
       ]
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

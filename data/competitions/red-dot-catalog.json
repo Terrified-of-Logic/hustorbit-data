@@ -5,19 +5,46 @@
   "competition_id": "red-dot",
   "edition_id": "red-dot-catalog",
   "name": "红点设计大赛",
-  "edition": "届次待核实",
+  "edition": "Red Dot Award: Design Concept 2027",
   "level": "international",
   "team_mode": "unknown",
   "category": "设计与艺术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "红点设计概念奖例行征集概念设计。学生及青年设计师可按 Next Gen 类别申报；本条赛程适用于设计概念奖。",
+  "eligibility": "Next Gen 面向学生及未满 30 岁的独立设计师，项目的全部设计人员须符合主办方年龄要求。Professional 类按其规则。",
   "topics": [
     "设计与艺术"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "红点奖",
+    "Red Dot",
+    "Red Dot Design Concept"
+  ],
+  "organizers": [
+    "Red Dot"
+  ],
+  "tracks": [
+    {
+      "id": "professional",
+      "name": "Professional"
+    },
+    {
+      "id": "next-gen",
+      "name": "Next Gen"
+    }
+  ],
   "sources": [
+    {
+      "id": "participation-2027",
+      "title": "Red Dot Award: Design Concept 2027 participation rules",
+      "publisher": "Red Dot",
+      "url": "https://www.red-dot.org/design-concept/participate"
+    },
+    {
+      "id": "early-bird-2027",
+      "title": "Red Dot Award: Design Concept 2027 submissions",
+      "publisher": "Red Dot",
+      "url": "https://www.red-dot.org/design-concept"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -52,9 +79,52 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "dates-2027",
+      "title": "Red Dot Award: Design Concept 2027 dates and fees",
+      "publisher": "Red Dot",
+      "url": "https://www.red-dot.org/design-concept/dates-fees"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "early-bird",
+      "stage": "早鸟作品提交",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "early-bird-2027",
+      "kind": "submission",
+      "opens_at": "2026-12-01",
+      "closes_at": "2027-01-20",
+      "registration_url": "https://www.red-dot.org/design-concept/participate"
+    },
+    {
+      "id": "standard",
+      "stage": "常规作品提交",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "dates-2027",
+      "kind": "submission",
+      "opens_at": "2027-01-21",
+      "closes_at": "2027-03-17",
+      "registration_url": "https://www.red-dot.org/design-concept/participate"
+    },
+    {
+      "id": "late",
+      "stage": "延后作品提交",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "dates-2027",
+      "kind": "submission",
+      "opens_at": "2027-03-18",
+      "closes_at": "2027-04-28",
+      "registration_url": "https://www.red-dot.org/design-concept/participate"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-c27",
@@ -148,5 +218,6 @@
         "水利水电工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2027
 }

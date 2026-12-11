@@ -5,19 +5,36 @@
   "competition_id": "igem",
   "edition_id": "igem-catalog",
   "name": "国际遗传工程机器设计大赛（iGEM）",
-  "edition": "届次待核实",
+  "edition": "iGEM 2026",
   "level": "international",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "生命科学",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "国际团队竞赛。2026 年全球总决赛于 11 月在法国巴黎举办。",
+  "eligibility": "高校本科生可参加学生团队。团队注册、参赛类别及指导人资格按 iGEM 当届要求。",
   "topics": [
     "生命科学"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "iGEM"
+  ],
+  "organizers": [
+    "iGEM Foundation"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "registration-2026",
+      "title": "iGEM Competition 2026 registration overview",
+      "publisher": "iGEM Foundation",
+      "url": "https://competition.igem.org/registration/"
+    },
+    {
+      "id": "hust-results",
+      "title": "生命学院本科生团队在 iGEM 全球总决赛中斩获一金一银",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1003/60164.htm",
+      "published_on": "2026-11-21"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -54,7 +71,19 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "grand-jamboree",
+      "stage": "全球总决赛",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "hust-results",
+      "kind": "event",
+      "opens_at": "2026-11-13",
+      "closes_at": "2026-11-16"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-c19",
@@ -130,6 +159,27 @@
       "majors": [
         "土木工程"
       ]
+    }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-11-13",
+  "event_end": "2026-11-16",
+  "awards": [
+    {
+      "name": "全球总决赛金奖",
+      "source_id": "hust-results",
+      "team": "HUST-China"
+    },
+    {
+      "name": "全球总决赛银奖",
+      "source_id": "hust-results",
+      "team": "HUST-UEVE-UPSaclay"
     }
   ]
 }

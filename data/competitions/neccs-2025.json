@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "neccs",
   "edition_id": "neccs-2025",
   "name": "全国大学生英语竞赛",
@@ -10,7 +10,7 @@
   "level": "national",
   "team_mode": "individual",
   "description": "华科根据在读层次和专业分组，通过初赛选拔参加决赛。",
-  "eligibility": "各类在校大学生，英语专业本科生报 B 类，非英语专业本科生报 C 类（艺体类例外）。",
+  "eligibility": "本条华科报名公告适用于各年级全日制非英语专业本科生（C 类）和研究生（A 类）。其他组别按对应校内通知。",
   "topics": [
     "外语",
     "英语"
@@ -19,8 +19,19 @@
     "大英赛",
     "NECCS"
   ],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "全国高等师范院校外语教学与研究协作组"
+  ],
+  "tracks": [
+    {
+      "id": "graduate-a",
+      "name": "A 类·研究生"
+    },
+    {
+      "id": "undergraduate-c",
+      "name": "C 类·非英语专业本科生"
+    }
+  ],
   "sources": [
     {
       "id": "official",
@@ -44,5 +55,12 @@
     }
   ],
   "event_start": "2025-04-13",
-  "event_end": "2025-05-11"
+  "event_end": "2025-05-11",
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "外国语言与文化"
 }

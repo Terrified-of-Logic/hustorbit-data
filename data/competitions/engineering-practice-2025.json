@@ -10,7 +10,7 @@
   "level": "national",
   "team_mode": "team",
   "description": "华科校赛覆盖新能源车、智能应用与虚拟仿真等方向。",
-  "eligibility": "华科多院系团队参加校赛，完整资格以报名通知为准。",
+  "eligibility": "大赛参赛者须是普通本科院校全日制在校本科生，特殊赛项按组委会另行发布的要求执行。参加全国总决赛须经省级复赛推荐。",
   "topics": [
     "工程",
     "制造",
@@ -65,6 +65,12 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "national-rules",
+      "title": "2025 中国大学生工程实践与创新能力大赛参赛须知",
+      "publisher": "中国大学生工程实践与创新能力大赛组委会（安徽工程大学转载）",
+      "url": "https://metc.ahpu.edu.cn/_upload/article/files/39/85/515f69214edf979c549bbda5c04a/046b1e7b-624d-4eec-b8ca-73f51f35099d.pdf"
     }
   ],
   "windows": [],
@@ -207,5 +213,12 @@
         "土木工程"
       ]
     }
+  ],
+  "category": "工程实践",
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

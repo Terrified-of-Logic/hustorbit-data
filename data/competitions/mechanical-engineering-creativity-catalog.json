@@ -5,19 +5,41 @@
   "competition_id": "mechanical-engineering-creativity",
   "edition_id": "mechanical-engineering-creativity-catalog",
   "name": "中国大学生机械工程创新创意大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年",
   "level": "national",
   "team_mode": "unknown",
   "category": "机械工程",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "按赛道和赛项组织，分省级或区域选拔赛与全国总决赛。各赛项的日期及规则分别发布。",
+  "eligibility": "面向机械工程及相关学科专业学生。毕业设计等赛项有独立适用范围，参加前须核对当届赛项办法。",
   "topics": [
     "机械工程"
   ],
   "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "中国机械工程学会"
+  ],
+  "tracks": [
+    {
+      "id": "creativity",
+      "name": "创意赛道"
+    },
+    {
+      "id": "innovation",
+      "name": "创新赛道"
+    },
+    {
+      "id": "graduation-design",
+      "name": "毕业设计赛道"
+    }
+  ],
   "sources": [
+    {
+      "id": "official-2026",
+      "title": "中国机械工程学会 2026 年中国大学生机械工程创新创意大赛赛事公告",
+      "publisher": "中国机械工程学会",
+      "url": "https://www.cmes.org/notice/010c5f85554e440e99d702008b58a26f.html",
+      "published_on": "2026-03-18"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -139,5 +161,6 @@
       },
       "publishedYear": 2026
     }
-  ]
+  ],
+  "edition_year": 2026
 }

@@ -5,21 +5,39 @@
   "competition_id": "statistical-modeling",
   "edition_id": "statistical-modeling-catalog",
   "name": "全国大学生统计建模大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 12 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "数学与建模",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "各组围绕年度主题自拟题目、提交统计建模论文，经校内选拔推荐、省赛及全国评审。",
+  "eligibility": "全日制在校本科生及研究生均可参加，专业不限。本科组与研究生组分别组队；每队同校 3 人，配 1 名指导老师。",
   "topics": [
     "数学与建模"
   ],
   "aliases": [
-    "统计建模大赛"
+    "统计建模大赛",
+    "统模"
   ],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "中国统计教育学会"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科生组"
+    },
+    {
+      "id": "graduate",
+      "name": "研究生组"
+    }
+  ],
   "sources": [
+    {
+      "id": "notice-2026",
+      "title": "关于举办 2026 年（第十二届）全国大学生统计建模大赛的通知",
+      "publisher": "中国统计教育学会",
+      "url": "https://www.cmathc.org.cn/tjjmds/news/412.html"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -46,9 +64,47 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "hust-results",
+      "title": "华科在第十二届全国大学生统计建模大赛的成绩",
+      "publisher": "华中科技大学国家精密重力测量科学中心",
+      "url": "https://ngl.hust.edu.cn/info/1561/7280.htm"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "campus-selection",
+      "stage": "学校选拔与推荐",
+      "scope": "campus",
+      "entry": true,
+      "verification": "unconfirmed",
+      "source_id": "notice-2026",
+      "deadline_note": "全国通知要求学校于 5 月 17 日前推荐，各校报名截止可早于推荐截止。"
+    },
+    {
+      "id": "provincial-nomination",
+      "stage": "学校推荐队伍填报省赛资料",
+      "scope": "provincial",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "notice-2026",
+      "kind": "submission",
+      "closes_at": "2026-05-17",
+      "registration_url": "https://tjjmds.ai-learning.net/"
+    },
+    {
+      "id": "national-final",
+      "stage": "全国总决赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "hust-results",
+      "kind": "event",
+      "opens_at": "2026-08-17",
+      "closes_at": "2026-08-19"
+    }
+  ],
   "recognitions": [
     {
       "id": "cs-2027-b41",
@@ -128,6 +184,22 @@
       "majors": [
         "水利水电工程"
       ]
+    }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-08-17",
+  "event_end": "2026-08-19",
+  "awards": [
+    {
+      "name": "全国总决赛研究生组二等奖",
+      "source_id": "hust-results",
+      "track_id": "graduate"
     }
   ]
 }

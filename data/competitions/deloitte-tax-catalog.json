@@ -5,19 +5,38 @@
   "competition_id": "deloitte-tax",
   "edition_id": "deloitte-tax-catalog",
   "name": "德勤税务精英挑战赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 22 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "either",
   "category": "经管与商科",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "德勤举办的财税实践竞赛，团队赛考察案例分析，个人赛考察财税数字化应用。",
+  "eligibility": "报名和比赛期间均须为全日制在读本科生或硕士生，参加过往届赛事者不可再报。团队赛按院校邀请组队 4 人（硕士生最多 2 人）；个人赛可自行报名。",
   "topics": [
     "经管与商科"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "德勤税务挑战赛"
+  ],
+  "organizers": [
+    "德勤中国"
+  ],
+  "tracks": [
+    {
+      "id": "team",
+      "name": "税务精英团队赛道"
+    },
+    {
+      "id": "individual",
+      "name": "税务数字科技精英个人赛道"
+    }
+  ],
   "sources": [
+    {
+      "id": "official-2026",
+      "title": "2026 德勤税务精英挑战赛全面启动",
+      "publisher": "德勤中国",
+      "url": "https://www.deloitte.com/cn/zh/services/tax/perspectives/2026-deloitte-tax-championship-kick-off.html"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -54,7 +73,54 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "individual-registration",
+      "stage": "个人赛公开报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "official-2026",
+      "track_id": "individual",
+      "closes_at": "2026-06-30",
+      "registration_url": "https://www.deloitte.com/cn/zh/services/tax/perspectives/2026-deloitte-tax-championship-kick-off.html"
+    },
+    {
+      "id": "team-preliminary",
+      "stage": "团队赛线上初赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official-2026",
+      "kind": "event",
+      "track_id": "team",
+      "opens_at": "2026-09-12",
+      "closes_at": "2026-09-12"
+    },
+    {
+      "id": "individual-preliminary",
+      "stage": "个人赛线上初赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official-2026",
+      "kind": "event",
+      "track_id": "individual",
+      "opens_at": "2026-09-05",
+      "closes_at": "2026-09-05"
+    },
+    {
+      "id": "final",
+      "stage": "线下决赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official-2026",
+      "kind": "event",
+      "opens_at": "2026-11-06",
+      "closes_at": "2026-11-08"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-c30",
@@ -131,5 +197,14 @@
         "土木工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-09-05",
+  "event_end": "2026-11-08"
 }

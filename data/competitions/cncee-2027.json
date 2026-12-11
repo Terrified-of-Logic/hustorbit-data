@@ -10,9 +10,18 @@
   "level": "national",
   "team_mode": "either",
   "category": "经管与能源",
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科生组"
+    },
+    {
+      "id": "graduate",
+      "name": "研究生组"
+    }
+  ],
   "description": "围绕能源经济、绿色低碳发展等问题开展研究或完成应用作品。全国统一先报名，再提交作品。",
-  "eligibility": "全日制在读本科生及研究生，每个项目 1 至 4 人。境外高校学生须依托国内高校参赛。",
+  "eligibility": "全日制在读本科生、硕士生、博士生可参加。全体成员均为本科生的项目报本科生组，含研究生的项目报研究生组；境外高校学生须依托国内高校报名。每个项目 1 至 4 人。",
   "aliases": [
     "能源经济大赛",
     "CNCEE"
@@ -116,5 +125,11 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

@@ -62,5 +62,11 @@
       "deadline_note": "高校公告确认报名已启动，具体截止日期以大赛官网为准。",
       "source_id": "university-notice"
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

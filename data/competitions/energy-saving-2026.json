@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "national-collegiate-energy-saving",
   "edition_id": "energy-saving-2026",
   "name": "全国大学生节能减排社会实践与科技竞赛",
@@ -71,5 +71,12 @@
       },
       "publishedYear": 2022
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "能源与环境"
 }

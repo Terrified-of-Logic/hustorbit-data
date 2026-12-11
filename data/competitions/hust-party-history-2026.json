@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "hust-party-history",
   "edition_id": "hust-party-history-2026",
   "name": "华中科技大学学生党史知识竞赛",
@@ -10,13 +10,17 @@
   "level": "campus",
   "team_mode": "team",
   "description": "院系组织初赛，从院系初赛中选拔学校复赛队伍。",
-  "eligibility": "院系初赛安排和报名方式以所在院系通知为准。",
+  "eligibility": "华中科技大学全体在读本科生和研究生可参加院系初赛。每队 3 人，院系可组织分组或本研混合组队，晋级复赛由院系统一报送。",
   "topics": [
     "历史",
     "校园"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "华科学生党史知识竞赛"
+  ],
+  "organizers": [
+    "华中科技大学党委学生工作部"
+  ],
   "tracks": [],
   "sources": [
     {
@@ -47,5 +51,12 @@
       "kind": "submission",
       "source_id": "official"
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "人文与社会科学"
 }

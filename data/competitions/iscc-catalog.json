@@ -5,19 +5,44 @@
   "competition_id": "iscc",
   "edition_id": "iscc-catalog",
   "name": "全国大学生信息安全与对抗技术竞赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 23 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "individual",
   "category": "计算机与信息技术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "本条核验线上挑战赛的个人参赛规则。其他赛项按官方对应章程。",
+  "eligibility": "在校本科生及研究生可报名已核实的线上个人赛。各赛项和不同学籍的晋级办法见公告。",
   "topics": [
     "计算机与信息技术"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "ISCC"
+  ],
+  "organizers": [
+    "中国兵工学会",
+    "北京理工大学",
+    "教育部信息对抗技术专业虚拟教研室"
+  ],
+  "tracks": [
+    {
+      "id": "ctf",
+      "name": "破阵夺旗赛"
+    },
+    {
+      "id": "challenge",
+      "name": "无限擂台赛"
+    },
+    {
+      "id": "data",
+      "name": "数据安全赛"
+    }
+  ],
   "sources": [
+    {
+      "id": "university-2026",
+      "title": "关于组织参加 2026 年信息安全与对抗技术竞赛的通知",
+      "publisher": "燕山大学",
+      "url": "https://xxgk.ysu.edu.cn/info/1008/21701.htm"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -39,7 +64,19 @@
       "published_on": "2026-09-08"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "online-registration",
+      "stage": "官网注册报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "university-2026",
+      "opens_at": "2026-04-24T08:00:00+08:00",
+      "closes_at": "2026-05-06T20:00:00+08:00",
+      "registration_url": "https://www.isclab.org.cn/"
+    }
+  ],
   "recognitions": [
     {
       "id": "cs-2027-b10",
@@ -86,5 +123,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

@@ -10,7 +10,7 @@
   "level": "national",
   "team_mode": "team",
   "description": "华科以“求是杯”做校内选拔，国赛于大连理工大学举行。",
-  "eligibility": "具体参赛资格以当届公告及院系报名通知为准。",
+  "eligibility": "主赛资格按当届各组别公告。华科本届“揭榜挂帅”学生赛道接受规定日期前注册的全日制在校本专科生及非在职研究生。专项赛条件及材料见华科通知。",
   "topics": [
     "创业",
     "科技",
@@ -71,9 +71,27 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "challenge-track",
+      "title": "华科第十五届“挑战杯”创业计划竞赛“揭榜挂帅”专项赛通知",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/2292/12405.htm"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "national-final",
+      "stage": "全国终审决赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official",
+      "kind": "event",
+      "opens_at": "2026-10-30",
+      "closes_at": "2026-11-02"
+    }
+  ],
   "event_start": "2026-10-30",
   "event_end": "2026-11-02",
   "awards": [
@@ -251,5 +269,12 @@
         "水利水电工程"
       ]
     }
+  ],
+  "category": "创新创业",
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

@@ -20,7 +20,7 @@
       "name": "企业赛道"
     }
   ],
-  "description": "华科发布参赛动员的产业应用竞赛，设自由和企业赛道。报名结束后的作品递交只面向已报名项目。",
+  "description": "第二赛季设自由命题和企业命题赛道，青年个人或团队用数字工具开发可验证的产品、工具或商业项目。",
   "eligibility": "全球青年均可报名，可个人或 1 至 5 人组成团队，可跨校、跨专业、跨国组队。",
   "aliases": [
     "OPC创新创业大赛",
@@ -65,6 +65,23 @@
       "closes_at": "2026-12-21T00:00:00+08:00",
       "deadline_note": "校方通知写为 2026 年 12 月 20 日 24:00。",
       "source_id": "hust-notice"
+    },
+    {
+      "id": "final-confirmation",
+      "stage": "入围项目确认参加决赛",
+      "scope": "international",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "hust-notice",
+      "kind": "submission",
+      "closes_at": "2027-01-20T00:00:00+08:00",
+      "deadline_note": "华科公告写为 2027 年 1 月 19 日 24:00。"
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

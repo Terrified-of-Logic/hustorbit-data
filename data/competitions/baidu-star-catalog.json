@@ -5,19 +5,43 @@
   "competition_id": "baidu-star",
   "edition_id": "baidu-star-catalog",
   "name": "百度之星·程序设计大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 22 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "individual",
   "category": "计算机与信息技术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "算法与程序设计个人赛。初赛按场次报名，分别设置大学、高中等总决赛组别。",
+  "eligibility": "高校在校生可报名个人赛。社会人士可参加初赛，但晋级规则与在校生不同。",
   "topics": [
     "计算机与信息技术"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "百度之星",
+    "Astar"
+  ],
+  "organizers": [
+    "百度在线网络技术（北京）有限公司"
+  ],
+  "tracks": [
+    {
+      "id": "college",
+      "name": "大学组"
+    },
+    {
+      "id": "high-school",
+      "name": "高中组"
+    },
+    {
+      "id": "young",
+      "name": "小星星组"
+    }
+  ],
   "sources": [
+    {
+      "id": "university-2026",
+      "title": "关于组织参加 2026 年第二十二届百度之星程序设计大赛的通知",
+      "publisher": "常州工学院",
+      "url": "https://xxgk.czu.cn/2026/0722/c5469a176600/page.htm"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -86,5 +110,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

@@ -5,19 +5,31 @@
   "competition_id": "chemical-design",
   "edition_id": "chemical-design-catalog",
   "name": "全国大学生化工设计竞赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 20 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "化学与化工",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "各队按年度任务书完成化工工程设计作品，经赛区预赛和决赛选拔，国赛由宁夏大学承办。",
+  "eligibility": "全日制在校本科生参加，每队由同校 5 名学生组成，可跨学科组队，每人只可参加 1 支队伍。",
   "topics": [
     "化学与化工"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "全国大学生化工设计竞赛",
+    "天正设计杯"
+  ],
+  "organizers": [
+    "中国化工学会",
+    "中国化工教育协会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "notice-2026",
+      "title": "2026 年“天正设计杯”第二十届全国大学生化工设计竞赛通知",
+      "publisher": "全国大学生化工设计竞赛组委会",
+      "url": "https://iche.zju.edu.cn/a/sstz/1656.html"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -47,7 +59,41 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "national-registration",
+      "stage": "团队系统报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "notice-2026",
+      "opens_at": "2026-03-01",
+      "closes_at": "2026-03-31",
+      "registration_url": "https://iche.zju.edu.cn/"
+    },
+    {
+      "id": "first-submission",
+      "stage": "预赛作品提交",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "notice-2026",
+      "kind": "submission",
+      "closes_at": "2026-07-15",
+      "deadline_note": "公告使用 7 月 15 日前，具体提交以该届指南为准。"
+    },
+    {
+      "id": "roster-confirmation",
+      "stage": "确认队员和指导老师",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "notice-2026",
+      "kind": "submission",
+      "opens_at": "2026-07-01",
+      "closes_at": "2026-07-31"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-b22",
@@ -107,5 +153,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

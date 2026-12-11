@@ -5,19 +5,27 @@
   "competition_id": "surveying-innovation",
   "edition_id": "surveying-innovation-catalog",
   "name": "全国大学生测绘学科创新创业智能大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年",
   "level": "national",
   "team_mode": "unknown",
   "category": "地质与测绘",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "全国本科院校测绘实践及创新作品竞赛，国赛由河南理工大学承办。",
+  "eligibility": "参赛选手须为 2026 年 7 月仍在校的本科生，按规定提供学籍证明。各竞赛项目的报名单位与队员要求以通知为准。",
   "topics": [
     "地质与测绘"
   ],
   "aliases": [],
-  "organizers": [],
+  "organizers": [
+    "中国测绘学会教育工作委员会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "first-notice",
+      "title": "2026 年全国大学生测绘学科创新创业智能大赛一号通知",
+      "publisher": "中国测绘学会",
+      "url": "https://www.csgpc.org/detail/27080.html"
+    },
     {
       "id": "foreign-rules-2027",
       "title": "外国语学院 2027 届推免奖励加分项目汇总表",
@@ -65,5 +73,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

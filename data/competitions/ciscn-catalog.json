@@ -5,19 +5,37 @@
   "competition_id": "ciscn",
   "edition_id": "ciscn-catalog",
   "name": "全国大学生信息安全竞赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 19 届作品赛）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "计算机与信息技术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "第十九届全国大学生信息安全竞赛作品赛，与第三届“长城杯”网数智安全大赛作品赛同期举办。",
+  "eligibility": "作品赛面向全日制在校本科生，无年级和专业限制。同校队伍最多 4 名学生，指导教师 1 名，学生最多参加 1 支队伍。",
   "topics": [
     "计算机与信息技术"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "CISCN",
+    "全国大学生信息安全竞赛作品赛"
+  ],
+  "organizers": [
+    "中国信息安全测评中心",
+    "教育部高等学校网络空间安全专业教学指导委员会"
+  ],
+  "tracks": [
+    {
+      "id": "works",
+      "name": "作品赛"
+    }
+  ],
   "sources": [
+    {
+      "id": "works-notice",
+      "title": "第十九届全国大学生信息安全竞赛（作品赛）参赛通知",
+      "publisher": "中国地质大学（北京）教务处",
+      "url": "https://jwc.cugb.edu.cn/c/2026-07-04/853192.shtml",
+      "published_on": "2026-07-04"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -169,5 +187,12 @@
         "水利水电工程"
       ]
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

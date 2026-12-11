@@ -5,19 +5,27 @@
   "competition_id": "hubei-physics-experiment-innovation",
   "edition_id": "hubei-physics-experiment-innovation-catalog",
   "name": "湖北省大学生物理实验创新设计竞赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 12 届）",
   "level": "provincial",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "物理与力学",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "湖北省高校学生通过实验设计、制作或讲课展示物理实验能力。学校负责报名组织和资格审查。",
+  "eligibility": "参赛对象为湖北省高校 2026 年秋季学期在籍的全日制普通本专科生。作品及历史获奖限制按当届通知。",
   "topics": [
     "物理与力学"
   ],
   "aliases": [],
-  "organizers": [],
+  "organizers": [
+    "湖北省大学生物理实验创新设计竞赛组委会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "first-circular",
+      "title": "第十二届湖北省大学生物理实验创新设计竞赛第一轮通知",
+      "publisher": "湖北省大学生物理实验创新设计竞赛组委会（江汉大学转载）",
+      "url": "https://jwzx.jhun.edu.cn/_upload/article/files/7e/a9/21777a99497ca438a70903cb1c6f/eb9d3be2-067b-444d-9ea7-90dd66695f0a.pdf"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -52,9 +60,27 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "final-report",
+      "title": "第十二届湖北省大学生物理实验创新设计竞赛决赛报道",
+      "publisher": "武汉晴川学院实验室管理中心",
+      "url": "https://lab.qcuwh.edu.cn/info/1049/2022.htm"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "final",
+      "stage": "湖北省赛决赛",
+      "scope": "provincial",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "final-report",
+      "kind": "event",
+      "opens_at": "2026-08-24",
+      "closes_at": "2026-08-26"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-c48",
@@ -148,5 +174,14 @@
         "水利水电工程"
       ]
     }
-  ]
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-08-24",
+  "event_end": "2026-08-26"
 }

@@ -4,20 +4,40 @@
   "verified_on": "2026-12-12",
   "competition_id": "physics-experiment",
   "edition_id": "physics-experiment-2026",
-  "name": "全国大学生物理实验竞赛",
+  "name": "全国大学生物理实验竞赛（创新）",
   "edition": "第十二届（2026 年，创新赛）",
   "edition_year": 2026,
   "level": "national",
   "team_mode": "team",
   "category": "物理与力学",
   "description": "本条记录创新赛，2026 年该赛季的决赛已结束。",
-  "eligibility": "赛道及参赛资格见当届官方通知。",
+  "eligibility": "面向具有 2026 年秋季学期学籍的在校本专科生。以学校为单位报送，每名学生限加入 1 支队伍，各类别名额按组委会规则。",
   "topics": [
     "物理与力学"
   ],
   "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "全国高等学校实验物理教学研究会",
+    "全国大学生物理实验竞赛组织委员会"
+  ],
+  "tracks": [
+    {
+      "id": "assigned",
+      "name": "命题类"
+    },
+    {
+      "id": "open",
+      "name": "自选类"
+    },
+    {
+      "id": "teaching",
+      "name": "物理实验讲课类"
+    },
+    {
+      "id": "international",
+      "name": "国际赛道"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -59,6 +79,12 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "first-circular",
+      "title": "第十二届全国大学生物理实验竞赛（创新）第一轮通知",
+      "publisher": "全国大学生物理实验竞赛组织委员会（南京邮电大学转载）",
+      "url": "https://cxcy.njupt.edu.cn/_upload/article/files/46/03/37410ba44ce58368a1a69b9d12b1/cbfd271b-63ea-404f-a4dd-a48d6e7bf623.pdf"
     }
   ],
   "windows": [],
@@ -139,5 +165,11 @@
         "土木工程"
       ]
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

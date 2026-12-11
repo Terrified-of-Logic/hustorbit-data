@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "hust-lab-safety",
   "edition_id": "hust-lab-safety-2026",
   "name": "华中科技大学实验室安全技能大赛",
@@ -16,7 +16,9 @@
     "安全"
   ],
   "aliases": [],
-  "organizers": [],
+  "organizers": [
+    "华中科技大学实验室与设备管理处"
+  ],
   "tracks": [
     {
       "id": "chem",
@@ -36,7 +38,26 @@
       "published_on": "2026-04-10"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "competition",
+      "stage": "校级大赛",
+      "scope": "campus",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "official",
+      "kind": "event",
+      "opens_at": "2026-04-28T13:00:00+08:00",
+      "closes_at": "2026-04-28T17:00:00+08:00"
+    }
+  ],
   "event_start": "2026-04-28",
-  "event_end": "2026-04-28"
+  "event_end": "2026-04-28",
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "实验室安全"
 }

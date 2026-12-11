@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-08",
+  "verified_on": "2026-12-12",
   "competition_id": "hust-story-creative-media",
   "edition_id": "hust-story-2026",
   "name": "“讲好华科大故事”创意传播大赛",
@@ -18,9 +18,9 @@
     "新媒体",
     "创作"
   ],
-  "team_mode": "unknown",
+  "team_mode": "either",
   "description": "征集围绕学校发展和校园生活的原创音视频、图文作品。",
-  "eligibility": "面向全校师生和校友，学生可以提交原创作品。",
+  "eligibility": "华科校内各单位、师生及校友可参加。支持单位集体组织参赛和师生、校友个人参赛。",
   "tracks": [
     {
       "id": "short-drama",
@@ -28,11 +28,15 @@
     },
     {
       "id": "av",
-      "name": "音视频"
+      "name": "微电影"
+    },
+    {
+      "id": "audio",
+      "name": "音频"
     },
     {
       "id": "original-song",
-      "name": "校园原创歌曲"
+      "name": "原创校园歌曲"
     },
     {
       "id": "articles",
@@ -60,5 +64,12 @@
       "registration_note": "报送材料和提交方式见官方通知。",
       "source_id": "hust-notice"
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "新闻与传播"
 }

@@ -10,7 +10,7 @@
   "level": "national",
   "team_mode": "team",
   "description": "围绕实际问题开展数学建模并形成论文。",
-  "eligibility": "参赛队由 1 至 3 名大学生组成，通过学校教务部门统一报名。",
+  "eligibility": "本科组面向各类在校大学生，高职高专组限高职高专学生（含职业本科）。参赛队由同一学校的 1 至 3 名学生组成，经学校和赛区报名。",
   "topics": [
     "数学",
     "建模",
@@ -24,7 +24,16 @@
   "organizers": [
     "中国工业与应用数学学会"
   ],
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科组"
+    },
+    {
+      "id": "vocational",
+      "name": "高职高专组"
+    }
+  ],
   "sources": [
     {
       "id": "official",
@@ -246,5 +255,12 @@
         "水利水电工程"
       ]
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "数学与建模"
 }

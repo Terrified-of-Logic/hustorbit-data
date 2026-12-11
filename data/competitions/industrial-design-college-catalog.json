@@ -5,19 +5,29 @@
   "competition_id": "industrial-design-college",
   "edition_id": "industrial-design-college-catalog",
   "name": "全国大学生工业设计大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 8 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "设计与艺术",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "围绕工业设计、产品设计及相关方向提交作品，先经分赛区评选，再进入全国总赛区复评和终评。",
+  "eligibility": "普通高校全日制在读本科生、研究生及高职高专学生可报名。鼓励跨专业组队，报名表由学校盖章并汇总。",
   "topics": [
     "设计与艺术"
   ],
   "aliases": [],
-  "organizers": [],
+  "organizers": [
+    "全国工业设计一流专业建设协同创新平台",
+    "广东省本科高校工业设计专业教学指导委员会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "notice-2026",
+      "title": "2026 年第八届全国大学生工业设计大赛报名通知",
+      "publisher": "中国民用航空飞行学院教务处",
+      "url": "https://www.cafuc.edu.cn/jwcx/info/1021/1774.htm",
+      "published_on": "2026-05-28"
+    },
     {
       "id": "foreign-rules-2027",
       "title": "外国语学院 2027 届推免奖励加分项目汇总表",
@@ -33,7 +43,20 @@
       "published_on": "2026-09-08"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "官网报名及作品提交",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "notice-2026",
+      "kind": "submission",
+      "opens_at": "2026-05-26",
+      "closes_at": "2026-06-30",
+      "registration_url": "https://www.cuidc.net/"
+    }
+  ],
   "recognitions": [
     {
       "id": "foreign-2027-b62",
@@ -65,5 +88,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

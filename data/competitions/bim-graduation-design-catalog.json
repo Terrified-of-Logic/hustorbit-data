@@ -5,19 +5,44 @@
   "competition_id": "bim-graduation-design",
   "edition_id": "bim-graduation-design-catalog",
   "name": "全国高校 BIM 毕业设计创新大赛",
-  "edition": "届次待核实",
+  "edition": "第 12 届（2025—2026 年）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "土木与智能建造",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "面向建筑类相关专业，以建筑信息模型应用和毕业设计项目为主要内容。",
+  "eligibility": "建筑类相关专业在籍学生可参加常规赛道，报名不限年级。同队研究生不超过 2 人，至少 2 名学生隶属报名院系。本科组、专科组分开报名。",
   "topics": [
     "土木与智能建造"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "BIM 毕业设计创新大赛"
+  ],
+  "organizers": [
+    "国际高校 BIM 毕业设计创新大赛组委会"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科组"
+    },
+    {
+      "id": "vocational",
+      "name": "专科组（含中职）"
+    }
+  ],
   "sources": [
+    {
+      "id": "official-2026",
+      "title": "第十二届国际高校 BIM 毕业设计创新大赛通知",
+      "publisher": "国际高校 BIM 毕业设计创新大赛组委会（广州商学院转载）",
+      "url": "https://www.gzcc.edu.cn/sjjxzx/upload/files/2025/11/43e8c575b27dad29.pdf"
+    },
+    {
+      "id": "university-notice",
+      "title": "关于组织参加第十二届全国高校 BIM 毕业设计创新大赛的通知",
+      "publisher": "常州工学院土木建筑工程学院",
+      "url": "https://tjxy.czu.cn/2025/1110/c7425a171049/page.htm"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -47,7 +72,18 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "registration",
+      "stage": "系统报名",
+      "scope": "international",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "university-notice",
+      "opens_at": "2025-09-10T10:00:00+08:00",
+      "closes_at": "2025-11-28T16:00:00+08:00"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-b47",
@@ -107,5 +143,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

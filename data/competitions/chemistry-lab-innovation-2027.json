@@ -11,13 +11,30 @@
   "team_mode": "team",
   "category": "化学与化工",
   "description": "全国届次已确认。华中赛区公告安排于 2027 年 4 月 16 日至 18 日在郑州大学举行。",
-  "eligibility": "按所属赛区及所在学校的选拔通知参加。",
+  "eligibility": "已公开的同届华中赛区选拔材料覆盖各年级化学及相关专业在校本科生。数智化实验赛道每队 3 至 5 人，其余赛道每队 3 人。华科参加办法和截止日期以校内通知为准。",
   "topics": [
     "化学与化工"
   ],
   "aliases": [],
   "organizers": [],
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "new",
+      "name": "新创实验"
+    },
+    {
+      "id": "improved",
+      "name": "改进实验"
+    },
+    {
+      "id": "outreach",
+      "name": "科普实验"
+    },
+    {
+      "id": "digital",
+      "name": "数智化实验"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -72,5 +89,11 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

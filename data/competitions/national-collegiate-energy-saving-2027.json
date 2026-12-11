@@ -11,13 +11,25 @@
   "team_mode": "team",
   "category": "能源与环境",
   "description": "第二十届计划由中南大学承办。各校独立选拔，校方统一报送入选作品。",
-  "eligibility": "学生组队参加校内选拔，华科报名起止以校方通知为准。",
+  "eligibility": "全日制非成人教育的本专科生和在读研究生可组队，每队不超过 7 人、指导教师 1 至 2 名。华科选拔赛报名时间以校方通知为准。",
   "topics": [
     "能源与环境"
   ],
   "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "教育部高等教育司",
+    "教育部高等学校能源动力学科教学指导委员会（受委托举办）"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科生组"
+    },
+    {
+      "id": "graduate",
+      "name": "研究生组"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -113,5 +125,11 @@
         "水利水电工程"
       ]
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

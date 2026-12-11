@@ -5,19 +5,43 @@
   "competition_id": "national-structural-design",
   "edition_id": "national-structural-design-catalog",
   "name": "全国大学生结构设计竞赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 19 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "土木与智能建造",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "本届全国总决赛在内蒙古科技大学举办，参赛队完成结构模型设计、制作、加载测试和现场答辩。",
+  "eligibility": "按竞赛章程，参赛学生为全日制在校本专科生，每项作品最多 3 人。国赛队伍由各赛区推荐。",
   "topics": [
     "土木与智能建造"
   ],
-  "aliases": [],
-  "organizers": [],
+  "aliases": [
+    "结构赛",
+    "全国结构设计竞赛"
+  ],
+  "organizers": [
+    "全国大学生结构设计竞赛委员会"
+  ],
   "tracks": [],
   "sources": [
+    {
+      "id": "rules",
+      "title": "全国大学生结构设计竞赛章程",
+      "publisher": "中国地质大学（武汉）转载",
+      "url": "https://www.cug.edu.cn/__local/5/26/92/32C336C9807AF9E8699CB101CE2_497B5181_EA01.pdf?e=.pdf"
+    },
+    {
+      "id": "hust-result",
+      "title": "华科在第十九届全国大学生结构设计竞赛获一等奖",
+      "publisher": "华中科技大学土木与水利工程学院",
+      "url": "https://civil.hust.edu.cn/info/1361/18402.htm"
+    },
+    {
+      "id": "final-dates",
+      "title": "第十九届全国大学生结构设计竞赛全国总决赛报道",
+      "publisher": "浙江理工大学科技与艺术学院",
+      "url": "https://zs.ky.zstu.edu.cn/info/1016/17791.htm",
+      "published_on": "2026-11-17"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -54,7 +78,19 @@
       "published_on": "2026-09-13"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "national-final",
+      "stage": "全国总决赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "final-dates",
+      "kind": "event",
+      "opens_at": "2026-10-15",
+      "closes_at": "2026-10-18"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-b12",
@@ -147,6 +183,21 @@
       "majors": [
         "水利水电工程"
       ]
+    }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-10-15",
+  "event_end": "2026-10-18",
+  "awards": [
+    {
+      "name": "全国一等奖",
+      "source_id": "hust-result"
     }
   ]
 }

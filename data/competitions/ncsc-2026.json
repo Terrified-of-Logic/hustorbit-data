@@ -11,7 +11,7 @@
   "team_mode": "team",
   "category": "计算机与信息技术",
   "description": "组委会公布多个计算机系统方向，各赛项按专项通知组织报名和提交。",
-  "eligibility": "普通高校学生按赛项章程组队参赛。",
+  "eligibility": "已核实的操作系统设计赛中，内核实现赛道面向全日制在校本专科生，功能挑战赛道也接受全日制在校研究生。其他赛项按其章程报名。",
   "topics": [
     "计算机与信息技术"
   ],
@@ -20,7 +20,16 @@
     "SysY"
   ],
   "organizers": [],
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "os-kernel",
+      "name": "操作系统设计赛·内核实现"
+    },
+    {
+      "id": "os-functions",
+      "name": "操作系统设计赛·功能挑战"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -49,7 +58,19 @@
       "published_on": "2026-09-08"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "os-registration",
+      "stage": "操作系统设计赛报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "edition-notice",
+      "opens_at": "2026-03-18",
+      "closes_at": "2026-05-28",
+      "registration_note": "内核实现和功能挑战适用该项通知，其他专项赛程另定。"
+    }
+  ],
   "recognitions": [
     {
       "id": "cs-2027-b2",
@@ -96,5 +117,11 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

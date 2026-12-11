@@ -5,19 +5,76 @@
   "competition_id": "icbc-fintech",
   "edition_id": "icbc-fintech-catalog",
   "name": "“工行杯”全国大学生金融科技创新大赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 17 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "either",
   "category": "经管与商科",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "围绕金融业务需求发掘问题并提出金融科技方案。学生可独立或组队提交作品。",
+  "eligibility": "提交作品者须具备大学生身份，晋级现场展示时须提交相符的在校证明。每人限参与 1 项作品，组队最多 3 人，成员均须注册。",
   "topics": [
     "经管与商科"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "工行杯"
+  ],
+  "organizers": [
+    "中国工商银行股份有限公司"
+  ],
+  "tracks": [
+    {
+      "id": "technology",
+      "name": "科技金融"
+    },
+    {
+      "id": "green",
+      "name": "绿色金融"
+    },
+    {
+      "id": "inclusive",
+      "name": "普惠金融"
+    },
+    {
+      "id": "pension",
+      "name": "养老金融"
+    },
+    {
+      "id": "digital",
+      "name": "数字金融"
+    },
+    {
+      "id": "safety",
+      "name": "金融安全服务"
+    },
+    {
+      "id": "specialty",
+      "name": "特色金融服务"
+    },
+    {
+      "id": "wealth",
+      "name": "财富管理服务"
+    },
+    {
+      "id": "youth",
+      "name": "青年群体服务"
+    },
+    {
+      "id": "open",
+      "name": "开放创新服务"
+    }
+  ],
   "sources": [
+    {
+      "id": "overview-2026",
+      "title": "第十七届“工行杯”全国大学生金融科技创新大赛介绍",
+      "publisher": "中国工商银行",
+      "url": "https://www.gonghangbei.com/index/Lists/index.html?id=1"
+    },
+    {
+      "id": "guide-2026",
+      "title": "“工行杯”全国大学生金融科技创新大赛赛事指引",
+      "publisher": "中国工商银行",
+      "url": "https://www.gonghangbei.com/sszy.html"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -86,5 +143,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

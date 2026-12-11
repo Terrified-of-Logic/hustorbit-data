@@ -11,7 +11,7 @@
   "team_mode": "team",
   "category": "计算机与信息技术",
   "description": "学校按分配名额统一报名；武汉站于 2026 年 10 月 31 日至 11 月 1 日举办。",
-  "eligibility": "每队由同校 3 名正式队员与 1 名教练或领队组成。",
+  "eligibility": "队员须来自同一高校，每队 3 名正式队员及 1 名教练或领队。2026—2027 区域赛另按首次接受高等教育年份或出生年份、在读状态及历届参赛次数审核资格。规则允许符合条件的选手由教练提交资格延期申请。",
   "topics": [
     "计算机与信息技术"
   ],
@@ -19,7 +19,9 @@
     "ACM-ICPC",
     "国际大学生程序设计竞赛"
   ],
-  "organizers": [],
+  "organizers": [
+    "ICPC"
+  ],
   "tracks": [],
   "sources": [
     {
@@ -68,6 +70,12 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "regional-rules",
+      "title": "ICPC Regionals Rules，2026—2027",
+      "publisher": "ICPC",
+      "url": "https://icpc.global/regionals/rules"
     }
   ],
   "windows": [

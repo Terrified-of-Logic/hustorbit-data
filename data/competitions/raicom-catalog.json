@@ -5,19 +5,53 @@
   "competition_id": "raicom",
   "edition_id": "raicom-catalog",
   "name": "睿抗机器人开发者大赛（RAICOM）",
-  "edition": "届次待核实",
+  "edition": "2026 年",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "机器人与自动化",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "围绕机器人、人工智能和数字技术组织赛项。各赛项的队伍人数与赛制按赛道文件。",
+  "eligibility": "本科生可按赛项组队参加。武科大校内通知同时覆盖该校研究生，华科选拔与各赛项限额请看本校和组委会通知。",
   "topics": [
     "机器人与自动化"
   ],
-  "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "aliases": [
+    "RAICOM",
+    "睿抗"
+  ],
+  "organizers": [
+    "工业和信息化部人才交流中心"
+  ],
+  "tracks": [
+    {
+      "id": "caim",
+      "name": "CAIM 工创"
+    },
+    {
+      "id": "caia",
+      "name": "CAIA 设计"
+    },
+    {
+      "id": "caip",
+      "name": "CAIP 强脑"
+    },
+    {
+      "id": "cair",
+      "name": "CAIR 强体"
+    }
+  ],
   "sources": [
+    {
+      "id": "university-2026",
+      "title": "2026 年睿抗机器人开发者大赛参赛通知",
+      "publisher": "北京科技大学教务处",
+      "url": "https://jwc.ustb.edu.cn/tztg/7a4552245dcb452b987023876778037b.htm"
+    },
+    {
+      "id": "university-eligibility",
+      "title": "关于组织学生参加 2026 年 RAICOM 大赛的通知",
+      "publisher": "武汉科技大学创新创业学院",
+      "url": "https://cxcy.wust.edu.cn/info/1482/12312.htm"
+    },
     {
       "id": "cs-rules-2027",
       "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
@@ -128,5 +162,12 @@
       },
       "publishedYear": 2026
     }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }

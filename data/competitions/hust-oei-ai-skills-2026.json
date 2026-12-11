@@ -10,7 +10,20 @@
   "level": "campus",
   "team_mode": "either",
   "category": "人工智能",
-  "tracks": [],
+  "tracks": [
+    {
+      "id": "individual",
+      "name": "个人参赛"
+    },
+    {
+      "id": "teacher-student",
+      "name": "师生组队"
+    },
+    {
+      "id": "student-team",
+      "name": "学生组队"
+    }
+  ],
   "description": "光电学院内部赛事，征集教学、科研、管理服务和宣传场景的 AI 应用成果。",
   "eligibility": "华中科技大学光学与电子信息学院在校学生及在职教职工。接受个人或组队，队伍不超过 5 人。",
   "aliases": [
@@ -70,5 +83,12 @@
       "closes_at": "2026-12-10T18:00:00+08:00",
       "source_id": "final"
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-12-10"
 }

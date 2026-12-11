@@ -5,19 +5,36 @@
   "competition_id": "biomedical-engineering-design",
   "edition_id": "biomedical-engineering-design-catalog",
   "name": "全国大学生生物医学工程创新设计竞赛",
-  "edition": "届次待核实",
+  "edition": "2026 年（第 11 届）",
   "level": "national",
-  "team_mode": "unknown",
+  "team_mode": "team",
   "category": "医学与健康",
-  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
-  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "description": "面向生物医学工程相关创新设计，经电子材料评审后选拔线下预赛及决赛队伍。",
+  "eligibility": "本科生和研究生均可组队，混合组按队内最高学籍分组。每队最多 5 名学生，配 1 至 2 名指导教师。",
   "topics": [
     "医学与健康"
   ],
   "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "中国生物医学工程学会"
+  ],
+  "tracks": [
+    {
+      "id": "undergraduate",
+      "name": "本科生组"
+    },
+    {
+      "id": "graduate",
+      "name": "研究生组"
+    }
+  ],
   "sources": [
+    {
+      "id": "hust-notice-2026",
+      "title": "关于组织参加第十一届全国大学生生物医学工程创新设计竞赛的通知",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/2292/12084.htm"
+    },
     {
       "id": "aero-rules-2027",
       "title": "2027 届推免奖励项目加分标准",
@@ -52,9 +69,50 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "hust-results",
+      "title": "全国大学生生医工竞赛学子获佳绩",
+      "publisher": "华中科技大学新闻网",
+      "url": "https://news.hust.edu.cn/info/1003/59200.htm",
+      "published_on": "2026-07-22"
     }
   ],
-  "windows": [],
+  "windows": [
+    {
+      "id": "online-registration",
+      "stage": "线上报名",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "hust-notice-2026",
+      "opens_at": "2026-03-15",
+      "closes_at": "2026-04-15",
+      "registration_url": "https://life.hust.edu.cn/info/2292/12084.htm"
+    },
+    {
+      "id": "preliminary-submission",
+      "stage": "预赛电子材料提交",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "hust-notice-2026",
+      "kind": "submission",
+      "opens_at": "2026-05-15",
+      "closes_at": "2026-06-15"
+    },
+    {
+      "id": "national-round",
+      "stage": "线下预赛与决赛",
+      "scope": "national",
+      "entry": false,
+      "verification": "verified",
+      "source_id": "hust-notice-2026",
+      "kind": "event",
+      "opens_at": "2026-07-18",
+      "closes_at": "2026-07-19"
+    }
+  ],
   "recognitions": [
     {
       "id": "aero-2027-c21",
@@ -130,6 +188,29 @@
       "majors": [
         "土木工程"
       ]
+    }
+  ],
+  "edition_year": 2026,
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "event_start": "2026-07-18",
+  "event_end": "2026-07-19",
+  "awards": [
+    {
+      "name": "全国一等奖 10 项",
+      "source_id": "hust-results"
+    },
+    {
+      "name": "全国二等奖 16 项",
+      "source_id": "hust-results"
+    },
+    {
+      "name": "全国三等奖 10 项",
+      "source_id": "hust-results"
     }
   ]
 }

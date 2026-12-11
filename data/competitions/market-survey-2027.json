@@ -10,7 +10,7 @@
   "level": "national",
   "team_mode": "either",
   "description": "本科生先参加知识赛，通过后可由 3 至 5 名学生组队参加实践赛。新公布的实践赛与企业命题材料节点只适用于进阶参赛队伍。",
-  "eligibility": "全日制在校本科生，专业不限。",
+  "eligibility": "华科选拔赛本科组面向全日制在校本科生，专业不限。先以个人身份参加知识赛，通过后组成 3 至 5 人团队参加实践赛。另设研究生组和在华留学生组。",
   "topics": [
     "统计",
     "市场",
@@ -26,6 +26,14 @@
     {
       "id": "undergraduate",
       "name": "本科组"
+    },
+    {
+      "id": "graduate",
+      "name": "研究生组"
+    },
+    {
+      "id": "international-students",
+      "name": "在华留学生组"
     }
   ],
   "sources": [
@@ -166,5 +174,12 @@
       },
       "publishedYear": 2026
     }
-  ]
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
+  ],
+  "category": "经管与商科"
 }

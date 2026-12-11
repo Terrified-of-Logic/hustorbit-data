@@ -11,13 +11,24 @@
   "team_mode": "individual",
   "category": "外国语言与文化",
   "description": "本条记录华科 2026 年报名通知及学生入口，具体参赛组别按学校通告。",
-  "eligibility": "华科学生按学校公告规定选择组别报名。",
+  "eligibility": "本条华科报名公告适用于各年级全日制非英语专业本科生（C 类）和研究生（A 类）。其他组别按对应校内通知。",
   "topics": [
     "外国语言与文化"
   ],
   "aliases": [],
-  "organizers": [],
-  "tracks": [],
+  "organizers": [
+    "全国高等师范院校外语教学与研究协作组"
+  ],
+  "tracks": [
+    {
+      "id": "graduate-a",
+      "name": "A 类·研究生"
+    },
+    {
+      "id": "undergraduate-c",
+      "name": "C 类·非英语专业本科生"
+    }
+  ],
   "sources": [
     {
       "id": "edition-notice",
@@ -167,5 +178,11 @@
         "水利水电工程"
       ]
     }
+  ],
+  "eligible_grades": [
+    "大一",
+    "大二",
+    "大三",
+    "大四"
   ]
 }
