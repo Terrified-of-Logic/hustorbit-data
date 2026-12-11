@@ -33,14 +33,15 @@
       "kind": "recommend",
       "title": "外国语学院2027届本科生推荐免试攻读研究生工作实施办法",
       "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
-      "publication_year": 2026,
-      "publication_date": "2026-09-13",
-      "graduation_year": 2027,
       "attachments": [
+        "《外国语学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施办法》20260913.docx",
         "附件3：2027届外国语学院推荐免试攻读硕士学位研究生奖励加分项目汇总表20260831.xlsx"
       ],
       "status": "local_attachment",
-      "reward_bonus_status": "official_attachment"
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-13"
     }
   ],
   "files": [
@@ -211,15 +212,34 @@
       "major": null,
       "kind": "recommend",
       "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-13",
+      "original_filename": "《外国语学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施办法》20260913.docx",
+      "source_url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "local_path": "外国语学院/院级资料/推免推荐/外国语学院_2027届推免实施办法.docx",
+      "bytes": 24804,
+      "sha256": "bd88c4d0edf5448ba5f6237454019a66135cf6ea92c19217c6b975b59a2afaf3",
+      "document_type": "recommendation_work_plan",
+      "provenance": "official_attachment",
+      "attachment_url": "https://sfl.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1922438694&wbfileid=15646264"
+    },
+    {
+      "school": "外国语学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-13",
       "original_filename": "附件3：2027届外国语学院推荐免试攻读硕士学位研究生奖励加分项目汇总表20260831.xlsx",
       "source_url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
       "local_path": "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx",
       "bytes": 21676,
       "sha256": "a3501bc04c6ecffdc6ba86400536fd58f0973c2714bd8411107d23fe44ea57dd",
-      "publication_year": 2026,
-      "graduation_year": 2027,
       "document_type": "reward_bonus_rules",
-      "provenance": "official_attachment"
+      "provenance": "official_attachment",
+      "attachment_url": "https://sfl.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1922438694&wbfileid=15646267"
     }
   ],
   "plan_major_records": [
@@ -286,9 +306,10 @@
     }
   ],
   "recommendation_files": [
+    "外国语学院/院级资料/推免推荐/外国语学院_2027届推免实施办法.docx",
+    "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx",
     "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免实施办法.docx",
-    "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免奖励加分项目表.xlsx",
-    "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx"
+    "外国语学院/院级资料/推免推荐/外国语学院_2025年发布_2026届推免奖励加分项目表.xlsx"
   ],
   "receiving_policy_files": [
     "外国语学院/院级资料/推免接收/外国语学院（411）2027年接收推荐免试研究生工作细则.pdf"
@@ -313,10 +334,11 @@
     "title": "外国语学院2027届本科生推荐免试攻读研究生工作实施办法",
     "source_url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
     "local_paths": [
+      "外国语学院/院级资料/推免推荐/外国语学院_2027届推免实施办法.docx",
       "外国语学院/院级资料/推免推荐/外国语学院_2027届推免奖励加分项目表.xlsx"
     ],
     "date": "2026-09-13",
     "graduation_year": 2027,
-    "note": "已归档官网附件 3，只适用于学院 2027 届推免口径。"
+    "note": "综合成绩=加权平均成绩+奖励加分，奖励加分最高10分，综合成绩最高99.9分。项目分值见附件3汇总表。办法经2026年8月31日分委员会审议通过。"
   }
 }

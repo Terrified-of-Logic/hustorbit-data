@@ -21,6 +21,20 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "基础医学院",
+      "kind": "recommend",
+      "title": "关于《基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法》的公示",
+      "url": "https://jcyxy.tjmu.edu.cn/info/1573/9987.htm",
+      "attachments": [
+        "1.附件-基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则（盖章版）.pdf"
+      ],
+      "status": "local_attachment",
+      "publication_year": 2026,
+      "reward_bonus_status": "official_attachment",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-14"
     }
   ],
   "files": [
@@ -75,6 +89,23 @@
       "sha256": "89af09d729346b073699e1543ce9a9ee30d0b227e494f453ffc6cd60ede85324",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "基础医学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-14",
+      "original_filename": "1.附件-基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则（盖章版）.pdf",
+      "source_url": "https://jcyxy.tjmu.edu.cn/info/1573/9987.htm",
+      "local_path": "基础医学院/院级资料/推免推荐/基础医学院_2027届推免实施细则及奖励加分项目细则.pdf",
+      "bytes": 2965650,
+      "sha256": "d8fc22914dc15ad6581b4292cb83c41f55c164976a3476f2dedc132620fe3350",
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment",
+      "attachment_url": "https://jcyxy.tjmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1358478195&wbfileid=15646316"
     }
   ],
   "plan_major_records": [
@@ -102,8 +133,21 @@
       ]
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "基础医学院/院级资料/推免推荐/基础医学院_2027届推免实施细则及奖励加分项目细则.pdf"
+  ],
   "receiving_policy_files": [
     "基础医学院/院级资料/推免接收/基础医学院（510）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "official_attachment",
+    "title": "关于《基础医学院2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法》的公示",
+    "source_url": "https://jcyxy.tjmu.edu.cn/info/1573/9987.htm",
+    "local_paths": [
+      "基础医学院/院级资料/推免推荐/基础医学院_2027届推免实施细则及奖励加分项目细则.pdf"
+    ],
+    "date": "2026-09-14",
+    "graduation_year": 2027,
+    "note": "附件为盖章扫描件（无文本层），含实施细则及《基础医学院推荐免试攻读研究生奖励加分项目细则》。综合成绩=加权平均成绩×90%+奖励加分（不超过10分）。落款2026年9月12日。表后分值说明页需人工逐项核对。"
+  }
 }

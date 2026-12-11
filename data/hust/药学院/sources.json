@@ -21,6 +21,18 @@
       ],
       "status": "local_attachment",
       "publication_year": 2026
+    },
+    {
+      "school": "药学院",
+      "kind": "recommend",
+      "title": "药学院2027届本科毕业生推免生名单公示",
+      "url": "https://pharm.tjmu.edu.cn/info/1132/5475.htm",
+      "attachments": [],
+      "status": "official_webpage",
+      "publication_year": 2026,
+      "reward_bonus_status": "referenced_details_missing",
+      "graduation_year": 2027,
+      "publication_date": "2026-09-15"
     }
   ],
   "files": [
@@ -170,6 +182,22 @@
       "sha256": "b0d0a19cb60238be406197d736d76c52724426142b20068ed7db194c39096270",
       "publication_year": 2026,
       "cohort_year": 2026
+    },
+    {
+      "school": "药学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "graduation_year": 2027,
+      "publication_year": 2026,
+      "publication_date": "2026-09-15",
+      "original_filename": null,
+      "source_url": "https://pharm.tjmu.edu.cn/info/1132/5475.htm",
+      "local_path": "药学院/院级资料/推免推荐/药学院_2027届推免奖励加分_官网来源.md",
+      "bytes": 366,
+      "sha256": "a1766f67bd9f7e84e2960047e09228a8b30da2295396c5b30aa255809db730f1",
+      "document_type": "reward_bonus_notice_source",
+      "provenance": "official_webpage_reference"
     }
   ],
   "plan_major_records": [
@@ -213,8 +241,21 @@
       "plan_files": []
     }
   ],
-  "recommendation_files": [],
+  "recommendation_files": [
+    "药学院/院级资料/推免推荐/药学院_2027届推免奖励加分_官网来源.md"
+  ],
   "receiving_policy_files": [
     "药学院/院级资料/推免接收/药学院（514）2027年接收推荐免试研究生工作细则.pdf"
-  ]
+  ],
+  "reward_bonus": {
+    "status": "referenced_details_missing",
+    "title": "药学院2027届本科毕业生推免生名单公示",
+    "source_url": "https://pharm.tjmu.edu.cn/info/1132/5475.htm",
+    "local_paths": [
+      "药学院/院级资料/推免推荐/药学院_2027届推免奖励加分_官网来源.md"
+    ],
+    "date": "2026-09-15",
+    "graduation_year": 2027,
+    "note": "公示引用《药学2027届本科毕业生推荐免试攻读研究生工作细则》，该细则及奖励加分项目暂未在官网公开渠道核实。"
+  }
 }
