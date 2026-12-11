@@ -1,0 +1,44 @@
+{
+  "id": "pol-civil-2027",
+  "college": "土木与水利工程学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-civil-2027",
+      "sourceUrl": "https://civil.hust.edu.cn/info/1323/18364.htm",
+      "section": "二、三，审核入围与推荐条件",
+      "summary": "各专业或方向按重修前的加权成绩前 50% 确定入围。补考或重修后须无不及格项，四年制须完成前三年学分，五年制须完成前四年学分。"
+    },
+    {
+      "sourceId": "pol-civil-2027",
+      "sourceUrl": "https://civil.hust.edu.cn/info/1323/18364.htm",
+      "section": "附件 3，土木与水利学科",
+      "summary": "两学科的综合成绩均在学业加权上加计奖励分的 30%，该增量原则上最多 10 分。"
+    }
+  ],
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-civil-2027-awards",
+    "sourceUrl": "https://civil.hust.edu.cn/info/1323/18364.htm",
+    "section": "附件 3 · 土木与水利工程学院奖励细则"
+  },
+  "rewardNotes": [
+    "竞赛项目及档位须查对应学科附录。同一项目多次获奖取最高项。"
+  ],
+  "rewardRules": [
+    {
+      "code": "T3",
+      "name": "校级科技创新竞赛（土木工程学科）",
+      "summary": "前三奖级分别计 0.8、0.6、0.4 分。"
+    },
+    {
+      "code": "T4",
+      "name": "院级科技创新竞赛（土木工程学科）",
+      "summary": "前三奖级分别计 0.4、0.3、0.2 分。"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "pol-environment-2027",
+  "college": "环境科学与工程学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-environment-2027",
+      "sourceUrl": "https://ese.hust.edu.cn/info/1030/5954.htm",
+      "section": "三、推免条件",
+      "summary": "完成前三年培养方案学分，补考或重修后课程全部通过，学业排名居本年级或专业前半。"
+    },
+    {
+      "sourceId": "pol-environment-2027",
+      "sourceUrl": "https://ese.hust.edu.cn/info/1030/5954.htm",
+      "section": "四、推免考核成绩评定方案",
+      "summary": "学业考核取 HUB 记录的前三学年总加权，使用重修前的首次成绩。思想品德为资格审查项，综合素质另按学院细则评分。"
+    }
+  ],
+  "firstAcademicYears": 3,
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-environment-2027-awards",
+    "sourceUrl": "https://ese.hust.edu.cn/info/1030/5954.htm",
+    "section": "四、综合素质考核"
+  },
+  "rewardNotes": [
+    "竞赛等项目按学院综合素质评分细则审核，实施办法正文未给出逐项奖励分值。"
+  ]
+}

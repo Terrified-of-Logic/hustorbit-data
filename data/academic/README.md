@@ -64,3 +64,7 @@ python3 data/academic/scripts/validate_academic.py
 ## 历史试点
 
 `physics-pilot.json` 保留了 2026-12 的物理普通班试点（160 学分、96 条有代码课程、3 个选修组、9 个必修集中实践）。新数据中对应方案 ID 为 `cur-2026-070201-7a55-standard`，结构已按 v2 重建，二者可用于回归对照。
+
+## 推免规则
+
+各学院核实后的实施细则放在 `policies/`，构建时与物理学院试点一起进入两个目录包。保留实际适用毕业届别和官方来源。计算机学院 2027 届的资料暂用于 2028–2030 届参考，适用期限记录在 `referenceThrough`。给赛事绑定加分条目时，用 `data/competitions` 的稳定赛事 ID，并核对具体比赛与赛段。

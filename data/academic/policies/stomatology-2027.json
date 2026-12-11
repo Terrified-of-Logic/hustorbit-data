@@ -1,0 +1,31 @@
+{
+  "id": "pol-stomatology-2027",
+  "college": "口腔医学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-stomatology-2027",
+      "sourceUrl": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+      "section": "二、评价方案",
+      "summary": "大学期间总平均加权计入综合成绩的 90%，奖励部分计入 10%。"
+    },
+    {
+      "sourceId": "pol-stomatology-2027",
+      "sourceUrl": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+      "section": "三、几点说明",
+      "summary": "要求通过英语四级，专业必修在补考或重修后不得有不及格课程。"
+    }
+  ],
+  "rewardSource": {
+    "sourceId": "pol-stomatology-2027-awards",
+    "sourceUrl": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+    "section": "二、评价方案及校本〔2021〕30号文件"
+  },
+  "rewardNotes": [
+    "奖励分采用百分制。A、B、C 类单项分别最多 10、5、2 分，总计最多 100 分。同一项目只取最高分。"
+  ]
+}

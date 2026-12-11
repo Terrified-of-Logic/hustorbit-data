@@ -1,0 +1,30 @@
+{
+  "id": "pol-economics-2027",
+  "college": "经济学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [
+    "必修",
+    "限选"
+  ],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-economics-2027",
+      "sourceUrl": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "section": "第四章 · 综合评定",
+      "summary": "前三学年重修前的必修和专业选修成绩按学分加权，作为综合成绩的 90%。奖励部分依学院附件和审核材料确定。"
+    }
+  ],
+  "firstAcademicYears": 3,
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-economics-2027-awards",
+    "sourceUrl": "https://eco.hust.edu.cn/info/1004/13335.htm",
+    "section": "附件 · 经济学院奖励加分细则"
+  },
+  "rewardNotes": [
+    "学院附件将 A 级项目按奖励分满分 10 分计，B、C 级上限分别为 5、2 分。认定须核对该届项目范围及材料。"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pol-aero-2027",
+  "college": "航空航天学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-aero-2027",
+      "sourceUrl": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "section": "第三章一，基本条件",
+      "summary": "一般要求排名位于年级或专业前 50%，完成规定学年学分，补考或重修后无不及格，并通过英语四级。"
+    },
+    {
+      "sourceId": "pol-aero-2027",
+      "sourceUrl": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "section": "第三章三，综合成绩",
+      "summary": "HUB 前六学期的首次成绩加权，直接加上经审核的奖励分，无另设笔试或面试。"
+    }
+  ],
+  "firstAcademicYears": 3,
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-aero-2027-awards",
+    "sourceUrl": "https://ae.hust.edu.cn/info/1079/4206.htm",
+    "section": "附件 1 · 航空航天学院奖励项目加分标准"
+  },
+  "rewardNotes": [
+    "A 级全国一等奖或金奖且队内前四位者，奖励总分最多 5 分。其余学生最多 3 分。站内展示部分已对照的赛事，其余项目见附件。"
+  ],
+  "rewardRules": [
+    {
+      "code": "A2",
+      "name": "“挑战杯”全国大学生课外学术科技作品竞赛",
+      "summary": "全国一等奖或金奖前四位计 5 分，其余成员 2 分。全国二、三等奖分别计 2、1.5 分。"
+    },
+    {
+      "code": "A3",
+      "name": "“挑战杯”中国大学生创业计划竞赛",
+      "summary": "全国一等奖或金奖前四位计 5 分，其余成员 2 分。全国二、三等奖分别计 2、1.5 分。",
+      "competitionId": "challenge-cup-venture"
+    },
+    {
+      "code": "B1",
+      "name": "全国大学生数学建模竞赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+      "competitionId": "cumcm"
+    },
+    {
+      "code": "B2",
+      "name": "全国大学生节能减排社会实践与科技竞赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+      "competitionId": "national-collegiate-energy-saving"
+    },
+    {
+      "code": "B3",
+      "name": "中国大学生工程实践与创新能力大赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+      "competitionId": "engineering-practice"
+    },
+    {
+      "code": "B6",
+      "name": "全国大学生物流设计大赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+      "competitionId": "logistics-design"
+    },
+    {
+      "code": "B12",
+      "name": "全国大学生结构设计竞赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。"
+    },
+    {
+      "code": "B13",
+      "name": "全国大学生数学竞赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+      "competitionId": "college-math-contest"
+    },
+    {
+      "code": "B24",
+      "name": "全国大学生市场调查与分析大赛",
+      "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+      "competitionId": "market-survey"
+    },
+    {
+      "code": "Z11",
+      "name": "全国大学生数学建模竞赛湖北赛区",
+      "summary": "湖北省一、二、三等奖分别计 1.5、1、0.5 分。同一赛事省赛与国赛只计最高项。",
+      "competitionId": "cumcm"
+    },
+    {
+      "code": "Z12",
+      "name": "全国大学生数学竞赛湖北赛区",
+      "summary": "湖北省一、二、三等奖分别计 1.5、1、0.5 分。同一赛事省赛与国赛只计最高项。",
+      "competitionId": "college-math-contest"
+    }
+  ]
+}

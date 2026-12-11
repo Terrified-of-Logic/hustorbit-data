@@ -412747,6 +412747,870 @@
         "“限选”在本条仅表示原文所称的专业选修。两位小数是页面展示精度，学院原文未规定计算舍入。",
         "此口径仅供 2027 届查询，与 2026 级培养方案分开匹配。"
       ]
+    },
+    {
+      "id": "pol-aero-2027",
+      "college": "航空航天学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-aero-2027",
+          "sourceUrl": "https://ae.hust.edu.cn/info/1079/4206.htm",
+          "section": "第三章一，基本条件",
+          "summary": "一般要求排名位于年级或专业前 50%，完成规定学年学分，补考或重修后无不及格，并通过英语四级。"
+        },
+        {
+          "sourceId": "pol-aero-2027",
+          "sourceUrl": "https://ae.hust.edu.cn/info/1079/4206.htm",
+          "section": "第三章三，综合成绩",
+          "summary": "HUB 前六学期的首次成绩加权，直接加上经审核的奖励分，无另设笔试或面试。"
+        }
+      ],
+      "firstAcademicYears": 3,
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-aero-2027-awards",
+        "sourceUrl": "https://ae.hust.edu.cn/info/1079/4206.htm",
+        "section": "附件 1 · 航空航天学院奖励项目加分标准"
+      },
+      "rewardNotes": [
+        "A 级全国一等奖或金奖且队内前四位者，奖励总分最多 5 分。其余学生最多 3 分。站内展示部分已对照的赛事，其余项目见附件。"
+      ],
+      "rewardRules": [
+        {
+          "code": "A2",
+          "name": "“挑战杯”全国大学生课外学术科技作品竞赛",
+          "summary": "全国一等奖或金奖前四位计 5 分，其余成员 2 分。全国二、三等奖分别计 2、1.5 分。"
+        },
+        {
+          "code": "A3",
+          "name": "“挑战杯”中国大学生创业计划竞赛",
+          "summary": "全国一等奖或金奖前四位计 5 分，其余成员 2 分。全国二、三等奖分别计 2、1.5 分。",
+          "competitionId": "challenge-cup-venture"
+        },
+        {
+          "code": "B1",
+          "name": "全国大学生数学建模竞赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+          "competitionId": "cumcm"
+        },
+        {
+          "code": "B2",
+          "name": "全国大学生节能减排社会实践与科技竞赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+          "competitionId": "national-collegiate-energy-saving"
+        },
+        {
+          "code": "B3",
+          "name": "中国大学生工程实践与创新能力大赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+          "competitionId": "engineering-practice"
+        },
+        {
+          "code": "B6",
+          "name": "全国大学生物流设计大赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+          "competitionId": "logistics-design"
+        },
+        {
+          "code": "B12",
+          "name": "全国大学生结构设计竞赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。"
+        },
+        {
+          "code": "B13",
+          "name": "全国大学生数学竞赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+          "competitionId": "college-math-contest"
+        },
+        {
+          "code": "B24",
+          "name": "全国大学生市场调查与分析大赛",
+          "summary": "全国团体一等奖或金奖前三位计 2 分，其余 1.5 分。团体二、三等奖分别计 1.5、1 分。个人奖按一至三等奖计 2、1.5、1 分。",
+          "competitionId": "market-survey"
+        },
+        {
+          "code": "Z11",
+          "name": "全国大学生数学建模竞赛湖北赛区",
+          "summary": "湖北省一、二、三等奖分别计 1.5、1、0.5 分。同一赛事省赛与国赛只计最高项。",
+          "competitionId": "cumcm"
+        },
+        {
+          "code": "Z12",
+          "name": "全国大学生数学竞赛湖北赛区",
+          "summary": "湖北省一、二、三等奖分别计 1.5、1、0.5 分。同一赛事省赛与国赛只计最高项。",
+          "competitionId": "college-math-contest"
+        }
+      ]
+    },
+    {
+      "id": "pol-civil-2027",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-civil-2027",
+          "sourceUrl": "https://civil.hust.edu.cn/info/1323/18364.htm",
+          "section": "二、三，审核入围与推荐条件",
+          "summary": "各专业或方向按重修前的加权成绩前 50% 确定入围。补考或重修后须无不及格项，四年制须完成前三年学分，五年制须完成前四年学分。"
+        },
+        {
+          "sourceId": "pol-civil-2027",
+          "sourceUrl": "https://civil.hust.edu.cn/info/1323/18364.htm",
+          "section": "附件 3，土木与水利学科",
+          "summary": "两学科的综合成绩均在学业加权上加计奖励分的 30%，该增量原则上最多 10 分。"
+        }
+      ],
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-civil-2027-awards",
+        "sourceUrl": "https://civil.hust.edu.cn/info/1323/18364.htm",
+        "section": "附件 3 · 土木与水利工程学院奖励细则"
+      },
+      "rewardNotes": [
+        "竞赛项目及档位须查对应学科附录。同一项目多次获奖取最高项。"
+      ],
+      "rewardRules": [
+        {
+          "code": "T3",
+          "name": "校级科技创新竞赛（土木工程学科）",
+          "summary": "前三奖级分别计 0.8、0.6、0.4 分。"
+        },
+        {
+          "code": "T4",
+          "name": "院级科技创新竞赛（土木工程学科）",
+          "summary": "前三奖级分别计 0.4、0.3、0.2 分。"
+        }
+      ]
+    },
+    {
+      "id": "pol-cs-2025",
+      "college": "计算机科学与技术学院",
+      "cohort": 2025,
+      "status": "published",
+      "includedCategories": [
+        "必修",
+        "限选",
+        "任选"
+      ],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-cs-2025",
+          "sourceUrl": "https://cs.hust.edu.cn/info/1438/4316.htm",
+          "section": "三、推免生推荐条件",
+          "summary": "前三年培养方案学分要求须达标，补考或重修后不得有未通过课程。普通班加权 80 分以上且排名前半，卓越工程师班适用 80 分门槛，本硕博班有单独规定。须通过英语四级。"
+        },
+        {
+          "sourceId": "pol-cs-2025",
+          "sourceUrl": "https://cs.hust.edu.cn/info/1438/4316.htm",
+          "section": "四、推免生选拔方法",
+          "summary": "专业必修和选修的重修前加权占 90%。CSP 与奖励分合计最多 10 分。2025 届 CSP 取规定截至 2024 年 7 月 31 日的最高成绩，超过 150 分部分按 1% 计入。"
+        }
+      ],
+      "firstAcademicYears": 3,
+      "retake": "采用首次修读成绩",
+      "includedModuleIds": [
+        "discipline",
+        "core",
+        "professional-electives"
+      ],
+      "rewardSource": {
+        "sourceId": "pol-cs-2025-awards",
+        "sourceUrl": "https://cs.hust.edu.cn/info/1438/4316.htm",
+        "section": "2021 级奖励加分细则（适用 2025 届）"
+      }
+    },
+    {
+      "id": "pol-cs-2027",
+      "college": "计算机科学与技术学院",
+      "cohort": 2027,
+      "referenceThrough": 2030,
+      "status": "published",
+      "includedCategories": [
+        "必修",
+        "限选",
+        "任选"
+      ],
+      "includedModuleIds": [
+        "discipline",
+        "core",
+        "professional-electives"
+      ],
+      "firstAcademicYears": 3,
+      "retake": "采用首次修读成绩",
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "cs-selection-2027",
+          "section": "三、推免生推荐条件",
+          "sourceUrl": "https://cs.hust.edu.cn/info/1438/6139.htm",
+          "summary": "申请人须完成前三年培养计划学分，补考或重修后无不及格，学业加权达到文件所列 80 分门槛，并通过英语四级。普通班需排在年级或专业前 50%，实验班依据各自规定。",
+          "page": 3
+        },
+        {
+          "sourceId": "cs-selection-2027",
+          "section": "四、推免生选拔方法",
+          "sourceUrl": "https://cs.hust.edu.cn/info/1438/6139.htm",
+          "summary": "综合成绩由两部分相加。专业必修及选修的首次成绩按学分加权后乘以 0.9。另一部分为 CSP 与奖励分，二者合计最多 10 分。",
+          "page": 4
+        },
+        {
+          "sourceId": "cs-selection-2027",
+          "section": "四、CSP 成绩",
+          "sourceUrl": "https://cs.hust.edu.cn/info/1438/6139.htm",
+          "summary": "2027 届采用规定截止日前的最高 CSP 分数，截止日为 2026 年 7 月 31 日。以 150 为起点，超过的部分乘 0.01，低于起点计 0。",
+          "page": 4
+        },
+        {
+          "sourceId": "cs-selection-2027",
+          "section": "五、六，推荐名额",
+          "sourceUrl": "https://cs.hust.edu.cn/info/1438/6139.htm",
+          "summary": "2027 届共 188 个推荐名额，其中专项 47 个。各专业和实验班的分配见原文。",
+          "page": 4
+        }
+      ],
+      "rewardSource": {
+        "sourceId": "cs-rewards-2027",
+        "section": "计算机学院奖励加分细则（2023 级，适用 2027 届）",
+        "sourceUrl": "https://cs.hust.edu.cn/info/1438/6139.htm"
+      },
+      "rewardNotes": [
+        "非 A 类比赛从成员第 4 位起，每后移一位扣 0.2 分。A 类从第 9 位起按同样步长递减。",
+        "以其他学校团队名义参赛获得的奖励不计分。最终分数由学院审核。"
+      ],
+      "rewardRules": [
+        {
+          "code": "A1",
+          "name": "中国国际大学生创新大赛",
+          "summary": "全国金、银、铜奖的前 4 位依次加 10、2、2 分，三个奖级的第 5–8 位均加 2 分。省级金、银奖前 8 位分别加 1.5、1 分。允许按赛道叠加。",
+          "competitionId": "china-college-innovation"
+        },
+        {
+          "code": "A2",
+          "name": "“挑战杯”全国大学生课外学术科技作品竞赛",
+          "summary": "全国一、二、三等奖的前 4 位依次加 10、2、2 分，三个奖级的第 5–8 位均加 2 分。省级一、二等奖前 8 位分别加 1.5、1 分。允许按赛道叠加。"
+        },
+        {
+          "code": "A3",
+          "name": "“挑战杯”中国大学生创业计划竞赛",
+          "summary": "全国一、二、三等奖的前 4 位依次加 10、2、2 分，三个奖级的第 5–8 位均加 2 分。省级一、二等奖前 8 位分别加 1.5、1 分。允许按赛道叠加。",
+          "competitionId": "challenge-cup-venture"
+        },
+        {
+          "code": "B1",
+          "name": "ACM-ICPC国际大学生程序设计竞赛",
+          "summary": "区域赛金、银、铜分别计 5、3、2 分，邀请赛分别计 3、2、1 分，省赛金、银分别计 0.8、0.5 分。只取最高项。"
+        },
+        {
+          "code": "B2",
+          "name": "全国大学生计算机系统能力大赛",
+          "summary": "全国一、二、三等奖分别计 5、3、2 分，优胜奖 1 分。区域或省级一、二等奖依次为 0.8、0.5 分，OceanBase 进入前 50 名为 1 分。不同赛道可以累计。"
+        },
+        {
+          "code": "B3",
+          "name": "蓝桥杯全国软件和信息技术专业人才大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。可累计不同赛道的分数，软件赛内部不同赛道之间只计一项。"
+        },
+        {
+          "code": "B4",
+          "name": "百度之星·程序设计大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B5",
+          "name": "“中国软件杯”大学生软件设计大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B6",
+          "name": "全球校园人工智能算法精英大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。不同赛道允许累计。"
+        },
+        {
+          "code": "B7",
+          "name": "中国机器人及人工智能大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B8",
+          "name": "全国大学生物联网设计竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B9",
+          "name": "全国大学生信息安全竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。不同赛道允许累计。"
+        },
+        {
+          "code": "B10",
+          "name": "全国大学生信息安全与对抗技术竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。不同赛道允许累计。"
+        },
+        {
+          "code": "B11",
+          "name": "睿抗机器人开发者大赛（RAICOM）",
+          "summary": "CAIP 个人赛一、二、三等奖分别计 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。CAIP 团队赛及其他计算机相关赛道的一、二、三等奖分别计 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。不同赛道允许累计。"
+        },
+        {
+          "code": "B12",
+          "name": "中国高校计算机大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。可累计不同赛道，普及赛计 0 分。"
+        },
+        {
+          "code": "B13",
+          "name": "华为ICT大赛",
+          "summary": "全球赛计 5 分。全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。不同赛道可累计。"
+        },
+        {
+          "code": "B14",
+          "name": "全国大学生机器人大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。不同赛道允许累计。"
+        },
+        {
+          "code": "B15",
+          "name": "中国大学生服务外包创新创业大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B16",
+          "name": "中国大学生计算机设计大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B17",
+          "name": "全国大学生嵌入式芯片与系统设计竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "embedded-chip-design"
+        },
+        {
+          "code": "B18",
+          "name": "“大唐杯”全国大学生新一代信息通信技术大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B19",
+          "name": "中国机器人大赛暨RoboCup机器人世界杯中国赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B20",
+          "name": "全国大学生光电设计竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B21",
+          "name": "全国大学生集成电路创新创业大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B22",
+          "name": "微软\"创新杯\"全球学生大赛",
+          "summary": "全球赛计 5 分。全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B23",
+          "name": "中美青年创客大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B24",
+          "name": "中国大学生工程实践与创新能力大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "engineering-practice"
+        },
+        {
+          "code": "B25",
+          "name": "全国大学生智能汽车竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B26",
+          "name": "中国高校智能机器人创意大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B27",
+          "name": "全国大学生数学建模竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "cumcm"
+        },
+        {
+          "code": "B28",
+          "name": "全国大学生数学竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "college-math-contest"
+        },
+        {
+          "code": "B29",
+          "name": "外研社全国大学生英语系列赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B30",
+          "name": "“21世纪杯”全国英语演讲比赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B31",
+          "name": "全国大学生外语能力大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "fltrp-ucc"
+        },
+        {
+          "code": "B32",
+          "name": "全国大学生电子商务“创新、创意及创业”挑战赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B33",
+          "name": "全国三维数字化创新设计大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "national-3d-design"
+        },
+        {
+          "code": "B34",
+          "name": "“西门子杯”中国智能制造挑战赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B35",
+          "name": "全国大学生生命科学竞赛（CULSC）",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "national-collegiate-life-sciences"
+        },
+        {
+          "code": "B36",
+          "name": "全国大学生电子设计竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B37",
+          "name": "全国大学生机械创新设计大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B38",
+          "name": "“学创杯”全国大学生创业综合模拟大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "startup-simulation"
+        },
+        {
+          "code": "B39",
+          "name": "全国大学生创新发明大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B40",
+          "name": "“工行杯”全国大学生金融科技创新大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B41",
+          "name": "全国大学生统计建模大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B42",
+          "name": "全国大学生医学创新大赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。",
+          "competitionId": "medical-innovation"
+        },
+        {
+          "code": "B43",
+          "name": "全国大学生数字媒体科技作品及创意竞赛",
+          "summary": "全国一、二、三等奖依次为 4、2、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "B44",
+          "name": "参军入伍",
+          "summary": "三等功及更高等次或获得优秀士兵称号计 4 分。其他入伍情况计 1 分。"
+        },
+        {
+          "code": "B45",
+          "name": "国际或国家级重要体育赛事",
+          "summary": "符合赛事范围的金、银、铜奖分别计 4、2、1 分。"
+        },
+        {
+          "code": "B46",
+          "name": "曾赴学校官方认可的国际组织实习",
+          "summary": "学校国际交流处公派至学校认可的国际组织实习计 4 分。认可组织示例见原表。"
+        },
+        {
+          "code": "B47",
+          "name": "第一作者发表计算机学科相关学术论文(华科第一作者)",
+          "summary": "CCF A、B、C 类论文分别计 5、4、2 分，最多计两篇，共同第一作者平均分配。须以华科为第一作者单位，学生与其他作者之间无亲属关系。会议论文仅计正式发表的长文，排除短文、演示、简报、摘要及附属研讨会论文。"
+        },
+        {
+          "code": "B48",
+          "name": "全国大学生创新创业训练计划年会展示",
+          "summary": "项目负责人计 5 分，组员第 1 位计 2 分，第 2、3 位各计 1 分。"
+        },
+        {
+          "code": "B49",
+          "name": "国家级大学生创新创业训练计划重点支持领域项目",
+          "summary": "项目负责人计 4 分，组员第 1 位计 1 分，第 2、3 位各计 0.5 分。"
+        },
+        {
+          "code": "C1",
+          "name": "国家级大学生创新创业训练计划项目",
+          "summary": "项目负责人计 1 分，组员第 1 位计 0.5 分，第 2、3 位各计 0.25 分。"
+        },
+        {
+          "code": "C2",
+          "name": "全国计算机技术与软件专业技术资格（水平）考试",
+          "summary": "通过高级资格考试计 2 分。"
+        },
+        {
+          "code": "C3",
+          "name": "美国大学生数学建模竞赛",
+          "summary": "O、F、M、H 四档依次计 2、1.5、1、0.5 分。"
+        },
+        {
+          "code": "C4",
+          "name": "全国大学生英语竞赛",
+          "summary": "一、二、三等奖分别计 2、1.5、1 分。",
+          "competitionId": "neccs"
+        },
+        {
+          "code": "C5",
+          "name": "全国大学英语四六级考试口语考试",
+          "summary": "六级口语优秀计 0.8 分，四级口语优秀计 0.5 分，只计最高项。"
+        },
+        {
+          "code": "C6",
+          "name": "国家级或国际级文艺类比赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C7",
+          "name": "国家级或国际级体育类竞赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C8",
+          "name": "湖北省大学生社会调查大赛",
+          "summary": "省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C9",
+          "name": "思政类荣誉",
+          "summary": "国家级、省级和校级荣誉分别计 2、1、0.5 分，只取最高项。各级具体可计荣誉见原表。"
+        },
+        {
+          "code": "C10",
+          "name": "世界大学生超级计算机竞赛(包括 ASC、 SC 、ISC)",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C11",
+          "name": "国产CPU并行应用挑战赛（CPC）",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C12",
+          "name": "全国并行应用挑战赛（PAC）",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C13",
+          "name": "ACM中国国际并行计算挑战赛（IPCC）",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C14",
+          "name": "大学生RDMA编程挑战赛（RDMA）",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C15",
+          "name": "华为软件精英挑战赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C16",
+          "name": "全国大学生信息存储竞赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。优胜奖按省级一等奖处理。"
+        },
+        {
+          "code": "C17",
+          "name": "CCF大学生系统与程序设计竞赛（CCSP）",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级奖项计 0 分。"
+        },
+        {
+          "code": "C18",
+          "name": "中国大学生程序设计竞赛（CCPC)",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级奖项计 0 分。"
+        },
+        {
+          "code": "C19",
+          "name": "中国软件开源创新大赛",
+          "summary": "全国前三等奖或金、银、铜奖分别计 2、1、0.5 分。省级奖项计 0 分。"
+        },
+        {
+          "code": "C20",
+          "name": "集成电路EDA设计精英挑战赛",
+          "summary": "全国前三等奖或金、银、铜奖分别计 2、1、0.5 分。省级奖项计 0 分。"
+        },
+        {
+          "code": "C21",
+          "name": "鲲鹏创新应用大赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C22",
+          "name": "昇腾AI创新大赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C23",
+          "name": "HarmonyOS创新赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        },
+        {
+          "code": "C24",
+          "name": "华为开发者大赛",
+          "summary": "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。"
+        }
+      ]
+    },
+    {
+      "id": "pol-economics-2027",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [
+        "必修",
+        "限选"
+      ],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-economics-2027",
+          "sourceUrl": "https://eco.hust.edu.cn/info/1004/13335.htm",
+          "section": "第四章 · 综合评定",
+          "summary": "前三学年重修前的必修和专业选修成绩按学分加权，作为综合成绩的 90%。奖励部分依学院附件和审核材料确定。"
+        }
+      ],
+      "firstAcademicYears": 3,
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-economics-2027-awards",
+        "sourceUrl": "https://eco.hust.edu.cn/info/1004/13335.htm",
+        "section": "附件 · 经济学院奖励加分细则"
+      },
+      "rewardNotes": [
+        "学院附件将 A 级项目按奖励分满分 10 分计，B、C 级上限分别为 5、2 分。认定须核对该届项目范围及材料。"
+      ]
+    },
+    {
+      "id": "pol-environment-2027",
+      "college": "环境科学与工程学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-environment-2027",
+          "sourceUrl": "https://ese.hust.edu.cn/info/1030/5954.htm",
+          "section": "三、推免条件",
+          "summary": "完成前三年培养方案学分，补考或重修后课程全部通过，学业排名居本年级或专业前半。"
+        },
+        {
+          "sourceId": "pol-environment-2027",
+          "sourceUrl": "https://ese.hust.edu.cn/info/1030/5954.htm",
+          "section": "四、推免考核成绩评定方案",
+          "summary": "学业考核取 HUB 记录的前三学年总加权，使用重修前的首次成绩。思想品德为资格审查项，综合素质另按学院细则评分。"
+        }
+      ],
+      "firstAcademicYears": 3,
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-environment-2027-awards",
+        "sourceUrl": "https://ese.hust.edu.cn/info/1030/5954.htm",
+        "section": "四、综合素质考核"
+      },
+      "rewardNotes": [
+        "竞赛等项目按学院综合素质评分细则审核，实施办法正文未给出逐项奖励分值。"
+      ]
+    },
+    {
+      "id": "pol-law-2023",
+      "college": "法学院",
+      "cohort": 2023,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-law-2023",
+          "sourceUrl": "https://law.hust.edu.cn/info/1022/4794.htm",
+          "section": "六、推免生综合成绩",
+          "summary": "以重修前课程的学分加权为学业成绩，学业与奖励分分别按 90% 和 10% 计入综合成绩。"
+        }
+      ],
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-law-2023-awards",
+        "sourceUrl": "https://law.hust.edu.cn/info/1022/4794.htm",
+        "section": "附 3 · 学校奖励加分细则"
+      },
+      "rewardNotes": [
+        "同一项内存在多项获奖时原则上仅选一项计入。"
+      ]
+    },
+    {
+      "id": "pol-law-2027",
+      "college": "法学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-law-2027",
+          "sourceUrl": "https://law.hust.edu.cn/info/1052/6122.htm",
+          "section": "四、推免生推荐条件",
+          "summary": "学业加权排名进入本年级或专业前 50%，并通过英语四级。"
+        },
+        {
+          "sourceId": "pol-law-2027",
+          "sourceUrl": "https://law.hust.edu.cn/info/1052/6122.htm",
+          "section": "六、推免生综合成绩",
+          "summary": "学业加权取重修前成绩。综合评价中，加权平均成绩权重为 90%，奖励分权重为 10%。"
+        }
+      ],
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-law-2027-awards",
+        "sourceUrl": "https://law.hust.edu.cn/info/1052/6122.htm",
+        "section": "附 2 · 学校奖励加分细则"
+      },
+      "rewardNotes": [
+        "院方核验原始证明。按第六节，奖励部分原则上限于综合成绩的 10%，超过时按个人加权平均成绩的 10% 处理。"
+      ]
+    },
+    {
+      "id": "pol-life-2027",
+      "college": "生命科学与技术学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-life-2027",
+          "sourceUrl": "https://life.hust.edu.cn/info/1849/12636.htm",
+          "section": "二、推免生要求",
+          "summary": "前三年培养方案学分达标，补考或重修后课程均通过，学业加权排在本年级或专业前半。"
+        },
+        {
+          "sourceId": "pol-life-2027",
+          "sourceUrl": "https://life.hust.edu.cn/info/1849/12636.htm",
+          "section": "三、综合成绩",
+          "summary": "用前三年首次修读形成的加权平均成绩，加上经审核奖励分的 30%。正文注明奖励分不超过 10 分。"
+        }
+      ],
+      "firstAcademicYears": 3,
+      "retake": "采用首次修读成绩",
+      "rewardSource": {
+        "sourceId": "pol-life-2027-awards",
+        "sourceUrl": "https://life.hust.edu.cn/info/1849/12636.htm",
+        "section": "附件 · 生命科学与技术学院本科生免试攻读研究生奖励加分细则"
+      },
+      "rewardNotes": [
+        "附件允许同系列不同等级赛事的分数累计。部分项目另有队内排名条件，站内列出已核对的条目。"
+      ],
+      "rewardRules": [
+        {
+          "code": "A3",
+          "name": "“挑战杯”中国大学生创业计划竞赛",
+          "summary": "全国一、二、三等奖的表列基准分别为 10、5、2 分。个人实得按附件中的团体成员规则核定。",
+          "competitionId": "challenge-cup-venture"
+        },
+        {
+          "code": "B1",
+          "name": "全国大学生数学建模竞赛",
+          "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+          "competitionId": "cumcm"
+        },
+        {
+          "code": "B2",
+          "name": "全国大学生节能减排社会实践与科技竞赛",
+          "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+          "competitionId": "national-collegiate-energy-saving"
+        },
+        {
+          "code": "B3",
+          "name": "中国大学生工程实践与创新能力大赛",
+          "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+          "competitionId": "engineering-practice"
+        },
+        {
+          "code": "B6",
+          "name": "全国大学生物流设计大赛",
+          "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+          "competitionId": "logistics-design"
+        },
+        {
+          "code": "B12",
+          "name": "全国大学生结构设计竞赛",
+          "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。"
+        },
+        {
+          "code": "B13",
+          "name": "全国大学生数学竞赛",
+          "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+          "competitionId": "college-math-contest"
+        }
+      ]
+    },
+    {
+      "id": "pol-stomatology-2027",
+      "college": "口腔医学院",
+      "cohort": 2027,
+      "status": "published",
+      "includedCategories": [],
+      "precision": 2,
+      "verifiedAt": "2026-12-11",
+      "clauses": [
+        {
+          "sourceId": "pol-stomatology-2027",
+          "sourceUrl": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+          "section": "二、评价方案",
+          "summary": "大学期间总平均加权计入综合成绩的 90%，奖励部分计入 10%。"
+        },
+        {
+          "sourceId": "pol-stomatology-2027",
+          "sourceUrl": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+          "section": "三、几点说明",
+          "summary": "要求通过英语四级，专业必修在补考或重修后不得有不及格课程。"
+        }
+      ],
+      "rewardSource": {
+        "sourceId": "pol-stomatology-2027-awards",
+        "sourceUrl": "https://stomatology.hust.edu.cn/info/1034/3241.htm",
+        "section": "二、评价方案及校本〔2021〕30号文件"
+      },
+      "rewardNotes": [
+        "奖励分采用百分制。A、B、C 类单项分别最多 10、5、2 分，总计最多 100 分。同一项目只取最高分。"
+      ]
     }
   ]
 }

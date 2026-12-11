@@ -1117,6 +1117,8 @@ def main() -> int:
             policies = json.loads(pilot.read_text(encoding="utf-8")).get("policies", [])
         except Exception:
             policies = []
+    for path in sorted((OUT / "policies").glob("*.json")):
+        policies.append(json.loads(path.read_text(encoding="utf-8")))
 
     bundle = {"schemaVersion": 2, "curricula": built, "policies": policies}
     (OUT / "bundle.json").write_text(json.dumps(bundle, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

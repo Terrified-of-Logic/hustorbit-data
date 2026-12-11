@@ -1,0 +1,32 @@
+{
+  "id": "pol-law-2027",
+  "college": "法学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-law-2027",
+      "sourceUrl": "https://law.hust.edu.cn/info/1052/6122.htm",
+      "section": "四、推免生推荐条件",
+      "summary": "学业加权排名进入本年级或专业前 50%，并通过英语四级。"
+    },
+    {
+      "sourceId": "pol-law-2027",
+      "sourceUrl": "https://law.hust.edu.cn/info/1052/6122.htm",
+      "section": "六、推免生综合成绩",
+      "summary": "学业加权取重修前成绩。综合评价中，加权平均成绩权重为 90%，奖励分权重为 10%。"
+    }
+  ],
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-law-2027-awards",
+    "sourceUrl": "https://law.hust.edu.cn/info/1052/6122.htm",
+    "section": "附 2 · 学校奖励加分细则"
+  },
+  "rewardNotes": [
+    "院方核验原始证明。按第六节，奖励部分原则上限于综合成绩的 10%，超过时按个人加权平均成绩的 10% 处理。"
+  ]
+}

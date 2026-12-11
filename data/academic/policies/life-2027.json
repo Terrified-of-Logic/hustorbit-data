@@ -1,0 +1,76 @@
+{
+  "id": "pol-life-2027",
+  "college": "生命科学与技术学院",
+  "cohort": 2027,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-life-2027",
+      "sourceUrl": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "section": "二、推免生要求",
+      "summary": "前三年培养方案学分达标，补考或重修后课程均通过，学业加权排在本年级或专业前半。"
+    },
+    {
+      "sourceId": "pol-life-2027",
+      "sourceUrl": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "section": "三、综合成绩",
+      "summary": "用前三年首次修读形成的加权平均成绩，加上经审核奖励分的 30%。正文注明奖励分不超过 10 分。"
+    }
+  ],
+  "firstAcademicYears": 3,
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-life-2027-awards",
+    "sourceUrl": "https://life.hust.edu.cn/info/1849/12636.htm",
+    "section": "附件 · 生命科学与技术学院本科生免试攻读研究生奖励加分细则"
+  },
+  "rewardNotes": [
+    "附件允许同系列不同等级赛事的分数累计。部分项目另有队内排名条件，站内列出已核对的条目。"
+  ],
+  "rewardRules": [
+    {
+      "code": "A3",
+      "name": "“挑战杯”中国大学生创业计划竞赛",
+      "summary": "全国一、二、三等奖的表列基准分别为 10、5、2 分。个人实得按附件中的团体成员规则核定。",
+      "competitionId": "challenge-cup-venture"
+    },
+    {
+      "code": "B1",
+      "name": "全国大学生数学建模竞赛",
+      "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+      "competitionId": "cumcm"
+    },
+    {
+      "code": "B2",
+      "name": "全国大学生节能减排社会实践与科技竞赛",
+      "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+      "competitionId": "national-collegiate-energy-saving"
+    },
+    {
+      "code": "B3",
+      "name": "中国大学生工程实践与创新能力大赛",
+      "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+      "competitionId": "engineering-practice"
+    },
+    {
+      "code": "B6",
+      "name": "全国大学生物流设计大赛",
+      "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+      "competitionId": "logistics-design"
+    },
+    {
+      "code": "B12",
+      "name": "全国大学生结构设计竞赛",
+      "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。"
+    },
+    {
+      "code": "B13",
+      "name": "全国大学生数学竞赛",
+      "summary": "集体奖仅纳入全国一等奖或金奖前三位，个人奖限全国一等奖或金奖。计分核对附件 1。",
+      "competitionId": "college-math-contest"
+    }
+  ]
+}

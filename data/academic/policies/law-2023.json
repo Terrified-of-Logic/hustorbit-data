@@ -1,0 +1,26 @@
+{
+  "id": "pol-law-2023",
+  "college": "法学院",
+  "cohort": 2023,
+  "status": "published",
+  "includedCategories": [],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-law-2023",
+      "sourceUrl": "https://law.hust.edu.cn/info/1022/4794.htm",
+      "section": "六、推免生综合成绩",
+      "summary": "以重修前课程的学分加权为学业成绩，学业与奖励分分别按 90% 和 10% 计入综合成绩。"
+    }
+  ],
+  "retake": "采用首次修读成绩",
+  "rewardSource": {
+    "sourceId": "pol-law-2023-awards",
+    "sourceUrl": "https://law.hust.edu.cn/info/1022/4794.htm",
+    "section": "附 3 · 学校奖励加分细则"
+  },
+  "rewardNotes": [
+    "同一项内存在多项获奖时原则上仅选一项计入。"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "pol-cs-2025",
+  "college": "计算机科学与技术学院",
+  "cohort": 2025,
+  "status": "published",
+  "includedCategories": [
+    "必修",
+    "限选",
+    "任选"
+  ],
+  "precision": 2,
+  "verifiedAt": "2026-12-11",
+  "clauses": [
+    {
+      "sourceId": "pol-cs-2025",
+      "sourceUrl": "https://cs.hust.edu.cn/info/1438/4316.htm",
+      "section": "三、推免生推荐条件",
+      "summary": "前三年培养方案学分要求须达标，补考或重修后不得有未通过课程。普通班加权 80 分以上且排名前半，卓越工程师班适用 80 分门槛，本硕博班有单独规定。须通过英语四级。"
+    },
+    {
+      "sourceId": "pol-cs-2025",
+      "sourceUrl": "https://cs.hust.edu.cn/info/1438/4316.htm",
+      "section": "四、推免生选拔方法",
+      "summary": "专业必修和选修的重修前加权占 90%。CSP 与奖励分合计最多 10 分。2025 届 CSP 取规定截至 2024 年 7 月 31 日的最高成绩，超过 150 分部分按 1% 计入。"
+    }
+  ],
+  "firstAcademicYears": 3,
+  "retake": "采用首次修读成绩",
+  "includedModuleIds": [
+    "discipline",
+    "core",
+    "professional-electives"
+  ],
+  "rewardSource": {
+    "sourceId": "pol-cs-2025-awards",
+    "sourceUrl": "https://cs.hust.edu.cn/info/1438/4316.htm",
+    "section": "2021 级奖励加分细则（适用 2025 届）"
+  }
+}
