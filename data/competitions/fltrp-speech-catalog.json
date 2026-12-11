@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "fltrp-speech",
+  "edition_id": "fltrp-speech-catalog",
+  "name": "外研社杯全国大学生英语演讲比赛",
+  "edition": "届次待核实",
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "外国语言与文化",
+  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
+  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "topics": [
+    "外国语言与文化"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "aero-rules-2027",
+      "title": "2027 届推免奖励项目加分标准",
+      "publisher": "华中科技大学航空航天学院",
+      "url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "published_on": "2026-09-07"
+    },
+    {
+      "id": "life-rules-2027",
+      "title": "生命科学与技术学院本科生免试攻读研究生奖励加分细则",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "civil-rules-2027",
+      "title": "2027 届土木与水利工程学院推免奖励细则",
+      "publisher": "华中科技大学土木与水利工程学院",
+      "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
+      "published_on": "2026-09-13"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "aero-2027-b18",
+      "college": "航空航天学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国团体一等奖或金奖前 3 位计 2 分、其余成员 1.5 分，团体二、三等奖计 1.5、1 分。个人奖一、二、三等奖计 2、1.5、1 分。",
+        "原表列出英语演讲、辩论、写作、阅读赛项。"
+      ],
+      "clause": {
+        "sourceId": "aero-rules-2027",
+        "section": "航空航天学院附件 1 · B18"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "life-2027-b18",
+      "college": "生命科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "集体奖仅纳入全国一等奖或金奖排名前 3 位，个人奖限全国一等奖或金奖。具体分值按附件 1 与团队办法核定。",
+        "原表列出英语演讲、辩论、写作、阅读赛项。"
+      ],
+      "clause": {
+        "sourceId": "life-rules-2027",
+        "section": "生命科学与技术学院奖励细则附件 1 · B18"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "civil-2027-1-21",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按土木工程学科附录中的赛事档位、奖级和同项目取高规则审核。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 1 · 21"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "土木工程"
+      ]
+    },
+    {
+      "id": "civil-2027-2-55",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按水利工程学科附录中的赛事档位、奖级和同项目取高规则审核。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 2 · 55"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "水利水电工程"
+      ]
+    }
+  ]
+}

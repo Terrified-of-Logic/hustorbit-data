@@ -49,6 +49,27 @@
       "publisher": "华中科技大学经济学院",
       "url": "https://eco.hust.edu.cn/info/1004/13573.htm",
       "published_on": "2026-11-24"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    },
+    {
+      "id": "life-rules-2027",
+      "title": "生命科学与技术学院本科生免试攻读研究生奖励加分细则",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "published_on": "2026-09-13"
     }
   ],
   "windows": [
@@ -100,6 +121,50 @@
         "section": "奖励加分项目列表 · B 类第 24 项"
       },
       "publishedYear": 2022
+    },
+    {
+      "id": "foreign-2027-b21",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生市场调查与分析大赛」。",
+        "核对表中对应赛项、奖级、队内排名及合并计分说明。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B21"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b20",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生市场调查与分析大赛」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B20"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "life-2027-b24",
+      "college": "生命科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "集体奖仅纳入全国一等奖或金奖排名前 3 位，个人奖限全国一等奖或金奖。具体分值按附件 1 与团队办法核定。"
+      ],
+      "clause": {
+        "sourceId": "life-rules-2027",
+        "section": "生命科学与技术学院奖励细则附件 1 · B24"
+      },
+      "publishedYear": 2026
     }
   ]
 }

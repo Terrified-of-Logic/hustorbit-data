@@ -32,6 +32,12 @@
       "publisher": "中国计算机学会",
       "url": "https://ccsp.ccf.org.cn/ccsp/Bulletin/2026-09-09/931089.shtml",
       "published_on": "2026-09-09"
+    },
+    {
+      "id": "cs-rules-2027",
+      "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
+      "publisher": "华中科技大学计算机科学与技术学院",
+      "url": "https://cs.hust.edu.cn/info/1438/6139.htm"
     }
   ],
   "event_start": "2026-10-21",
@@ -47,6 +53,23 @@
       "closes_at": "2026-10-11",
       "registration_url": "https://csp.ccf.org.cn/",
       "source_id": "official"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "cs-2027-c17",
+      "college": "计算机科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国一、二、三等奖依次为 2、1.5、1 分，省级奖项计 0 分。",
+        "其他学校队伍名义参赛的奖励不计入。最终计分以计算机学院审核为准。"
+      ],
+      "clause": {
+        "sourceId": "cs-rules-2027",
+        "section": "计算机学院奖励加分表 · C17"
+      },
+      "publishedYear": 2026
     }
   ]
 }

@@ -7,7 +7,7 @@
 | 2026 级培养方案 | 从六份校级分册按目录拆出 166 份 PDF，包含普通班、实验班、强基班等版本。 |
 | 本科专业目录 | 按官网表格逐行登记 127 条，其中 110 条已匹配 2026 级 PDF。同名专业的不同学制分别登记。 |
 | 研究生招生接收推免 | 研招网汇总页所列 45 份 PDF 全部归档到对应学院的院级资料文件夹。 |
-| 本校本科生推免推荐 | 已归档 6 份 2026 年发布的原始文件。2025 年发布的历史资料另见下方。 |
+| 本校本科生推免推荐 | 已归档 8 份 2026 年发布的原始文件。2025 年发布的历史资料另见下方。 |
 
 ## 调用入口
 
@@ -24,11 +24,11 @@
 
 | 状态 | 院系数 | 归档内容 |
 | --- | ---: | --- |
-| `official_attachment` | 5 | 已归档官网附件原件，保留 PDF、DOCX 或 XLSX。 |
+| `official_attachment` | 6 | 已归档官网附件原件，保留 PDF、DOCX 或 XLSX。 |
 | `official_web_rules` | 3 | 官网正文含奖励加分计算规则，目录中提供原文链接和内容范围。 |
 | `referenced_details_missing` | 1 | 已核实推免通知，通知提到的独立评分细则待补。 |
 | `notice_only` | 2 | 已登记学院公示链接，奖励加分项目明细待核实。 |
-| `no_verified_2026_public_rules` | 40 | 本轮未核实到符合年份的公开细则。 |
+| `no_verified_2026_public_rules` | 39 | 本轮未核实到符合年份的公开细则。 |
 
 后端可通过 `index.json` 的 `colleges[].reward_bonus` 读取归档状态和路径。附件原件的 `files[].document_type` 为 `reward_bonus_rules`，网页来源记录为 `reward_bonus_notice_source`。全量核查状态见 [reward_bonus_coverage.csv](reward_bonus_coverage.csv)。
 

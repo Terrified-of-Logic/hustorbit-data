@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "student-data-storage",
+  "edition_id": "student-data-storage-catalog",
+  "name": "全国大学生信息存储竞赛",
+  "edition": "届次待核实",
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "计算机与信息技术",
+  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
+  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "topics": [
+    "计算机与信息技术"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "cs-rules-2027",
+      "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
+      "publisher": "华中科技大学计算机科学与技术学院",
+      "url": "https://cs.hust.edu.cn/info/1438/6139.htm"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "cs-2027-c16",
+      "college": "计算机科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国一、二、三等奖依次为 2、1.5、1 分，省级一、二等奖依次为 0.8、0.5 分。优胜奖按省级一等奖处理。",
+        "其他学校队伍名义参赛的奖励不计入。最终计分以计算机学院审核为准。"
+      ],
+      "clause": {
+        "sourceId": "cs-rules-2027",
+        "section": "计算机学院奖励加分表 · C16"
+      },
+      "publishedYear": 2026
+    }
+  ]
+}

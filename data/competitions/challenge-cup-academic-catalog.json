@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "challenge-cup-academic",
+  "edition_id": "challenge-cup-academic-catalog",
+  "name": "“挑战杯”全国大学生课外学术科技作品竞赛",
+  "edition": "届次待核实",
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "创新创业",
+  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
+  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "topics": [
+    "创新创业"
+  ],
+  "aliases": [
+    "挑战杯大挑",
+    "挑战杯课外学术科技作品竞赛"
+  ],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "cs-rules-2027",
+      "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
+      "publisher": "华中科技大学计算机科学与技术学院",
+      "url": "https://cs.hust.edu.cn/info/1438/6139.htm"
+    },
+    {
+      "id": "aero-rules-2027",
+      "title": "2027 届推免奖励项目加分标准",
+      "publisher": "华中科技大学航空航天学院",
+      "url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "published_on": "2026-09-07"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    },
+    {
+      "id": "life-rules-2027",
+      "title": "生命科学与技术学院本科生免试攻读研究生奖励加分细则",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "civil-rules-2027",
+      "title": "2027 届土木与水利工程学院推免奖励细则",
+      "publisher": "华中科技大学土木与水利工程学院",
+      "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
+      "published_on": "2026-09-13"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "cs-2027-a2",
+      "college": "计算机科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国一、二、三等奖的前 4 位依次加 10、2、2 分，三个奖级的第 5–8 位均加 2 分。省级一、二等奖前 8 位分别加 1.5、1 分。允许按赛道叠加。",
+        "其他学校队伍名义参赛的奖励不计入。最终计分以计算机学院审核为准。"
+      ],
+      "clause": {
+        "sourceId": "cs-rules-2027",
+        "section": "计算机学院奖励加分表 · A2"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "aero-2027-a2",
+      "college": "航空航天学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国一等奖或金奖前四位计 5 分，其余成员 2 分。全国二、三等奖分别计 2、1.5 分。"
+      ],
+      "clause": {
+        "sourceId": "aero-rules-2027",
+        "section": "航空航天学院附件 1 · A2"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "aero-2027-c44",
+      "college": "航空航天学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "核对附件 C 类所列奖级、计分条件及是否与同组项目合计。",
+        "此条为湖北省赛或赛区赛口径。"
+      ],
+      "clause": {
+        "sourceId": "aero-rules-2027",
+        "section": "航空航天学院附件 1 · C44"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "foreign-2027-a2",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「“挑战杯”全国大学生课外学术科技作品竞赛」。",
+        "限全国一等奖或金奖排名前四位。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · A2"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "foreign-2027-c56",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「湖北省\"挑战杯\"大学生课外学术科技作品竞赛」。",
+        "核对附表该项目的奖项等级、语种及同届取最高奖项条件。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · C56"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-a2",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「“挑战杯”全国大学生课外学术科技作品竞赛」。",
+        "全国一等奖或金奖前四位计 10 分。其他奖级、名次按 C 类第 1 项核对。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · A2"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-c43",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「湖北省\"挑战杯\"大学生课外学术科技作品竞赛」。",
+        "按该项奖级、成员排名及同项目取最高分规则审核，C 类上限 2 分。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · C43"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "life-2027-a2",
+      "college": "生命科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "国家级奖项以附件 A 类逐项分值及团队成员排名规则核算。"
+      ],
+      "clause": {
+        "sourceId": "life-rules-2027",
+        "section": "生命科学与技术学院奖励细则附件 1 · A2"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "civil-2027-1-2",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按土木工程学科附录中的赛事档位、奖级和同项目取高规则审核。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 1 · 2"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "土木工程"
+      ]
+    },
+    {
+      "id": "civil-2027-2-3",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按水利工程学科附录中的赛事档位、奖级和同项目取高规则审核。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 2 · 3"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "水利水电工程"
+      ]
+    },
+    {
+      "id": "civil-2027-1-96",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按土木工程学科附录中的赛事档位、奖级和同项目取高规则审核。",
+        "此条为湖北省赛或赛区赛口径。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 1 · 96"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "土木工程"
+      ]
+    },
+    {
+      "id": "civil-2027-2-62",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按水利工程学科附录中的赛事档位、奖级和同项目取高规则审核。",
+        "此条为湖北省赛或赛区赛口径。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 2 · 62"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "水利水电工程"
+      ]
+    }
+  ]
+}

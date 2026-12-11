@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "metallography",
+  "edition_id": "metallography-catalog",
+  "name": "全国大学生金相技能大赛",
+  "edition": "届次待核实",
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "材料科学",
+  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
+  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "topics": [
+    "材料科学"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "aero-rules-2027",
+      "title": "2027 届推免奖励项目加分标准",
+      "publisher": "华中科技大学航空航天学院",
+      "url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "published_on": "2026-09-07"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    },
+    {
+      "id": "life-rules-2027",
+      "title": "生命科学与技术学院本科生免试攻读研究生奖励加分细则",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "published_on": "2026-09-13"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "aero-2027-b33",
+      "college": "航空航天学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国团体一等奖或金奖前 3 位计 2 分、其余成员 1.5 分，团体二、三等奖计 1.5、1 分。个人奖一、二、三等奖计 2、1.5、1 分。"
+      ],
+      "clause": {
+        "sourceId": "aero-rules-2027",
+        "section": "航空航天学院附件 1 · B33"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "foreign-2027-b33",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生金相技能大赛」。",
+        "核对表中对应赛项、奖级、队内排名及合并计分说明。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B33"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b32",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生金相技能大赛」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B32"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "life-2027-b33",
+      "college": "生命科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "集体奖仅纳入全国一等奖或金奖排名前 3 位，个人奖限全国一等奖或金奖。具体分值按附件 1 与团队办法核定。"
+      ],
+      "clause": {
+        "sourceId": "life-rules-2027",
+        "section": "生命科学与技术学院奖励细则附件 1 · B33"
+      },
+      "publishedYear": 2026
+    }
+  ]
+}

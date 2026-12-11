@@ -176,6 +176,21 @@
       "provenance": "official_attachment",
       "graduation_year": 2027,
       "attachment_url": "https://eco.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2105675900&wbfileid=15645221"
+    },
+    {
+      "school": "经济学院",
+      "major": null,
+      "kind": "recommend",
+      "year": 2027,
+      "original_filename": "附件3：经济学院2027届奖励加分明细表.xlsx",
+      "source_url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "local_path": "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分明细表.xlsx",
+      "bytes": 19424,
+      "sha256": "a8e95e818f685f89d06180828d2f6173a619f2249f3cfb8dc019694bdb432767",
+      "publication_year": 2026,
+      "graduation_year": 2027,
+      "document_type": "reward_bonus_rules",
+      "provenance": "official_attachment"
     }
   ],
   "plan_major_records": [
@@ -263,19 +278,22 @@
     }
   ],
   "recommendation_files": [
-    "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx"
+    "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx",
+    "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分明细表.xlsx"
   ],
   "receiving_policy_files": [
     "经济学院/院级资料/推免接收/经济学院（310）2027年接收推荐免试研究生工作细则.pdf"
   ],
   "reward_bonus": {
     "status": "official_attachment",
-    "title": "华中科技大学经济学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则",
+    "title": "华中科技大学经济学院推荐2027届优秀应届本科毕业生免试攻读研究生工作实施办法",
     "source_url": "https://eco.hust.edu.cn/info/1004/13335.htm",
     "local_paths": [
-      "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx"
+      "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分细则.docx",
+      "经济学院/院级资料/推免推荐/经济学院_2027届推免奖励加分明细表.xlsx"
     ],
     "date": "2026-09-08",
-    "graduation_year": 2027
+    "graduation_year": 2027,
+    "note": "已归档官网附件 3，只适用于学院 2027 届推免口径。"
   }
 }

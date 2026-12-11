@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "national-collegiate-energy-saving",
+  "edition_id": "national-collegiate-energy-saving-2027",
+  "name": "全国大学生节能减排社会实践与科技竞赛",
+  "edition": "第二十届（2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "team",
+  "category": "能源与环境",
+  "description": "第二十届计划由中南大学承办。各校独立选拔，校方统一报送入选作品。",
+  "eligibility": "学生组队参加校内选拔，华科报名起止以校方通知为准。",
+  "topics": [
+    "能源与环境"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "edition-notice",
+      "title": "2027 年全国大学生节能减排社会实践与科技竞赛通知",
+      "publisher": "同济大学建筑与城市规划学院",
+      "url": "https://caup.tongji.edu.cn/d7/fa/c33362a382970/page.htm"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    },
+    {
+      "id": "civil-rules-2027",
+      "title": "2027 届土木与水利工程学院推免奖励细则",
+      "publisher": "华中科技大学土木与水利工程学院",
+      "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
+      "published_on": "2026-09-13"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "foreign-2027-b54",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生节能减排社会实践与科技竞赛」。",
+        "核对表中对应赛项、奖级、队内排名及合并计分说明。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B54"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b53",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生节能减排社会实践与科技竞赛」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B53"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "civil-2027-1-5",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按土木工程学科附录中的赛事档位、奖级和同项目取高规则审核。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 1 · 5"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "土木工程"
+      ]
+    },
+    {
+      "id": "civil-2027-2-8",
+      "college": "土木与水利工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "按水利工程学科附录中的赛事档位、奖级和同项目取高规则审核。"
+      ],
+      "clause": {
+        "sourceId": "civil-rules-2027",
+        "section": "土木与水利工程学院附件 3 附录 2 · 8"
+      },
+      "publishedYear": 2026,
+      "majors": [
+        "水利水电工程"
+      ]
+    }
+  ]
+}

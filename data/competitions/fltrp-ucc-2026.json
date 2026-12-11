@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publication_status": "published",
-  "verified_on": "2026-12-10",
+  "verified_on": "2026-12-12",
   "competition_id": "fltrp-ucc",
   "edition_id": "fltrp-ucc-2026",
   "name": "“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛",
@@ -33,6 +33,20 @@
       "publisher": "华中科技大学外国语学院",
       "url": "https://sfl.hust.edu.cn/info/1047/8335.htm",
       "published_on": "2026-09-08"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
     }
   ],
   "windows": [
@@ -45,6 +59,53 @@
       "registration_url": "https://ucc.fltrp.com",
       "track_id": "english",
       "source_id": "official"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "foreign-2027-b1",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛——英语组、多语种组；」。",
+        "仅认定项目表列出的英语组、多语种组及英语辩论赛。全国特等奖（冠军、亚军、季军）按该条计分。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B1"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "foreign-2027-c40",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「“外研社·国才杯”“理解当代中国”大赛英语组国际传播综合能力赛；」。",
+        "分别核对英语组国际传播综合能力赛等所列分项及相应奖项。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · C40"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b14",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛-①英语演讲、②英语辩论、③英语写作、④英语阅读（原外研社全国大学生英语系列赛-①英语演讲、②英语辩论、③英语写作、④英语阅读）」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B14"
+      },
+      "publishedYear": 2026
     }
   ]
 }

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "huacan-design",
+  "edition_id": "huacan-design-2026",
+  "name": "新锐设计竞赛·华灿奖",
+  "edition": "第十一届（2026–2027 年）",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "either",
+  "category": "设计与艺术",
+  "description": "定向主题赛道和创意赛道的征集窗口分别计算。",
+  "eligibility": "内地及港澳台高校在读学生等符合组委会条件的青年设计人才。",
+  "topics": [
+    "设计与艺术"
+  ],
+  "aliases": [
+    "华灿奖"
+  ],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "edition-notice",
+      "title": "2026 新锐设计竞赛·华灿奖参赛办法",
+      "publisher": "华灿奖组委会",
+      "url": "https://www.huacanjiang.com/home/newsDetails?newsId=131425"
+    },
+    {
+      "id": "published-schedule",
+      "title": "华灿奖参赛公告及日期",
+      "publisher": "中国地质大学（北京）教务处",
+      "url": "https://jwc.cugb.edu.cn/c/2026-11-25/863039.shtml",
+      "published_on": "2026-11-25"
+    },
+    {
+      "id": "aero-rules-2027",
+      "title": "2027 届推免奖励项目加分标准",
+      "publisher": "华中科技大学航空航天学院",
+      "url": "https://ae.hust.edu.cn/info/1079/4206.htm",
+      "published_on": "2026-09-07"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    },
+    {
+      "id": "life-rules-2027",
+      "title": "生命科学与技术学院本科生免试攻读研究生奖励加分细则",
+      "publisher": "华中科技大学生命科学与技术学院",
+      "url": "https://life.hust.edu.cn/info/1849/12636.htm",
+      "published_on": "2026-09-13"
+    }
+  ],
+  "windows": [
+    {
+      "id": "targeted-submission",
+      "stage": "定向主题赛道报名与投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "published-schedule",
+      "opens_at": "2026-11-25",
+      "closes_at": "2027-03-05T17:00:00+08:00",
+      "registration_url": "https://www.huacanjiang.com/",
+      "deadline_note": "以刊出参赛通知时可核对的开放日期计入，赛道以组委会最新公告为准。"
+    },
+    {
+      "id": "creative-submission",
+      "stage": "大陆创意赛道报名与投稿",
+      "scope": "national",
+      "entry": true,
+      "verification": "verified",
+      "source_id": "edition-notice",
+      "closes_at": "2026-11-27T17:00:00+08:00",
+      "registration_url": "https://www.huacanjiang.com/"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "aero-2027-b26",
+      "college": "航空航天学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国团体一等奖或金奖前 3 位计 2 分、其余成员 1.5 分，团体二、三等奖计 1.5、1 分。个人奖一、二、三等奖计 2、1.5、1 分。"
+      ],
+      "clause": {
+        "sourceId": "aero-rules-2027",
+        "section": "航空航天学院附件 1 · B26"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "foreign-2027-b16",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「两岸新锐设计竞赛·华灿奖」。",
+        "核对表中对应赛项、奖级、队内排名及合并计分说明。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B16"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b15",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「两岸新锐设计竞赛·华灿奖」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B15"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "life-2027-b26",
+      "college": "生命科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "集体奖仅纳入全国一等奖或金奖排名前 3 位，个人奖限全国一等奖或金奖。具体分值按附件 1 与团队办法核定。"
+      ],
+      "clause": {
+        "sourceId": "life-rules-2027",
+        "section": "生命科学与技术学院奖励细则附件 1 · B26"
+      },
+      "publishedYear": 2026
+    }
+  ]
+}

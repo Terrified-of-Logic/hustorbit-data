@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "eda-elite",
+  "edition_id": "eda-elite-catalog",
+  "name": "集成电路 EDA 设计精英挑战赛",
+  "edition": "届次待核实",
+  "level": "national",
+  "team_mode": "unknown",
+  "category": "电子与信息工程",
+  "description": "学院的推免加分附件列有该赛事。具体参赛届次、报名时间与报名方式以赛事主办方公告为准。",
+  "eligibility": "参赛资格待查主办方当届通知。推免认定按学院、专业和毕业届别核对。",
+  "topics": [
+    "电子与信息工程"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "cs-rules-2027",
+      "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
+      "publisher": "华中科技大学计算机科学与技术学院",
+      "url": "https://cs.hust.edu.cn/info/1438/6139.htm"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "cs-2027-c20",
+      "college": "计算机科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国前三等奖或金、银、铜奖分别计 2、1、0.5 分。省级奖项计 0 分。",
+        "其他学校队伍名义参赛的奖励不计入。最终计分以计算机学院审核为准。"
+      ],
+      "clause": {
+        "sourceId": "cs-rules-2027",
+        "section": "计算机学院奖励加分表 · C20"
+      },
+      "publishedYear": 2026
+    }
+  ]
+}

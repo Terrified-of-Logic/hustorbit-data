@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "chemistry-lab-innovation",
+  "edition_id": "chemistry-lab-innovation-2027",
+  "name": "全国大学生化学实验创新设计大赛",
+  "edition": "第六届（2027 年）",
+  "edition_year": 2027,
+  "level": "national",
+  "team_mode": "team",
+  "category": "化学与化工",
+  "description": "全国届次已确认。华中赛区公告安排于 2027 年 4 月 16 日至 18 日在郑州大学举行。",
+  "eligibility": "按所属赛区及所在学校的选拔通知参加。",
+  "topics": [
+    "化学与化工"
+  ],
+  "aliases": [],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "edition-notice",
+      "title": "第六届全国大学生化学实验创新设计大赛华中赛区选拔通知",
+      "publisher": "安徽师范大学化学与分子科学学院",
+      "url": "https://chem.ahnu.edu.cn/info/1061/45046.htm"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "foreign-2027-b65",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生化学实验创新设计大赛」。",
+        "核对表中对应赛项、奖级、队内排名及合并计分说明。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B65"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b66",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生化学实验创新设计大赛」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B66"
+      },
+      "publishedYear": 2026
+    }
+  ]
+}

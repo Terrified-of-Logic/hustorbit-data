@@ -1,6 +1,12 @@
 # 竞赛样本
 
-每个 JSON 文件对应一届公开赛事。文件名使用 `<edition_id>.json`。同一赛事跨届共用 `competition_id`，各届使用不同的 `edition_id`。本目录与 `data/hust/` 的学院推免资料并列，未来可通过 `competition_id` 关联学院认定。
+每个 JSON 文件对应一届公开赛事，或一项已公开列入学院认定、具体届次待核实的赛事。文件名使用 `<edition_id>.json`。同一赛事跨届共用 `competition_id`，各届使用不同的 `edition_id`。本目录与 `data/hust/` 的学院推免资料并列，未来可通过 `competition_id` 关联学院认定。
+
+## 学院认定名录
+
+- 已核实加分出处但当前届次待核实的赛事使用稳定的 `<competition_id>-catalog`，届次名称填“届次待核实”，省略 `edition_year`。具体报名时间及参赛资格以当届公告为准。
+- `recognitions` 中只收录适用于该学院、毕业届别和所列专业的条款。国家级、区域或省级、校内选拔等赛段条件按原文填写。
+- 补录真实届次时沿用 `competition_id`。原条目已被收藏时保留其稳定 ID，待确认关联方案后再调整其可见状态。
 
 ## 维护约定
 

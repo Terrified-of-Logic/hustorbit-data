@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "publication_status": "published",
+  "verified_on": "2026-12-12",
+  "competition_id": "ncsc",
+  "edition_id": "ncsc-2026",
+  "name": "全国大学生计算机系统能力大赛",
+  "edition": "2026 年",
+  "edition_year": 2026,
+  "level": "national",
+  "team_mode": "team",
+  "category": "计算机与信息技术",
+  "description": "组委会公布多个计算机系统方向，各赛项按专项通知组织报名和提交。",
+  "eligibility": "普通高校学生按赛项章程组队参赛。",
+  "topics": [
+    "计算机与信息技术"
+  ],
+  "aliases": [
+    "系统能力大赛",
+    "SysY"
+  ],
+  "organizers": [],
+  "tracks": [],
+  "sources": [
+    {
+      "id": "edition-notice",
+      "title": "2026 年全国大学生计算机系统能力大赛通知",
+      "publisher": "全国高等学校计算机教育研究会",
+      "url": "https://cxcyglpt.dlutci.edu.cn/static/uploads/res/compattach/202605/20260508173317_8955.pdf"
+    },
+    {
+      "id": "cs-rules-2027",
+      "title": "2027 届推荐免试攻读硕士研究生工作方案及加分细则",
+      "publisher": "华中科技大学计算机科学与技术学院",
+      "url": "https://cs.hust.edu.cn/info/1438/6139.htm"
+    },
+    {
+      "id": "foreign-rules-2027",
+      "title": "外国语学院 2027 届推免奖励加分项目汇总表",
+      "publisher": "华中科技大学外国语学院",
+      "url": "https://sfl.hust.edu.cn/info/1028/8352.htm",
+      "published_on": "2026-09-13"
+    },
+    {
+      "id": "economics-rules-2027",
+      "title": "经济学院 2027 届奖励加分明细表",
+      "publisher": "华中科技大学经济学院",
+      "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
+      "published_on": "2026-09-08"
+    }
+  ],
+  "windows": [],
+  "recognitions": [
+    {
+      "id": "cs-2027-b2",
+      "college": "计算机科学与技术学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "全国一、二、三等奖分别计 5、3、2 分，优胜奖 1 分。区域或省级一、二等奖依次为 0.8、0.5 分，OceanBase 进入前 50 名为 1 分。不同赛道可以累计。",
+        "其他学校队伍名义参赛的奖励不计入。最终计分以计算机学院审核为准。"
+      ],
+      "clause": {
+        "sourceId": "cs-rules-2027",
+        "section": "计算机学院奖励加分表 · B2"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "foreign-2027-b66",
+      "college": "外国语学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生计算机系统能力大赛」。",
+        "核对表中对应赛项、奖级、队内排名及合并计分说明。"
+      ],
+      "clause": {
+        "sourceId": "foreign-rules-2027",
+        "section": "外国语学院附件 3 · B66"
+      },
+      "publishedYear": 2026
+    },
+    {
+      "id": "economics-2027-b67",
+      "college": "经济学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "原表列名为「全国大学生计算机系统能力大赛」。",
+        "附件 B 类核对全国一等奖或金奖与成员条件。其他奖级、名次同时查 C 类第 1 项。"
+      ],
+      "clause": {
+        "sourceId": "economics-rules-2027",
+        "section": "经济学院附件 3 · B67"
+      },
+      "publishedYear": 2026
+    }
+  ]
+}
