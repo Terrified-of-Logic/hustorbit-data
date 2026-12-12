@@ -68,3 +68,22 @@ python3 data/academic/scripts/validate_academic.py
 ## 推免规则
 
 各学院核实后的实施细则放在 `policies/`，构建时与物理学院试点一起进入两个目录包。保留实际适用毕业届别和官方来源。计算机学院 2027 届的资料暂用于 2028–2030 届参考，适用期限记录在 `referenceThrough`。给赛事绑定加分条目时，用 `data/competitions` 的稳定赛事 ID，并核对具体比赛与赛段。
+
+## 2023–2025 级培养方案（历史年级）
+
+`bundle-2023-2025.json` 收录 2023–2025 级本科培养方案 **504 份**，供后端 `import-academic` 直接导入，用于按入学年级匹配培养方案进度：
+
+| 年级 | 方案数 | 非医科 | 医科 | 学院 |
+| --- | ---: | ---: | ---: | ---: |
+| 2023 级 | 168 | 142 | 26 | 41 |
+| 2024 级 | 168 | 142 | 26 | 41 |
+| 2025 级 | 168 | 141 | 27 | 41 |
+
+- 来源：本科生院 2023 版 <https://ugs.hust.edu.cn/info/1146/5663.htm>、2024 版 <https://ugs.hust.edu.cn/info/1146/6534.htm>、2025 版 <https://ugs.hust.edu.cn/info/1146/7142.htm> 的校级分册（电气信息、机械、理科、土建环、文科、医科）；2025 医科另用学院单行本核对。
+- 结构：schemaVersion 2，与 2026 级 `bundle.json` 同字段（`college`、`major`、`effectiveFrom`、`direction`、`modules[].courses[]`、`maxSemester`）。`version` 为「2023 级 / 2024 级 / 2025 级」，`effectiveFrom` 为入学年份。
+- 课程表按「教学进程计划表」逐门解析（2023–2024 分册为中英双语版式，按表格边框定列）；医科 2024 医科分册 PDF 文本层缺 ToUnicode，先按字体 GID 与字形轮廓匹配重建文本层再解析。
+- 已知口径：2024 级临床医学（八年制）正文最低课内学分 233.75 与汇总表合计 231.25 不一致，取汇总表并保留 `review.issues`；2023 级临床医学（八年制）汇总表集中实践含「科学研究（博士论文、论文答辩，含二级专科实习）150 周 75 学分」，计划表未列该行，以合成课程补足；少数无代码选修占位行按 `MEDX` 前缀生成合成代码。
+
+```bash
+hustorbit-backend import-academic data/academic/bundle-2023-2025.json
+```
