@@ -24,6 +24,13 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "aia-rewards-2024",
+      "title": "人工智能与自动化学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则（2024-12-06）",
+      "publisher": "华中科技大学人工智能与自动化学院",
+      "url": "http://aia.hust.edu.cn/info/1100/9534.htm",
+      "published_on": "2024-12-06"
     }
   ],
   "windows": [],
@@ -38,7 +45,7 @@
       ],
       "clause": {
         "sourceId": "civil-rules-2027",
-        "section": "土木与水利工程学院附件 3 附录 1 · 73"
+        "section": "土木与水利工程学院附件 3 附录 1 · 1-73"
       },
       "publishedYear": 2026,
       "majors": [
@@ -55,12 +62,29 @@
       ],
       "clause": {
         "sourceId": "civil-rules-2027",
-        "section": "土木与水利工程学院附件 3 附录 2 · 34"
+        "section": "土木与水利工程学院附件 3 附录 2 · 2-34"
       },
       "publishedYear": 2026,
       "majors": [
         "水利水电工程"
       ]
+    },
+    {
+      "id": "aia-2027-j23",
+      "college": "人工智能与自动化学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "B 类。全国最高奖排名前三位加 3 分，全国次高奖排名前三位加 1.5 分，全国其他等级奖排名前三位加 1 分。",
+        "B 类赛事各等级奖项排名第四至第六加分减半。",
+        "同一主办单位的竞赛项目（赛道）在不同年度取最高分，不累加。"
+      ],
+      "clause": {
+        "sourceId": "aia-rewards-2024",
+        "section": "人工智能与自动化学院奖励加分细则 · J23",
+        "page": 2
+      },
+      "publishedYear": 2024
     }
   ]
 }

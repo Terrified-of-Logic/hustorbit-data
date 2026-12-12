@@ -69,6 +69,13 @@
       "publisher": "华中科技大学土木与水利工程学院",
       "url": "https://civil.hust.edu.cn/info/1323/18364.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "ese-rules-2022",
+      "title": "环境科学与工程学院推荐免试攻读硕士和直接攻读博士学位研究生综合素质考核评分细则（2022 修订版）",
+      "publisher": "华中科技大学环境科学与工程学院",
+      "url": "https://ese.hust.edu.cn/info/1030/1779.htm",
+      "published_on": "2022-09-15"
     }
   ],
   "windows": [
@@ -153,12 +160,27 @@
       ],
       "clause": {
         "sourceId": "civil-rules-2027",
-        "section": "土木与水利工程学院附件 3 附录 1 · 55"
+        "section": "土木与水利工程学院附件 3 附录 1 · 1-55"
       },
       "publishedYear": 2026,
       "majors": [
         "土木工程"
       ]
+    },
+    {
+      "id": "ese-2027-c19",
+      "college": "环境科学与工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "C 级。一等奖，1分，二等奖，0.5分，三等奖，0.2分。限团队前5。C 级此项最高 2 分。"
+      ],
+      "clause": {
+        "sourceId": "ese-rules-2022",
+        "section": "环境科学与工程学院综合素质考核评分细则 · C19",
+        "page": 2
+      },
+      "publishedYear": 2022
     }
   ],
   "edition_year": 2026,

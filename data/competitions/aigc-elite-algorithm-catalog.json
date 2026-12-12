@@ -37,6 +37,13 @@
       "publisher": "华中科技大学经济学院",
       "url": "https://eco.hust.edu.cn/info/1004/13335.htm",
       "published_on": "2026-09-08"
+    },
+    {
+      "id": "aia-rewards-2024",
+      "title": "人工智能与自动化学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则（2024-12-06）",
+      "publisher": "华中科技大学人工智能与自动化学院",
+      "url": "http://aia.hust.edu.cn/info/1100/9534.htm",
+      "published_on": "2024-12-06"
     }
   ],
   "windows": [],
@@ -85,6 +92,23 @@
         "section": "经济学院附件 3 · B80"
       },
       "publishedYear": 2026
+    },
+    {
+      "id": "aia-2027-j29",
+      "college": "人工智能与自动化学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "C1 类。最高奖加 1 分、次高奖加 0.8 分、其他奖加 0.5 分（参与奖除外）。",
+        "同一主办单位的竞赛项目（赛道）在不同年度取最高分，不累加。",
+        "原表列名为「全球校园人工智能算法精英赛」。"
+      ],
+      "clause": {
+        "sourceId": "aia-rewards-2024",
+        "section": "人工智能与自动化学院奖励加分细则 · J29",
+        "page": 2
+      },
+      "publishedYear": 2024
     }
   ]
 }

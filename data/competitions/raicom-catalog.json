@@ -85,6 +85,20 @@
       "publisher": "华中科技大学生命科学与技术学院",
       "url": "https://life.hust.edu.cn/info/1849/12636.htm",
       "published_on": "2026-09-13"
+    },
+    {
+      "id": "aia-rewards-2024",
+      "title": "人工智能与自动化学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则（2024-12-06）",
+      "publisher": "华中科技大学人工智能与自动化学院",
+      "url": "http://aia.hust.edu.cn/info/1100/9534.htm",
+      "published_on": "2024-12-06"
+    },
+    {
+      "id": "ese-rules-2022",
+      "title": "环境科学与工程学院推荐免试攻读硕士和直接攻读博士学位研究生综合素质考核评分细则（2022 修订版）",
+      "publisher": "华中科技大学环境科学与工程学院",
+      "url": "https://ese.hust.edu.cn/info/1030/1779.htm",
+      "published_on": "2022-09-15"
     }
   ],
   "windows": [],
@@ -161,6 +175,38 @@
         "section": "生命科学与技术学院奖励细则附件 1 · B48"
       },
       "publishedYear": 2026
+    },
+    {
+      "id": "aia-2027-j31",
+      "college": "人工智能与自动化学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "C1 类。最高奖加 1 分、次高奖加 0.8 分、其他奖加 0.5 分（参与奖除外）。",
+        "同一主办单位的竞赛项目（赛道）在不同年度取最高分，不累加。"
+      ],
+      "clause": {
+        "sourceId": "aia-rewards-2024",
+        "section": "人工智能与自动化学院奖励加分细则 · J31",
+        "page": 2
+      },
+      "publishedYear": 2024
+    },
+    {
+      "id": "ese-2027-b48",
+      "college": "环境科学与工程学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "B 级。单项获奖2分。集体奖限全国一等奖（金奖）排名前三位，个人奖限全国一等奖（金奖）获得者。B 级此项最高 3 分。",
+        "原表列名为「RoboCom 机器人开发者大赛」，对应睿抗机器人开发者大赛（RAICOM）。"
+      ],
+      "clause": {
+        "sourceId": "ese-rules-2022",
+        "section": "环境科学与工程学院综合素质考核评分细则 · B48",
+        "page": 1
+      },
+      "publishedYear": 2022
     }
   ],
   "edition_year": 2026,

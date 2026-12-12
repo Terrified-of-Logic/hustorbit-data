@@ -49,6 +49,13 @@
       "publisher": "华中科技大学就业指导与服务中心",
       "url": "https://job.hust.edu.cn/notice/2472862.htm",
       "published_on": "2026-12-03"
+    },
+    {
+      "id": "aia-rewards-2024",
+      "title": "人工智能与自动化学院推荐优秀应届本科毕业生免试攻读研究生奖励加分细则（2024-12-06）",
+      "publisher": "华中科技大学人工智能与自动化学院",
+      "url": "http://aia.hust.edu.cn/info/1100/9534.htm",
+      "published_on": "2024-12-06"
     }
   ],
   "windows": [
@@ -61,6 +68,26 @@
       "registration_url": "https://zgs.chsi.com.cn/",
       "deadline_note": "教育部通知给出 2026 年 10 月至 2027 年 1 月的全国报名阶段。华科已进入校赛决赛阶段，本条不据全国月份推定华科仍可报名。",
       "source_id": "ministry"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "aia-2027-j28",
+      "college": "人工智能与自动化学院",
+      "cohort": 2027,
+      "status": "listed",
+      "conditions": [
+        "C1 类：最高奖加 1 分、次高奖加 0.8 分、其他奖加 0.5 分（参与奖除外）。",
+        "C2 类：最高奖加 0.6 分、次高奖加 0.4 分、其他奖加 0.2 分。",
+        "同一主办单位的竞赛项目（赛道）在不同年度取最高分，不累加。",
+        "原表分列「全国大学生职业规划大赛（国赛）」（J28，C1 类）与「全国大学生职业规划大赛（省赛）」（J43，C2 类）两行。"
+      ],
+      "clause": {
+        "sourceId": "aia-rewards-2024",
+        "section": "人工智能与自动化学院奖励加分细则 · J28",
+        "page": 2
+      },
+      "publishedYear": 2024
     }
   ]
 }
